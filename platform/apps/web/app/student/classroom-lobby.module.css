@@ -1,0 +1,387 @@
+.hall {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  min-height: calc(100dvh - 205px);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.heading small {
+  display: block;
+  margin-bottom: 10px;
+  color: #2000bd;
+  font-size: 12px;
+}
+
+.heading h2 {
+  margin: 0 0 12px;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.heading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.joinActions {
+  display: flex;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+  gap: 10px;
+}
+
+/* Specificity also protects geometry from the shared global button reset. */
+.hall .heading .joinActions button,
+.hall .card .footer button,
+.hall .card .otherClasses button {
+  min-height: 44px;
+  border-radius: 6px;
+  padding: 8px 18px;
+  font-size: 14px;
+}
+
+.currentSlot,
+.historyArea {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.currentSlot {
+  margin-top: 22px;
+}
+
+.historyArea {
+  margin-top: 24px;
+}
+
+.sectionTitle {
+  margin: 0 0 16px;
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 36px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--border-default);
+  border-left: 3px solid #0d00b2;
+  border-radius: 12px;
+  padding: 20px 28px;
+  background: var(--surface-default);
+  color: var(--text-primary);
+}
+
+.historyCard {
+  border-left-color: #ff5900;
+}
+
+.content {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 112px;
+  gap: 24px;
+}
+
+.copy {
+  min-width: 0;
+}
+
+.copy h2,
+.copy h3 {
+  margin: 12px 0 8px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.copy p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.badge {
+  display: inline-block;
+  border-radius: 5px;
+  padding: 5px 10px;
+  background: #eaf7f1;
+  color: #136957;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.historyBadge {
+  background: #eeebff;
+  color: #2100be;
+}
+
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--border-default);
+  margin-top: 16px;
+  padding-top: 14px;
+}
+
+.footer p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+
+.hall .card .footer button {
+  min-width: 198px;
+  flex-shrink: 0;
+}
+
+.otherClasses {
+  margin-top: 16px;
+  border-top: 1px solid var(--border-default);
+  padding-top: 14px;
+}
+
+.otherClasses summary {
+  width: fit-content;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--text-secondary);
+}
+
+.otherClasses ul {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+
+.otherClasses li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.otherClasses p {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.cover {
+  position: relative;
+  display: grid;
+  place-items: center;
+  flex: 0 0 198px;
+  width: 198px;
+  height: 112px;
+  overflow: hidden;
+  border: 1px solid #e0ddee;
+  border-radius: 5px;
+  background: #fafaff;
+  color: var(--text-secondary);
+  font-size: 12px;
+  text-align: center;
+}
+
+.cover span {
+  padding: 8px;
+}
+
+.canvas {
+  position: absolute;
+  inset: 0;
+  width: 1280px;
+  height: 720px;
+  transform: scale(0.153);
+  transform-origin: top left;
+  pointer-events: none;
+}
+
+.canvas > div {
+  width: 1280px;
+  height: 720px;
+}
+
+@media (min-width: 960px) and (max-height: 750px) {
+  .currentSlot {
+    margin-top: 18px;
+  }
+
+  .card {
+    padding: 16px 24px;
+  }
+
+  .content {
+    min-height: 102px;
+  }
+
+  .footer {
+    margin-top: 12px;
+    padding-top: 10px;
+  }
+}
+
+@media (max-width: 700px) {
+  .hall {
+    display: block;
+    min-height: 0;
+  }
+
+  .heading {
+    display: block;
+  }
+
+  .heading small {
+    margin-bottom: 4px;
+    font-size: 10px;
+  }
+
+  .heading h2 {
+    margin-bottom: 4px;
+    font-size: 20px;
+  }
+
+  .heading p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .joinActions {
+    margin-top: 12px;
+  }
+
+  .hall .heading .joinActions button {
+    padding: 9px 17px;
+    font-size: 13px;
+  }
+
+  .currentSlot {
+    margin-top: 16px;
+  }
+
+  .historyArea {
+    margin-top: 10px;
+  }
+
+  .sectionTitle {
+    margin-bottom: 6px;
+    font-size: 17px;
+    line-height: 1.35;
+  }
+
+  .card {
+    padding: 13px 14px;
+  }
+
+  .content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 96px;
+    min-height: 0;
+    gap: 10px;
+  }
+
+  .copy h2,
+  .copy h3 {
+    margin: 7px 0 5px;
+    font-size: 16px;
+  }
+
+  .copy p {
+    font-size: 11px;
+  }
+
+  .badge {
+    padding: 3px 7px;
+    font-size: 10px;
+  }
+
+  .cover {
+    width: 96px;
+    height: 54px;
+    flex-basis: 96px;
+    font-size: 10px;
+  }
+
+  .cover span {
+    padding: 4px;
+  }
+
+  .canvas {
+    transform: scale(0.0734);
+  }
+
+  .footer {
+    gap: 8px;
+    margin-top: 10px;
+    padding-top: 10px;
+  }
+
+  .footer p {
+    font-size: 10px;
+  }
+
+  .hall .card .footer button,
+  .hall .card .otherClasses button {
+    min-width: 120px;
+    padding: 7px 11px;
+    font-size: 11px;
+  }
+
+  .otherClasses li {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 700px) and (max-height: 650px) {
+  .heading p {
+    display: none;
+  }
+
+  .currentSlot {
+    margin-top: 12px;
+  }
+
+  .card {
+    padding: 9px 12px;
+  }
+
+  .historyArea {
+    margin-top: 8px;
+  }
+
+  .sectionTitle {
+    margin-bottom: 5px;
+    font-size: 16px;
+  }
+
+  .footer {
+    justify-content: flex-end;
+    margin-top: 7px;
+    padding-top: 7px;
+  }
+
+  .footer p {
+    display: none;
+  }
+}

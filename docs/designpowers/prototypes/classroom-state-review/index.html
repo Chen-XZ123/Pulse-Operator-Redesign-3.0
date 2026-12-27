@@ -1,0 +1,705 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Classroom Tool 高风险状态评审原型</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --blue: #0d00b2;
+      --blue-strong: #090078;
+      --blue-soft: #efefff;
+      --ink: #17171c;
+      --muted: #62626d;
+      --line: #d9d9e0;
+      --line-strong: #b9b9c4;
+      --canvas: #f6f5f1;
+      --surface: #fffefa;
+      --surface-quiet: #efeee9;
+      --coral: #ffb397;
+      --danger: #9e2b25;
+      --danger-soft: #fff1ec;
+      --success: #18694e;
+      --success-soft: #edf8f3;
+      --warning: #8a4b0f;
+      --warning-soft: #fff4df;
+      --focus: #005fcc;
+      --radius-sm: 8px;
+      --radius-md: 14px;
+      --font: "Noto Sans SC", "Source Han Sans SC", Inter, system-ui, sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { background: var(--canvas); }
+
+    body {
+      margin: 0;
+      min-width: 320px;
+      color: var(--ink);
+      background: var(--canvas);
+      font-family: var(--font);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    button, a { font: inherit; }
+
+    button:focus-visible, a:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .prototype-note {
+      padding: 7px 20px;
+      color: #fff;
+      background: var(--blue-strong);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: .04em;
+      text-align: center;
+    }
+
+    .screen { display: none; min-height: 100vh; }
+    .screen.active { display: block; }
+
+    .topbar {
+      min-height: 68px;
+      padding: 0 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--line);
+      background: var(--surface);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--blue);
+      font-weight: 800;
+      letter-spacing: -.02em;
+    }
+
+    .brand-mark {
+      width: 28px;
+      height: 28px;
+      display: grid;
+      place-items: center;
+      border: 2px solid var(--blue);
+      border-radius: 50%;
+      font-size: 13px;
+    }
+
+    .top-meta {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .connection {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--success);
+      font-weight: 650;
+    }
+
+    .connection::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .teacher-shell {
+      display: grid;
+      grid-template-columns: 244px minmax(0, 1fr);
+      min-height: calc(100vh - 97px);
+    }
+
+    .sidebar {
+      padding: 28px 18px;
+      border-right: 1px solid var(--line);
+      background: #f0efea;
+    }
+
+    .eyebrow {
+      margin: 0 0 7px;
+      color: var(--blue);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .09em;
+      text-transform: uppercase;
+    }
+
+    .sidebar h2 {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    .sidebar-meta {
+      margin: 5px 0 26px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .nav-group-title {
+      margin: 22px 10px 8px;
+      color: var(--muted);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .08em;
+    }
+
+    .nav-item {
+      min-height: 44px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-radius: var(--radius-sm);
+      color: #383840;
+      font-size: 14px;
+      font-weight: 650;
+    }
+
+    .nav-item.active {
+      color: var(--blue);
+      background: var(--surface);
+      box-shadow: inset 3px 0 0 var(--blue);
+    }
+
+    .nav-dot {
+      width: 8px;
+      height: 8px;
+      flex: 0 0 auto;
+      border: 1.5px solid currentColor;
+      border-radius: 50%;
+    }
+
+    .teacher-main { padding: 24px clamp(24px, 4vw, 54px) 70px; }
+
+    .page-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 24px;
+      margin-bottom: 18px;
+    }
+
+    .page-heading h1 {
+      margin: 0;
+      font-size: clamp(25px, 2.4vw, 36px);
+      line-height: 1.18;
+      letter-spacing: -.035em;
+    }
+
+    .page-heading p {
+      margin: 8px 0 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .state-badge {
+      min-height: 36px;
+      padding: 7px 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid #aaa5ff;
+      border-radius: 999px;
+      color: var(--blue);
+      background: var(--blue-soft);
+      font-size: 13px;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .state-badge::before {
+      content: "";
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: currentColor;
+    }
+
+    .teacher-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(280px, .75fr);
+      gap: 18px;
+      align-items: start;
+    }
+
+    .panel {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .panel-head {
+      padding: 18px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .panel-head h2, .panel-head h3 { margin: 0; font-size: 16px; }
+    .panel-head p { margin: 3px 0 0; color: var(--muted); font-size: 12px; }
+
+    .timer-panel {
+      padding: 20px 24px;
+      display: grid;
+      grid-template-columns: minmax(170px, .8fr) minmax(240px, 1.2fr);
+      gap: 28px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .timer-label { color: var(--muted); font-size: 13px; font-weight: 700; }
+    .timer {
+      margin: 3px 0;
+      color: var(--blue-strong);
+      font-family: Inter, ui-monospace, monospace;
+      font-size: clamp(50px, 6vw, 76px);
+      font-weight: 750;
+      line-height: 1;
+      letter-spacing: -.06em;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .deadline { color: var(--muted); font-size: 13px; }
+    .deadline strong { color: var(--ink); font-variant-numeric: tabular-nums; }
+
+    .stat-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .stat {
+      padding: 13px 14px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      background: #faf9f5;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: Inter, var(--font);
+      font-size: 23px;
+      line-height: 1.1;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat span { color: var(--muted); font-size: 12px; }
+
+    .button-row { display: flex; flex-wrap: wrap; gap: 9px; }
+
+    .btn {
+      min-height: 44px;
+      padding: 10px 16px;
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-sm);
+      color: var(--ink);
+      background: var(--surface);
+      font-weight: 750;
+      cursor: default;
+    }
+
+    .btn.primary { border-color: var(--blue); color: #fff; background: var(--blue); }
+    .btn.danger { border-color: #d9aaa2; color: var(--danger); background: var(--danger-soft); }
+    .btn:disabled { border-color: var(--line); color: #898992; background: #ecebe7; }
+    .btn.full { width: 100%; }
+
+    .activity-summary { padding: 15px 20px 17px; }
+    .summary-line { display: flex; gap: 12px; margin: 0 0 13px; }
+    .summary-line strong { min-width: 88px; font-size: 13px; }
+    .summary-line span { color: var(--muted); font-size: 13px; }
+
+    .warning-box {
+      margin-top: 14px;
+      padding: 14px 17px;
+      border: 1px solid #e1bba9;
+      border-left: 4px solid var(--coral);
+      border-radius: var(--radius-sm);
+      background: var(--danger-soft);
+    }
+
+    .warning-box h3 { margin: 0 0 5px; color: #712019; font-size: 15px; }
+    .warning-box p { margin: 0 0 14px; color: #6d3934; font-size: 13px; }
+
+    .catalog { padding: 10px 18px 18px; }
+    .catalog-section { margin-top: 16px; }
+    .catalog-section h3 { margin: 0 0 5px; color: var(--muted); font-size: 11px; letter-spacing: .07em; text-transform: uppercase; }
+    .catalog-item {
+      min-height: 37px;
+      padding: 8px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      border-bottom: 1px solid #ecebe7;
+      font-size: 13px;
+      font-weight: 650;
+    }
+    .catalog-item:last-child { border-bottom: 0; }
+    .catalog-item.current { color: var(--blue); }
+    .catalog-item small { color: var(--muted); font-size: 11px; font-weight: 600; }
+
+    .tools-panel { margin-top: 14px; padding: 14px 20px; }
+    .tools-panel h3 { margin: 0 0 12px; font-size: 14px; }
+    .tool-links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .tool-link { min-height: 44px; padding: 10px 12px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: #faf9f5; font-size: 13px; font-weight: 650; }
+
+    .finish-panel { margin-top: 14px; padding: 14px 20px; }
+    .finish-panel p { margin: 9px 0 0; color: var(--muted); font-size: 12px; }
+
+    .student-screen { background: #f8f7f2; }
+    .student-wrap { width: min(100%, 520px); margin: 0 auto; padding: 0 20px 80px; }
+    .student-header { min-height: 74px; display: flex; align-items: center; justify-content: space-between; }
+    .student-header .brand { font-size: 14px; }
+    .student-header .brand-mark { width: 25px; height: 25px; font-size: 11px; }
+    .course-code { color: var(--muted); font-size: 12px; }
+
+    .student-context { margin: 8px 0 22px; }
+    .student-context h1 { margin: 0; font-size: 24px; line-height: 1.25; letter-spacing: -.025em; }
+    .student-context p { margin: 7px 0 0; color: var(--muted); font-size: 13px; }
+
+    .locked-card {
+      border: 1px solid var(--line-strong);
+      border-top: 5px solid var(--blue);
+      border-radius: var(--radius-md);
+      background: var(--surface);
+      overflow: hidden;
+    }
+
+    .locked-fact { padding: 24px 22px 20px; border-bottom: 1px solid var(--line); }
+    .locked-fact .timer { margin: 10px 0 16px; font-size: 54px; }
+    .locked-fact h2 { margin: 0; font-size: 25px; letter-spacing: -.025em; }
+    .locked-fact p { margin: 8px 0 0; color: var(--muted); font-size: 14px; }
+
+    .unknown-status { padding: 20px 22px; border-bottom: 1px solid #e8cda8; background: var(--warning-soft); }
+    .status-kicker { display: flex; align-items: center; gap: 8px; color: var(--warning); font-size: 12px; font-weight: 850; letter-spacing: .04em; }
+    .status-icon { width: 20px; height: 20px; display: grid; place-items: center; border: 1.5px solid currentColor; border-radius: 50%; font-size: 12px; }
+    .unknown-status h3 { margin: 9px 0 5px; font-size: 18px; }
+    .unknown-status p { margin: 0; color: #64411f; font-size: 14px; }
+
+    .local-input { padding: 20px 22px 22px; }
+    .local-input h3 { margin: 0; font-size: 15px; }
+    .local-input .hint { margin: 5px 0 12px; color: var(--muted); font-size: 12px; }
+    .readonly-answer { min-height: 92px; padding: 13px 14px; border: 1px solid var(--line); border-radius: var(--radius-sm); color: #45454d; background: var(--surface-quiet); font-size: 14px; }
+    .readonly-label { margin: 9px 0 16px; display: flex; align-items: center; gap: 7px; color: var(--muted); font-size: 12px; }
+    .readonly-label::before { content: "只读"; padding: 2px 6px; border: 1px solid var(--line-strong); border-radius: 4px; color: var(--ink); font-size: 10px; font-weight: 800; }
+
+    .student-footnote { margin: 16px 4px 0; color: var(--muted); font-size: 12px; text-align: center; }
+
+    .assignment-screen { background: #f5f4ef; }
+    .assignment-main { width: min(1120px, calc(100% - 48px)); margin: 0 auto; padding: 36px 0 92px; }
+    .assignment-heading { margin-bottom: 22px; }
+    .assignment-heading a { min-height: 44px; display: inline-flex; align-items: center; color: var(--blue); font-size: 13px; font-weight: 750; text-decoration: none; }
+    .assignment-heading h1 { margin: 15px 0 7px; font-size: 34px; letter-spacing: -.035em; }
+    .assignment-heading p { margin: 0; color: var(--muted); font-size: 14px; }
+
+    .assignment-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(300px, .8fr); gap: 18px; align-items: start; }
+    .failure-card { border-color: #dab7a8; }
+    .failure-head { padding: 24px; border-bottom: 1px solid #ead2c7; background: var(--danger-soft); }
+    .failure-label { color: var(--danger); font-size: 12px; font-weight: 850; letter-spacing: .05em; }
+    .failure-head h2 { margin: 8px 0 7px; color: #67221c; font-size: 24px; letter-spacing: -.02em; }
+    .failure-head p { margin: 0; color: #663b35; font-size: 14px; }
+    .failure-actions { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
+
+    .stage-list { padding: 8px 24px 20px; }
+    .stage { min-height: 64px; display: grid; grid-template-columns: 28px 1fr auto; gap: 12px; align-items: center; border-bottom: 1px solid #ecebe7; }
+    .stage:last-child { border-bottom: 0; }
+    .stage-mark { width: 24px; height: 24px; display: grid; place-items: center; border: 1.5px solid var(--line-strong); border-radius: 50%; color: var(--muted); font-size: 12px; font-weight: 850; }
+    .stage.failed .stage-mark { border-color: var(--danger); color: var(--danger); background: var(--danger-soft); }
+    .stage strong { display: block; font-size: 14px; }
+    .stage small { color: var(--muted); font-size: 12px; }
+    .stage-state { color: var(--muted); font-size: 12px; font-weight: 750; }
+    .stage.failed .stage-state { color: var(--danger); }
+
+    .artifact-card { padding: 22px; }
+    .artifact-card h2 { margin: 0 0 6px; font-size: 16px; }
+    .artifact-card > p { margin: 0 0 18px; color: var(--muted); font-size: 12px; }
+    .file-box { padding: 17px; border: 1px solid var(--line); border-radius: var(--radius-sm); background: #faf9f5; }
+    .file-row { display: flex; align-items: start; gap: 12px; }
+    .file-icon { width: 38px; height: 44px; display: grid; place-items: center; flex: 0 0 auto; border: 1px solid var(--blue); border-radius: 5px; color: var(--blue); background: var(--blue-soft); font-size: 11px; font-weight: 850; }
+    .file-name { margin: 0; overflow-wrap: anywhere; font-size: 14px; font-weight: 800; }
+    .file-meta { margin: 4px 0 0; color: var(--muted); font-size: 12px; }
+    .artifact-status { margin-top: 14px; padding-top: 12px; display: flex; align-items: center; justify-content: space-between; gap: 10px; border-top: 1px solid var(--line); }
+    .artifact-status strong { color: var(--success); font-size: 12px; }
+    .artifact-status span { color: var(--muted); font-size: 11px; font-variant-numeric: tabular-nums; }
+    .fallback { margin-top: 18px; padding: 18px 22px; }
+    .fallback h3 { margin: 0; font-size: 14px; }
+    .fallback p { margin: 5px 0 12px; color: var(--muted); font-size: 12px; }
+
+    .prototype-switcher {
+      position: fixed;
+      z-index: 20;
+      left: 50%;
+      bottom: 16px;
+      transform: translateX(-50%);
+      padding: 6px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid #454551;
+      border-radius: 999px;
+      color: #fff;
+      background: #202027;
+      box-shadow: 0 8px 28px rgb(0 0 0 / .22);
+    }
+    .prototype-switcher button { min-width: 44px; min-height: 44px; border: 0; border-radius: 999px; color: #fff; background: transparent; cursor: pointer; }
+    .prototype-switcher button:hover { background: #3a3a44; }
+    .variant-label { min-width: 210px; padding: 0 12px; font-size: 12px; font-weight: 750; text-align: center; }
+
+    body.capture .prototype-switcher, body.capture .prototype-note { display: none; }
+    body.capture .teacher-shell { min-height: calc(100vh - 68px); }
+
+    @media (max-width: 900px) {
+      .teacher-shell { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+      .teacher-grid, .assignment-grid { grid-template-columns: 1fr; }
+      .teacher-main { padding-inline: 20px; }
+      .timer-panel { grid-template-columns: 1fr; }
+      .assignment-main { width: min(100% - 32px, 700px); }
+    }
+
+    @media (max-width: 560px) {
+      .topbar { min-height: 60px; padding: 0 16px; }
+      .top-meta > span:not(.connection) { display: none; }
+      .prototype-note { padding-inline: 10px; font-size: 10px; }
+      .student-wrap { padding-inline: 16px; }
+      .student-header { min-height: 62px; }
+      .student-context { margin: 4px 0 15px; }
+      .student-context h1 { font-size: 22px; }
+      .locked-fact { padding: 18px 22px 15px; }
+      .locked-fact .timer { margin: 7px 0 12px; font-size: 48px; }
+      .locked-fact h2 { font-size: 23px; }
+      .unknown-status { padding: 15px 22px; }
+      .unknown-status h3 { margin-top: 6px; }
+      .local-input { padding: 16px 22px 18px; }
+      .readonly-answer { min-height: 78px; }
+      .readonly-label { margin-bottom: 12px; }
+      .student-footnote { margin-top: 10px; }
+      .button-row .btn { flex: 1 1 auto; }
+      .variant-label { min-width: 168px; }
+      .assignment-heading h1 { font-size: 27px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; }
+    }
+  </style>
+</head>
+<body>
+  <div style="position:sticky;top:0;z-index:9999;padding:10px 16px;background:#fff3cd;color:#5f4300;border-bottom:1px solid #d9b84c;font:600 14px/1.4 system-ui,sans-serif;text-align:center">
+    历史结构原型：Networking、Assignment、旧 Catalog、+3/+5/+10 与提前结束均不属于 2026-09-01 MVP，禁止按本页功能内容实现。
+  </div>
+  <div class="prototype-note">PROTOTYPE · 只用于状态与视觉评审，不是产品代码</div>
+
+  <section class="screen teacher-screen" data-variant="A" aria-labelledby="teacher-title">
+    <header class="topbar">
+      <div class="brand"><span class="brand-mark">CT</span>Classroom Tool</div>
+      <div class="top-meta"><span class="connection">服务器已连接</span><span>教师 · 林老师</span></div>
+    </header>
+    <div class="teacher-shell">
+      <aside class="sidebar" aria-label="课堂导航">
+        <p class="eyebrow">VIBE CODING</p>
+        <h2>第 3 周课堂</h2>
+        <p class="sidebar-meta">2026-08-14 · 14:00–15:40</p>
+        <div class="nav-group-title">课堂</div>
+        <div class="nav-item"><span class="nav-dot"></span>课堂概览</div>
+        <div class="nav-item active"><span class="nav-dot"></span>当前 Activity</div>
+        <div class="nav-item"><span class="nav-dot"></span>签到与成员</div>
+        <div class="nav-group-title">结果</div>
+        <div class="nav-item"><span class="nav-dot"></span>课堂结果</div>
+        <div class="nav-item"><span class="nav-dot"></span>导出</div>
+      </aside>
+      <main class="teacher-main">
+        <div class="page-heading">
+          <div><p class="eyebrow">CURRENT ACTIVITY</p><h1 id="teacher-title">Speed Networking · Round 1</h1><p>第 3 周课堂 / 课堂活动正在进行</p></div>
+          <span class="state-badge">Open · 正在接收</span>
+        </div>
+        <div class="teacher-grid">
+          <div>
+            <article class="panel">
+              <div class="panel-head"><div><h2>运行状态</h2><p>Timer 以服务器截止时间为准</p></div><span class="connection">最新状态</span></div>
+              <div class="timer-panel">
+                <div>
+                  <div class="timer-label">剩余时间</div>
+                  <div class="timer" aria-label="剩余四分十二秒">04:12</div>
+                  <div class="deadline">截止时间 <strong>14:37:05</strong></div>
+                </div>
+                <div>
+                  <div class="stat-row">
+                    <div class="stat"><strong>154</strong><span>已进入</span></div>
+                    <div class="stat"><strong>96</strong><span>已完整接收</span></div>
+                  </div>
+                  <div class="timer-label" style="margin-bottom:8px">延长本轮</div>
+                  <div class="button-row" aria-label="固定加时选项">
+                    <button class="btn" type="button">+3 分钟</button>
+                    <button class="btn" type="button">+5 分钟</button>
+                    <button class="btn" type="button">+10 分钟</button>
+                  </div>
+                </div>
+              </div>
+              <div class="activity-summary">
+                <p class="summary-line"><strong>当前轮次</strong><span>Round 1 · 个人完成后按课堂规则进入下一轮</span></p>
+                <p class="summary-line"><strong>结果状态</strong><span>响应仍在接收；锁定前不生成 Frozen Result</span></p>
+                <div class="warning-box">
+                  <h3>提前结束本轮</h3>
+                  <p>当前已完整接收 96 份响应。提前结束后将不再接收新响应，且本轮不能恢复作答。</p>
+                  <button class="btn danger" type="button">提前结束本轮</button>
+                </div>
+              </div>
+            </article>
+            <section class="panel tools-panel" aria-labelledby="tools-title">
+              <h3 id="tools-title">课堂次级工具</h3>
+              <div class="tool-links"><div class="tool-link">Digital Hand Raise</div><div class="tool-link">Random Student Selection</div></div>
+            </section>
+            <section class="panel finish-panel">
+              <button class="btn full" type="button" disabled>完成课堂</button>
+              <p>所有 Activity Instance 关闭后才能完成课堂。当前 Speed Networking · Round 1 仍为 open。</p>
+            </section>
+          </div>
+          <aside class="panel" aria-labelledby="catalog-title">
+            <div class="panel-head"><div><h2 id="catalog-title">Activity Catalog</h2><p>本场可用定义</p></div></div>
+            <div class="catalog">
+              <section class="catalog-section"><h3>Classroom Activities</h3>
+                <div class="catalog-item current"><span>Speed Networking</span><small>当前</small></div>
+                <div class="catalog-item"><span>Learning Difficulty Signal</span></div>
+                <div class="catalog-item"><span>Anonymous Questions</span></div>
+                <div class="catalog-item"><span>Live Poll/Voting</span></div>
+                <div class="catalog-item"><span>Answer Wall</span></div>
+              </section>
+              <section class="catalog-section"><h3>Surveys</h3><div class="catalog-item"><span>Exit Pulse</span></div></section>
+              <section class="catalog-section"><h3>Games</h3><div class="catalog-item"><span>Speed List</span></div></section>
+            </div>
+          </aside>
+        </div>
+      </main>
+    </div>
+  </section>
+
+  <section class="screen student-screen" data-variant="B" aria-labelledby="student-title">
+    <div class="student-wrap">
+      <header class="student-header"><div class="brand"><span class="brand-mark">CT</span>Classroom Tool</div><span class="course-code">第 3 周课堂</span></header>
+      <main>
+        <div class="student-context"><p class="eyebrow">SPEED NETWORKING · ROUND 1</p><h1 id="student-title">本轮作答状态</h1><p>页面已读取 Activity 的最新锁定状态</p></div>
+        <article class="locked-card">
+          <div class="locked-fact">
+            <span class="state-badge">Locked · 已锁定</span>
+            <div class="timer" aria-label="剩余零分零秒">00:00</div>
+            <h2>作答已截止</h2>
+            <p>截止后无法新增或修改作答。</p>
+          </div>
+          <div class="unknown-status" role="status">
+            <div class="status-kicker"><span class="status-icon">?</span>提交结果尚未确认</div>
+            <h3>正在确认刚才的提交</h3>
+            <p>请不要重新作答。系统正在确认同一次提交。</p>
+          </div>
+          <div class="local-input">
+            <h3>本设备保留的未确认输入</h3>
+            <p class="hint">以下内容只来自本设备，不等于服务器已收到。</p>
+            <div class="readonly-answer" aria-label="本设备保留的只读输入">我们小组认为，先把用户任务拆成可验证的最小步骤，再开始实现，能减少返工。</div>
+            <div class="readonly-label">等待服务器确认期间不能编辑</div>
+            <button class="btn full" type="button">再次查询</button>
+          </div>
+        </article>
+        <p class="student-footnote">再次查询只确认同一次提交，不会创建新的 Attempt。</p>
+      </main>
+    </div>
+  </section>
+
+  <section class="screen assignment-screen" data-variant="C" aria-labelledby="assignment-title">
+    <header class="topbar"><div class="brand"><span class="brand-mark">CT</span>Classroom Tool</div><div class="top-meta"><span class="connection">服务器已连接</span><span>学生 · 陈同学</span></div></header>
+    <main class="assignment-main">
+      <div class="assignment-heading"><a href="#">← 返回作业列表</a><h1 id="assignment-title">第 2 周 · 项目结构练习</h1><p>截止时间 2026-08-15 23:59 · 当前仍可提交</p></div>
+      <div class="assignment-grid">
+        <div>
+          <article class="panel failure-card">
+            <div class="failure-head" role="alert">
+              <div class="failure-label">本次提交未完成</div>
+              <h2>Workspace 在准备期间发生变化</h2>
+              <p>本次没有替换当前 Artifact。保存并暂时停止编辑后重试。</p>
+              <div class="failure-actions"><button class="btn primary" type="button">重新提交</button><button class="btn" type="button">返回作业</button></div>
+            </div>
+            <div class="stage-list" aria-label="本次提交阶段">
+              <div class="stage failed"><span class="stage-mark">!</span><div><strong>Preparing</strong><small>准备 Workspace 快照</small></div><span class="stage-state">失败</span></div>
+              <div class="stage"><span class="stage-mark">2</span><div><strong>Transferring</strong><small>传输临时对象</small></div><span class="stage-state">未开始</span></div>
+              <div class="stage"><span class="stage-mark">3</span><div><strong>Validating</strong><small>完整性与安全校验</small></div><span class="stage-state">未开始</span></div>
+            </div>
+          </article>
+          <section class="panel fallback">
+            <h3>无法从 Sandbox 提交？</h3>
+            <p>可改用手工单文件上传。只有新文件完整校验成功后，才会替换当前 Artifact。</p>
+            <button class="btn" type="button">选择单个文件</button>
+          </section>
+        </div>
+        <aside class="panel artifact-card" aria-labelledby="artifact-title">
+          <h2 id="artifact-title">当前 Artifact</h2>
+          <p>这是服务器已确认的当前提交，本次失败没有改变它。</p>
+          <div class="file-box">
+            <div class="file-row"><div class="file-icon">ZIP</div><div><p class="file-name">week-2-project.zip</p><p class="file-meta">12.4 MB</p></div></div>
+            <div class="artifact-status"><strong>按时提交</strong><span>2026-08-14 21:06</span></div>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </section>
+
+  <nav class="prototype-switcher" aria-label="原型状态切换">
+    <button type="button" id="previous" aria-label="上一个状态">←</button>
+    <div class="variant-label" id="variant-label">A · 教师 Activity Open</div>
+    <button type="button" id="next" aria-label="下一个状态">→</button>
+  </nav>
+
+  <script>
+    (function () {
+      var variants = ["A", "B", "C"];
+      var names = { A: "教师 Activity Open", B: "学生 Response Unknown / Locked", C: "Assignment Workspace Changed" };
+      var params = new URLSearchParams(window.location.search);
+      var current = variants.indexOf(params.get("variant")) >= 0 ? params.get("variant") : "A";
+      if (params.get("capture") === "1") document.body.classList.add("capture");
+
+      function render(nextVariant) {
+        current = nextVariant;
+        document.querySelectorAll("[data-variant]").forEach(function (screen) {
+          screen.classList.toggle("active", screen.getAttribute("data-variant") === current);
+        });
+        document.getElementById("variant-label").textContent = current + " · " + names[current];
+        document.title = names[current] + " · Classroom Tool 原型";
+        params.set("variant", current);
+        history.replaceState(null, "", "?" + params.toString());
+      }
+
+      function cycle(direction) {
+        var index = variants.indexOf(current);
+        render(variants[(index + direction + variants.length) % variants.length]);
+      }
+
+      document.getElementById("previous").addEventListener("click", function () { cycle(-1); });
+      document.getElementById("next").addEventListener("click", function () { cycle(1); });
+      document.addEventListener("keydown", function (event) {
+        var target = event.target;
+        if (target && (target.matches("input, textarea, [contenteditable='true']"))) return;
+        if (event.key === "ArrowLeft") cycle(-1);
+        if (event.key === "ArrowRight") cycle(1);
+      });
+      render(current);
+    }());
+  </script>
+</body>
+</html>

@@ -1,0 +1,202 @@
+.panel {
+  min-width: 0;
+  max-width: 100%;
+}
+.toolbar {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 1rem;
+}
+.toolbar label,
+.form label {
+  display: grid;
+  gap: 0.375rem;
+  font-weight: 600;
+}
+.toolbar input,
+.toolbar select,
+.form input {
+  border: 1px solid var(--border-default);
+  border-radius: 0.5rem;
+  background: var(--surface-default);
+  color: var(--text-primary);
+  padding: 0.625rem;
+  font: inherit;
+  min-height: 2.75rem;
+}
+.toolbar input:not([type="checkbox"]) {
+  min-width: min(17rem, 65vw);
+}
+.toolbar label:has(input[type="checkbox"]) {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  flex: 1 1 22rem;
+  font-size: 0.875rem;
+}
+.toolbar input[type="checkbox"] {
+  width: 20px;
+  min-width: 20px;
+  height: 20px;
+  min-height: 20px;
+  padding: 0;
+  flex: 0 0 20px;
+}
+.toolbar {
+  gap: 0.6rem;
+}
+.toolbar label {
+  font-size: 0.875rem;
+  min-width: 0;
+}
+.toolbar select {
+  max-width: 100%;
+}
+.tableRegion th {
+  background: #f5f6fb;
+}
+
+.tableRegion {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: 1rem;
+}
+.tableRegion table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 0.875rem;
+}
+.tableRegion th,
+.tableRegion td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-default);
+  text-align: start;
+  vertical-align: middle;
+}
+.tableRegion th {
+  font-weight: 600;
+}
+.tableRegion td,
+.tableRegion th {
+  white-space: nowrap;
+}
+.caption {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem;
+}
+.audit {
+  padding-inline-start: 1.5rem;
+  line-height: 1.8;
+}
+.dialog {
+  background: var(--surface-default);
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  width: min(32rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+}
+.dialog::backdrop {
+  background: rgb(10 20 30 / 50%);
+}
+.form {
+  display: grid;
+  gap: 1rem;
+}
+.form input[readonly] {
+  opacity: 0.75;
+}
+
+.panel [hidden] {
+  display: none;
+}
+.panel[data-presentation] > section {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.panel[data-presentation] > section > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .panel[data-presentation] .toolbar {
+    align-items: stretch;
+  }
+  .panel[data-presentation] .toolbar label {
+    flex: 1 1 100%;
+  }
+  .panel[data-presentation] .toolbar input:not([type="checkbox"]),
+  .panel[data-presentation] .toolbar select {
+    width: 100%;
+    min-width: 0;
+  }
+}
+
+.secondary {
+  color: #596b8c;
+  font-size: 12px;
+  margin-top: 5px;
+}
+.form fieldset {
+  min-width: 0;
+  border: 1px solid #e7e3de;
+  border-radius: 8px;
+  padding: 16px;
+}
+@media (max-width: 600px) {
+  .panel[data-presentation] .tableRegion:has([data-label]) {
+    overflow: visible;
+  }
+  .panel[data-presentation]
+    .tableRegion:has([data-label])
+    :is(table, tbody, tr, th, td) {
+    display: block;
+    width: auto;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  .panel[data-presentation] .tableRegion:has([data-label]) thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .panel[data-presentation] .tableRegion:has([data-label]) tr {
+    border: 1px solid #e7e3de;
+    border-radius: 10px;
+    padding: 10px;
+    margin: 14px 0;
+  }
+  .panel[data-presentation] .tableRegion:has([data-label]) :is(th, td) {
+    border: 0;
+    background: white;
+    padding: 7px;
+  }
+  .panel[data-presentation] [data-label]::before {
+    content: attr(data-label);
+    display: block;
+    color: #596b8c;
+    font-size: 12px;
+    font-weight: 400;
+  }
+}

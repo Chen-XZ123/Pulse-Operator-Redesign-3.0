@@ -1,0 +1,156 @@
+.center {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+  color: var(--text-primary, #10133b);
+}
+.center h1,
+.center h2,
+.center h3 {
+  margin: 0;
+}
+.center h1 {
+  font-size: 26px;
+}
+.center h2 {
+  font-size: 19px;
+}
+.center h3 {
+  font-size: 16px;
+}
+.center p {
+  line-height: 1.6;
+}
+.panel {
+  background: white;
+  border: 1px solid var(--border-subtle, #dddfee);
+  border-radius: 12px;
+  padding: 20px;
+  min-width: 0;
+}
+.header,
+.actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.item {
+  padding: 20px 0;
+  border-top: 1px solid var(--border-subtle, #dddfee);
+  overflow-wrap: anywhere;
+}
+.item:last-child {
+  padding-bottom: 0;
+}
+.item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+}
+.item input {
+  width: 20px;
+  height: 20px;
+  accent-color: #0d00b2;
+  flex-shrink: 0;
+}
+.muted {
+  color: var(--text-secondary, #626782);
+  font-size: 14px;
+}
+.error {
+  color: #963625;
+  overflow-wrap: anywhere;
+}
+.destination {
+  display: grid;
+  gap: 16px;
+}
+.destination label {
+  display: grid;
+  gap: 8px;
+}
+.destination select,
+.center input[type="file"] {
+  max-width: 100%;
+  min-height: 44px;
+  padding: 10px;
+  color: inherit;
+  background: white;
+  border: 1px solid #aeb1cb;
+  border-radius: 7px;
+  font: inherit;
+}
+.destination fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+  min-width: 0;
+  display: grid;
+  gap: 14px;
+}
+.destination fieldset:disabled {
+  opacity: 0.7;
+}
+.upload {
+  text-align: center;
+  padding: 32px 20px;
+  border: 2px dashed #aeb1cb;
+}
+.upload label {
+  display: grid;
+  justify-items: center;
+  gap: 16px;
+}
+.preview {
+  width: min(850px, calc(100vw - 32px));
+  max-height: 85dvh;
+  padding: 24px;
+  border: 1px solid #dddfee;
+  border-radius: 12px;
+  color: #10133b;
+}
+.preview::backdrop {
+  background: rgb(16 19 59 / 45%);
+}
+.preview header {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  align-items: start;
+}
+.preview summary {
+  cursor: pointer;
+  padding: 12px 0;
+}
+.table {
+  overflow-x: auto;
+}
+.table table {
+  border-collapse: collapse;
+  width: 100%;
+}
+.table th,
+.table td {
+  border: 1px solid #dddfee;
+  padding: 10px;
+  text-align: left;
+}
+.center :focus-visible,
+.preview :focus-visible {
+  outline: 3px solid #0d00b2;
+  outline-offset: 3px;
+}
+@media (max-width: 600px) {
+  .panel {
+    padding: 16px;
+  }
+  .preview {
+    padding: 16px;
+  }
+  .actions > button {
+    flex: 1 1 auto;
+  }
+}

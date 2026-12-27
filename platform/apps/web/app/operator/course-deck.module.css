@@ -1,0 +1,594 @@
+.library {
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+  color: var(--text-primary, #15193a);
+}
+.heading,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.heading {
+  justify-content: space-between;
+}
+.heading h2,
+.heading h3 {
+  margin: 0;
+}
+.library p {
+  line-height: 1.6;
+  margin: 6px 0;
+}
+.panel pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.list li,
+.panel {
+  border: 1px solid var(--border-subtle, #dddfea);
+  border-radius: 10px;
+  background: var(--surface, white);
+  padding: 16px;
+}
+.editor {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 20px;
+  align-items: start;
+}
+.preview {
+  width: 100%;
+  aspect-ratio: 16/9;
+  min-height: 0;
+  overflow: hidden;
+  background: white;
+}
+.preview > * {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: 16/9;
+}
+.fields {
+  display: grid;
+  gap: 14px;
+}
+.fields label,
+.binding label {
+  display: grid;
+  gap: 8px;
+}
+.fields textarea,
+.library select,
+.binding select {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #d5d0ca;
+  border-radius: 6px;
+  padding: 10px;
+  font: inherit;
+  color: inherit;
+  background: white;
+}
+.fields textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+.summary {
+  background: #f5f6fa;
+  border: 1px solid #e7e3de;
+  border-radius: 8px;
+  overflow-wrap: anywhere;
+}
+.summary > summary {
+  padding: 10px 16px;
+  min-height: 44px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.summary > div,
+.summary > p {
+  padding: 0 16px 14px;
+  white-space: pre-wrap;
+}
+.binding {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding: 12px 20px;
+}
+.binding fieldset {
+  min-inline-size: 0;
+  max-width: 100%;
+}
+.version {
+  color: #555c80;
+  font-size: 13px;
+}
+.consoleGrid {
+  min-height: 0;
+}
+.consolePreview {
+  min-width: 0;
+}
+.consoleFooter {
+  margin-top: auto;
+  flex: 0 1 auto;
+  min-height: 0;
+  max-height: 38%;
+  overflow: auto;
+  overscroll-behavior: contain;
+}
+.consoleFooter .notes {
+  margin: 0;
+  height: auto;
+  max-height: 180px;
+  overflow: auto;
+  padding: 10px 12px;
+}
+.consoleFooter .notes h3 {
+  margin: 0;
+}
+.consoleFooter .notes > p {
+  margin: 4px 0;
+}
+.consoleFooter > details > p {
+  max-height: 160px;
+  overflow: auto;
+}
+.bindingRow {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.bindingRow label {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex: 1;
+  min-width: min(100%, 240px);
+}
+.bindingRow select {
+  flex: 1;
+}
+.handQueue {
+  padding: 12px;
+}
+.handQueue h2 {
+  margin: 0;
+  font-size: 14px;
+}
+.handQueue ol {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.handQueue li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.handQueue li > div {
+  display: flex;
+  gap: 4px;
+  margin-left: auto;
+}
+.handQueue button {
+  min-height: 36px;
+  padding: 6px 8px;
+}
+@media (max-width: 950px) {
+  .editor {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 600px) {
+  .library {
+    padding: 12px;
+  }
+  .handQueue button {
+    min-height: 44px;
+  }
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+.reload {
+  margin: 0;
+}
+.handQueue > section {
+  padding: 12px;
+}
+.handQueue > section > ol {
+  margin: 8px 0 0;
+  gap: 4px;
+}
+.handQueue > section > ol > li {
+  padding: 6px 0;
+  margin: 0;
+  gap: 4px;
+}
+.handQueue > section > ol > li > div {
+  margin-block: 0;
+  gap: 4px;
+}
+
+.libraryFilters {
+  display: flex;
+  gap: 16px;
+  align-items: end;
+  flex-wrap: wrap;
+}
+.libraryFilters label {
+  display: grid;
+  gap: 6px;
+  flex: 1 1 220px;
+}
+.libraryFilters input {
+  font: inherit;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #d5d0ca;
+  border-radius: 6px;
+  min-width: 0;
+  width: 100%;
+}
+
+/* Course library controls share two compact rows before the deck list. */
+.libraryHeading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.libraryHeading h2 {
+  margin: 0;
+  font-size: 1.25rem;
+}
+.uploadTools {
+  display: flex;
+  flex: 1;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.uploadLabel {
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.uploadTools input[type="file"] {
+  width: 240px;
+  max-width: 100%;
+  min-width: 0;
+  font: inherit;
+  font-size: 0.85rem;
+}
+.uploadTools .actions {
+  gap: 8px;
+}
+.updateTitle {
+  max-width: 180px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+.library .libraryFilters {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.library .libraryFilters label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.library .libraryFilters label:first-child {
+  flex: 1;
+  max-width: 560px;
+  min-width: 0;
+}
+.libraryFilters input {
+  min-width: 0;
+}
+.library .libraryFilters select {
+  width: auto;
+}
+.list .deckRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+}
+.deckRow .heading {
+  flex: 1;
+  min-width: 0;
+  justify-content: flex-start;
+  gap: 4px 12px;
+}
+.deckRow h3 {
+  font-size: 1rem;
+  overflow-wrap: anywhere;
+}
+.deckRow .heading > span {
+  font-size: 0.8rem;
+  color: var(--text-secondary, #555c80);
+  white-space: nowrap;
+}
+.deckRow .actions {
+  flex: none;
+  gap: 4px;
+}
+@media (max-width: 900px) {
+  .uploadTools {
+    flex-basis: 100%;
+    order: 1;
+  }
+  .libraryHeading > button {
+    margin-left: auto;
+  }
+  .list .deckRow {
+    flex-wrap: wrap;
+  }
+  .deckRow .heading {
+    flex-basis: 100%;
+  }
+  .deckRow .actions {
+    flex-basis: 100%;
+    min-width: 0;
+    max-width: 100%;
+  }
+}
+@media (max-width: 600px) {
+  .library {
+    padding: 12px;
+    gap: 12px;
+  }
+  .library .libraryFilters {
+    flex-wrap: wrap;
+  }
+  .library .libraryFilters label:first-child {
+    flex-basis: 100%;
+  }
+}
+
+.languageControl {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+}
+.languageControl select {
+  min-height: 44px;
+  max-width: 8rem;
+}
+
+.uploadTools > select {
+  width: auto;
+  max-width: 10rem;
+}
+.uploadTools > label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+.uploadTools > label select {
+  width: auto;
+}
+
+/* Separate importing from browsing and show each deck's actual classroom use. */
+.libraryHeading {
+  justify-content: space-between;
+}
+.uploadCard {
+  padding: 20px;
+  border: 1px solid var(--border-subtle, #dddfea);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+  min-width: 0;
+}
+.uploadHeading {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.uploadHeading h3 {
+  margin: 0;
+  font-size: 16px;
+}
+.uploadHeading h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.4;
+}
+.uploadHeading h2:focus {
+  outline: none;
+}
+.uploadState,
+.uploadHelp,
+.selectedFiles,
+.archiveHelp {
+  color: var(--text-secondary);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.uploadHelp {
+  flex: 1 1 240px;
+  margin: 0;
+}
+.selectedFiles {
+  margin: 16px 0 0;
+}
+.archiveHelp {
+  margin: 0;
+}
+.uploadCard .uploadTools {
+  margin-bottom: 24px;
+}
+.uploadCard > p {
+  color: var(--text-secondary, #626782);
+  font-size: 13px;
+  margin: 8px 0 18px;
+}
+.uploadCard .uploadTools {
+  align-items: end;
+  gap: 16px;
+}
+.uploadCard .uploadTools > label {
+  display: grid;
+  gap: 8px;
+  align-items: start;
+  white-space: normal;
+}
+.uploadCard .uploadTools select {
+  width: 100%;
+  min-height: 44px;
+}
+.uploadCard .packageInput {
+  flex: 0 1 320px;
+  min-width: 0;
+}
+.uploadCard input[type="file"] {
+  width: 100%;
+  min-height: 44px;
+  padding: 4px;
+  border: 1px solid #dddfea;
+  border-radius: 6px;
+  background: #f7f8fc;
+}
+.uploadCard input::file-selector-button {
+  min-height: 34px;
+  border: 1px solid #aeb1cb;
+  background: white;
+  border-radius: 4px;
+  color: inherit;
+  font: inherit;
+  margin-right: 8px;
+}
+.list .deckRow {
+  flex-wrap: wrap;
+  align-items: center;
+  padding: 18px;
+  gap: 16px 24px;
+}
+.deckInfo {
+  flex: 1 1 290px;
+  min-width: 0;
+}
+.deckRow .heading {
+  align-items: baseline;
+}
+.deckRow .actions {
+  flex: 0 1 auto;
+  flex-wrap: wrap;
+  max-width: 620px;
+  gap: 6px;
+}
+.usage {
+  margin-top: 12px;
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text-secondary, #626782);
+  line-height: 1.6;
+}
+.usedBadge {
+  justify-self: start;
+  border-radius: 5px;
+  padding: 2px 7px;
+  background: #eeedff;
+  color: #1500bd;
+}
+.usage ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.list .usage li {
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  overflow-wrap: anywhere;
+}
+.usage li > span {
+  color: #1500bd;
+}
+@media (max-width: 900px) {
+  .deckRow .actions {
+    flex-basis: 100%;
+    max-width: none;
+  }
+}
+@media (max-width: 600px) {
+  .uploadCard {
+    padding: 16px;
+  }
+  .uploadCard .uploadTools {
+    gap: 12px;
+  }
+  .uploadCard .uploadTools > label {
+    flex: 1 1 120px;
+  }
+  .uploadCard .uploadTools > .packageInput {
+    flex-basis: 100%;
+  }
+  .uploadCard .actions,
+  .uploadCard .actions button {
+    width: 100%;
+  }
+}
+
+/* Explicit deck context for the standalone attachment workspace. */
+.library .currentDeck {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px;
+  padding: 16px 20px;
+  border: 1px solid var(--border-focus);
+  border-inline-start: 4px solid var(--action-primary);
+  border-radius: 8px;
+  background: var(--surface-brand-subtle);
+  color: var(--action-primary);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.currentDeck strong { font-weight: 600; }
+
+/* Align the attachment workspace with the classroom context above it. */
+.library[data-attachments-workspace="true"] {
+  padding-inline: 0;
+}

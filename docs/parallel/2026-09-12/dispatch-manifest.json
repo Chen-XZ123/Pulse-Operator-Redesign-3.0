@@ -1,0 +1,62 @@
+{
+  "format": 1,
+  "docs_repository": "/home/kk/code/project/Vibe-Coding-Class-Tool",
+  "requirements_commit": "96993f61c60e9234e5f7e90d10652c6ddbe71a2d",
+  "application_base": "e85db97ba9eea87ceef004634c07ab0317cbb264",
+  "old_upstream_lock_commit": "a69664dd2fc2710b95be4cab607783cdf21c015b",
+  "lanes": {
+    "a": {
+      "worktree": "/home/kk/code/project/.worktrees/gbu-20260912-a-teacher-control",
+      "branch": "codex/20260912-a-teacher-control",
+      "prompt": "/home/kk/code/project/Vibe-Coding-Class-Tool/docs/parallel/2026-09-12/prompts/agent-a.md"
+    },
+    "b": {
+      "worktree": "/home/kk/code/project/.worktrees/gbu-20260912-b-template-archive",
+      "branch": "codex/20260912-b-template-archive",
+      "prompt": "/home/kk/code/project/Vibe-Coding-Class-Tool/docs/parallel/2026-09-12/prompts/agent-b.md"
+    },
+    "c": {
+      "worktree": "/home/kk/code/project/.worktrees/gbu-20260912-c-teaching-console",
+      "branch": "codex/20260912-c-teaching-console",
+      "prompt": "/home/kk/code/project/Vibe-Coding-Class-Tool/docs/parallel/2026-09-12/prompts/agent-c.md"
+    }
+  },
+  "frozen_files": {
+    "docs/parallel/2026-09-12/README.md": {
+      "blob": "5f8604a5d9c9ab7ed22296618733ce28ee419e53",
+      "sha256": "b513774c2a1962f9782c5ebf8ea4f11af9fc9ad4016f6e12a15ce0c6d3632732"
+    },
+    "docs/parallel/2026-09-12/lane-a.md": {
+      "blob": "792bc020d52659a9867a2072e757560c4ec69a2f",
+      "sha256": "772d30ec1217f4f01ccdb96c76c6775010b70718e742233a49d72ef0d3602bb2"
+    },
+    "docs/parallel/2026-09-12/lane-b.md": {
+      "blob": "1bb5caef192d919f622016bfa003b4936d98fb70",
+      "sha256": "2292dda883b4a77b4235912cc1a894fa7e82a2b43c8c910fac67c8d403d682b3"
+    },
+    "docs/parallel/2026-09-12/lane-c.md": {
+      "blob": "6b676204b33b788e89da5b4f6e380352eff8a481",
+      "sha256": "73f5d660578773f9169353b1e1b09ac04e4c8cc4ccdf788dc3e9ae88cc62b3f9"
+    },
+    "docs/parallel/2026-09-12/handoff-template.md": {
+      "blob": "f89f29d3fcfd6c4f47dca4048af02545b0f9fdb9",
+      "sha256": "2e499bc3c93317c2a11cdb23c7f08b92b61719eda5f818aaa44e27aa6cca929f"
+    },
+    "docs/parallel/2026-09-12/integration-acceptance.md": {
+      "blob": "bb18bfed4db197a7947227be339598da20d98e94",
+      "sha256": "39a2a3c6633f647cd3e5140290a027da129d0fea0b5462f83afc5b4e4c44aa3c"
+    },
+    "docs/parallel/2026-09-12/with-heavy-gate.sh": {
+      "blob": "f49b85df8e210cd9695d9a4a0379c7f60f17aafb",
+      "sha256": "73871efff370a2bf3fb97c0a0be4ba43a6f1c491713eb67cb87fb77859749d13"
+    },
+    "docs/mvp/teacher-control-ta-werewolf-2026-09-12.md": {
+      "blob": "24b6348babc84f4510a3ebacd07c0d597fa714be",
+      "sha256": "5644ae7f6bca2258bcee155a95b265762c6fa9e0fde1f08d883b2003e82dfdbc"
+    },
+    "docs/mvp/teaching-console-template-archive-2026-09-12.md": {
+      "blob": "bb3afa338d22317fea6440a03e882c87efeb1a1f",
+      "sha256": "5412eab24d61b38d5d1b2eaf0cdd24f9a700757ae821d04c349703cf02a4f576"
+    }
+  }
+}

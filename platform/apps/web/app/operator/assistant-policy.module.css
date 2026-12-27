@@ -1,0 +1,37 @@
+.control {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  border: 1px solid var(--border, #dddfee);
+  border-radius: 12px;
+  background: var(--surface, #fff);
+  color: var(--text, #10133b);
+}
+
+.control p {
+  margin: 4px 0;
+}
+
+.control small {
+  color: var(--muted, #56577b);
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  flex-shrink: 0;
+}
+
+@media (max-width: 620px) {
+  .control {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .actions > button {
+    flex: 1;
+  }
+}

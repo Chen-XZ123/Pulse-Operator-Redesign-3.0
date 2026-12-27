@@ -1,0 +1,22 @@
+[
+  {
+    "source": "/tmp/codex-clipboard-9dcb63f1-1dbb-4e11-8bae-f4565e5bd08d.png",
+    "file": "01-library.png",
+    "sha256": "53fac165234f58b928e2d6bf811c6ea176b956d3a4b1363f98ffa543a8660f7c"
+  },
+  {
+    "source": "/tmp/codex-clipboard-a5c99194-c514-4d17-b6b1-c2cc09f4fd40.png",
+    "file": "02-teaching-content-error.png",
+    "sha256": "2339ba7184b08451a0e700bc2640207f7c5fc896bfbe5a3e08153422d1981a11"
+  },
+  {
+    "source": "/tmp/codex-clipboard-46c3b7be-b4a6-4131-9de2-f96f4dfd30fc.png",
+    "file": "03-activities-binding.png",
+    "sha256": "6474a9223b1128e44a76184897bb2460096b1db397ad51101a06ba82d965e6a7"
+  },
+  {
+    "source": "/tmp/codex-clipboard-7dc853f5-112c-43f4-acdf-9149048bda6f.png",
+    "file": "04-library-actions.png",
+    "sha256": "e2d6eb74f4e24a4cce8526051aeb92c64f3046abdd24544aabbb10000cb1a84d"
+  }
+]

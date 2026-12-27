@@ -1,0 +1,316 @@
+.library {
+  display: grid;
+  gap: 20px;
+}
+.library > header {
+  margin-bottom: 0;
+}
+.library > header p {
+  margin: 8px 0 0;
+  color: var(--text-secondary, #626782);
+  line-height: 1.6;
+}
+.browse,
+.importPanel,
+.review,
+.editor {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.toolbar,
+.editorHeading,
+.timingHeader,
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+.toolbar > span,
+.editorHeading > span,
+.footer > span,
+.hint {
+  font-size: 13px;
+  color: var(--text-secondary, #626782);
+  line-height: 1.6;
+}
+.toolbar label {
+  flex: 0 1 420px;
+}
+.editor label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+}
+.toolbar input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 10px 12px;
+  font: inherit;
+  color: inherit;
+  background: white;
+  border: 1px solid #aeb1cb;
+  border-radius: 7px;
+}
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 12px;
+}
+.examRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 20px;
+  border: 1px solid var(--border-subtle, #dddfee);
+  border-radius: 10px;
+}
+.examRow > div {
+  min-width: 0;
+  flex: 1 1 260px;
+}
+.examRow h3 {
+  margin: 0;
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+.examRow p {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: var(--text-secondary, #626782);
+}
+.empty {
+  padding: 48px 20px;
+  text-align: center;
+  background: #f7f8fc;
+  border-radius: 10px;
+}
+.editorHeading h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.importFile {
+  padding: 20px;
+  background: #f7f8fc;
+  border: 1px solid #dddfee;
+  border-radius: 10px;
+}
+.importFile input {
+  max-width: 100%;
+  font: inherit;
+}
+.importFile span {
+  font-size: 13px;
+  color: var(--text-secondary, #626782);
+}
+.timing {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+  margin: 0;
+  border: 1px solid #dddfee;
+  padding: 20px;
+  background: #f7f8fc;
+  border-radius: 10px;
+}
+.timing h4 {
+  margin: 0;
+  font-size: 17px;
+  overflow-wrap: anywhere;
+}
+.timing p {
+  font-size: 13px;
+  color: var(--text-secondary, #626782);
+  margin-bottom: 0;
+}
+.timing legend {
+  padding: 0 8px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.questionTimers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 16px;
+  padding-top: 16px;
+  border-top: 1px solid #dddfee;
+}
+.library .questionTimers input[type="number"] {
+  width: 100%;
+  min-height: 44px;
+}
+.questions {
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.questions > h4 {
+  margin: 4px 0 0;
+  font-size: 17px;
+}
+.questionCard {
+  border: 1px solid #dddfee;
+  border-radius: 10px;
+  padding: 24px;
+  display: grid;
+  gap: 20px;
+  min-width: 0;
+}
+.questionHeading {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: baseline;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e6ef;
+}
+.questionHeading h5 {
+  margin: 0;
+  font-size: 17px;
+}
+.questionHeading > span {
+  font-size: 13px;
+  color: var(--text-secondary, #626782);
+}
+.markdown {
+  min-width: 0;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+.markdown > :first-child {
+  margin-top: 0;
+}
+.markdown > :last-child {
+  margin-bottom: 0;
+}
+.markdown p {
+  margin: 0 0 12px;
+}
+.markdown ul,
+.markdown ol {
+  padding-left: 24px;
+}
+.markdown li + li {
+  margin-top: 6px;
+}
+.markdown pre {
+  overflow: auto;
+  padding: 12px;
+  border-radius: 6px;
+  background: #f5f6fa;
+}
+.markdown code {
+  font-size: 0.9em;
+}
+.markdown blockquote {
+  border-left: 3px solid #d0ccef;
+  padding-left: 16px;
+  margin-left: 0;
+}
+.tableScroll {
+  overflow-x: auto;
+  min-width: 0;
+  max-width: 100%;
+}
+.tableScroll table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+.tableScroll th,
+.tableScroll td {
+  padding: 12px;
+  border: 1px solid #dddfee;
+  text-align: left;
+  vertical-align: top;
+}
+.tableScroll thead th {
+  background: #f5f6fa;
+}
+.previewOptions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.previewOptions > li {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  border: 1px solid #e2e3ed;
+  border-radius: 7px;
+  padding: 12px 16px;
+}
+.previewOptions b {
+  color: #1500bd;
+}
+.answerPreview {
+  padding-top: 14px;
+  border-top: 1px solid #e5e6ef;
+}
+.answerPreview summary {
+  cursor: pointer;
+  min-height: 44px;
+  font-size: 14px;
+  color: var(--text-secondary, #626782);
+}
+.answerPreview h6 {
+  font-size: 14px;
+  margin: 20px 0 12px;
+}
+.footer {
+  padding-top: 16px;
+  border-top: 1px solid #dddfee;
+}
+.review > .footer {
+  justify-content: flex-end;
+}
+@media (max-width: 600px) {
+  .examRow,
+  .questionCard,
+  .timing,
+  .importFile {
+    padding: 16px;
+  }
+  .examRow > button {
+    width: 100%;
+  }
+  .toolbar label {
+    flex-basis: 100%;
+  }
+}
+
+.classTiming {
+  padding: 12px;
+}
+.timingHint {
+  margin: 0 0 8px;
+  font-size: 0.875rem;
+  color: var(--text-secondary, #626782);
+}
+.timingBar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 8px;
+}
+.timingBar > label {
+  flex: 0 1 5rem;
+  min-width: 4rem;
+}
+.timingBar input[type="number"] {
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+.timingBar > button {
+  flex: 0 0 auto;
+}

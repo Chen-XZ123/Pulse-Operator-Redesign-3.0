@@ -1,0 +1,846 @@
+.shell {
+  width: min(100%, var(--layout-operator-max));
+  min-height: 100dvh;
+  margin-inline: auto;
+  padding: max(var(--ct-space-32), env(safe-area-inset-top))
+    max(var(--ct-space-16), env(safe-area-inset-right))
+    max(var(--ct-space-32), env(safe-area-inset-bottom))
+    max(var(--ct-space-16), env(safe-area-inset-left));
+}
+
+.student {
+  max-width: var(--layout-student-max);
+}
+
+.display-setup,
+.display-live {
+  width: 100%;
+  max-width: none;
+  padding: max(var(--layout-display-safe), env(safe-area-inset-top))
+    max(var(--layout-display-safe), env(safe-area-inset-right))
+    max(var(--layout-display-safe), env(safe-area-inset-bottom))
+    max(var(--layout-display-safe), env(safe-area-inset-left));
+}
+
+.display-live {
+  overflow: hidden;
+}
+
+.roleHeader {
+  display: grid;
+  grid-template-areas:
+    "identity tools"
+    "heading heading";
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--ct-space-16) var(--ct-space-24);
+  padding-bottom: var(--ct-space-20);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.identity {
+  display: flex;
+  grid-area: identity;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--ct-space-8);
+  min-height: var(--ct-header-student-size);
+}
+
+.product,
+.roleLabel,
+.headerSummary {
+  margin: 0;
+}
+
+.product {
+  color: var(--text-primary);
+  font-weight: var(--ct-font-weight-bold);
+}
+
+.roleLabel {
+  padding-inline-start: var(--ct-space-8);
+  border-inline-start: 1px solid var(--border-default);
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-medium);
+}
+
+.headingGroup {
+  grid-area: heading;
+  max-width: var(--layout-body-measure);
+}
+
+.headingGroup h1 {
+  max-width: 24ch;
+  margin: 0;
+  font-size: var(--type-page-size);
+  font-weight: var(--ct-font-weight-semibold);
+  line-height: var(--ct-line-height-heading);
+}
+
+.headerSummary {
+  max-width: 60ch;
+  margin-top: var(--ct-space-8);
+  color: var(--text-secondary);
+  font-size: var(--ct-font-size-18);
+}
+
+.headerTools {
+  display: flex;
+  grid-area: tools;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: flex-end;
+  gap: var(--ct-space-12);
+}
+
+.student .roleHeader {
+  grid-template-areas: "identity tools" "heading heading";
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+
+.student .headerTools {
+  flex-direction: column;
+  align-items: flex-end;
+  max-width: 100%;
+}
+
+.connection {
+  min-height: var(--ct-target-min);
+  display: inline-flex;
+  align-items: center;
+}
+
+.phaseRail {
+  margin-block: var(--ct-space-16) var(--ct-space-24);
+  overflow: hidden;
+}
+
+.phaseRail ol {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.phaseRail li {
+  position: relative;
+  display: grid;
+  gap: var(--ct-space-4);
+  min-width: 0;
+  padding-inline-end: var(--ct-space-8);
+  color: var(--text-muted);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-line-height);
+}
+
+.phaseRail li::before {
+  position: absolute;
+  z-index: 0;
+  inset-block-start: 5px;
+  inset-inline: 0;
+  height: 2px;
+  background: var(--border-default);
+  content: "";
+}
+
+.phaseRail li:first-child::before {
+  inset-inline-start: 6px;
+}
+
+.phaseRail li:last-child::before {
+  inset-inline-end: calc(100% - 6px);
+}
+
+.phaseMarker {
+  z-index: 1;
+  inline-size: 12px;
+  block-size: 12px;
+  border: 2px solid var(--border-default);
+  border-radius: var(--ct-radius-pill);
+  background: var(--surface-canvas);
+}
+
+.phaseReached {
+  color: var(--text-primary) !important;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.phaseReached::before,
+.phaseReached .phaseMarker {
+  border-color: var(--action-primary);
+  background: var(--action-primary);
+}
+
+.phaseRail li:last-child[aria-current="step"] .phaseMarker {
+  border-color: var(--status-accent-text);
+  background: var(--status-accent-text);
+}
+
+.statusBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ct-space-8);
+  min-height: var(--badge-min-height);
+  padding: var(--ct-space-4) var(--badge-padding-inline);
+  border: 1px solid currentcolor;
+  border-radius: var(--badge-radius);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+  line-height: var(--type-label-line-height);
+}
+
+.statusMark {
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border: 1px solid currentcolor;
+  border-radius: var(--ct-radius-pill);
+  background: currentcolor;
+}
+
+.statusBadge[data-tone="info"] {
+  color: var(--status-info-text);
+  background: var(--status-info-surface);
+}
+
+.statusBadge[data-tone="success"] {
+  color: var(--status-success-text);
+  background: var(--status-success-surface);
+}
+
+.statusBadge[data-tone="warning"] {
+  color: var(--status-warning-text);
+  background: var(--status-warning-surface);
+}
+
+.statusBadge[data-tone="danger"] {
+  color: var(--status-danger-text);
+  background: var(--status-danger-surface);
+}
+
+.statusBadge[data-tone="accent"] {
+  color: var(--status-accent-text);
+  background: var(--status-accent-surface);
+}
+
+.taskCard {
+  padding: var(--card-operator-padding);
+  border: 1px solid var(--card-border);
+  border-radius: var(--card-radius);
+  background: var(--card-background);
+}
+
+.taskCard > :first-child {
+  margin-top: 0;
+}
+
+.taskCard > :last-child {
+  margin-bottom: 0;
+}
+
+.taskCard[data-state="active"] {
+  border-inline-start: 4px solid var(--action-primary);
+}
+
+.taskCard[data-state="disabled"] {
+  color: var(--text-muted);
+  background: var(--surface-muted);
+}
+
+.taskCard[data-state="pending"] {
+  border-color: var(--border-strong);
+  background: var(--surface-subtle);
+}
+
+.taskCard[data-state="error"] {
+  border-inline-start: 4px solid var(--status-danger-text);
+  background: var(--status-danger-surface);
+}
+
+.taskCard[data-state="confirmed"] {
+  border-inline-start: 4px solid var(--status-success-text);
+  background: var(--status-success-surface);
+}
+
+.metric {
+  display: grid;
+  align-content: start;
+  gap: var(--ct-space-4);
+  min-width: 0;
+  padding: var(--ct-space-16);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+  background: var(--surface-default);
+}
+
+.metricLabel,
+.metricDetail {
+  color: var(--text-muted);
+  font-size: var(--type-label-size);
+  line-height: var(--type-label-line-height);
+}
+
+.metricValue {
+  overflow-wrap: anywhere;
+  font-family: var(--type-numeric-family);
+  font-size: var(--metric-value-size);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--ct-font-weight-semibold);
+  line-height: var(--ct-line-height-tight);
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--button-gap);
+  min-width: var(--ct-target-min);
+  min-height: var(--button-height);
+  padding-inline: var(--button-padding-inline);
+  transition: var(--button-transition);
+}
+
+.button[data-prominent="true"] {
+  min-height: var(--button-prominent-height);
+}
+
+.button[data-pending="true"] {
+  cursor: wait;
+}
+
+.primary {
+  color: var(--action-primary-text);
+  border-color: var(--action-primary);
+  background: var(--action-primary);
+}
+
+.primary:hover:not(:disabled) {
+  border-color: var(--action-primary-hover);
+  background: var(--action-primary-hover);
+}
+
+.secondary,
+.quiet,
+.destructive {
+  color: var(--action-secondary-text);
+  border-color: var(--border-default);
+  background: var(--action-secondary);
+}
+
+.secondary:hover:not(:disabled),
+.quiet:hover:not(:disabled) {
+  color: var(--action-secondary-text);
+  border-color: var(--border-strong);
+  background: var(--action-secondary-hover);
+}
+
+.quiet {
+  border-color: transparent;
+}
+
+.destructive {
+  color: var(--action-destructive);
+  border-color: var(--action-destructive);
+}
+
+.destructive:hover:not(:disabled) {
+  color: var(--action-destructive);
+  border-color: var(--action-destructive);
+  background: var(--action-destructive-hover);
+}
+
+.secondary:active:not(:disabled),
+.quiet:active:not(:disabled),
+.destructive:active:not(:disabled) {
+  color: var(--action-secondary-text);
+  border-color: var(--border-strong);
+  background: var(--surface-muted);
+}
+
+.notice,
+.errorSummary {
+  padding: var(--ct-space-12) var(--ct-space-16);
+  border: 1px solid var(--border-default);
+  border-inline-start-width: var(--notice-edge-width);
+  border-radius: var(--ct-radius-8);
+}
+
+.notice {
+  max-width: var(--layout-body-measure);
+  margin-block: var(--ct-space-12);
+}
+
+.notice[data-tone="info"] {
+  color: var(--status-info-text);
+  border-inline-start-color: var(--status-info-text);
+  background: var(--status-info-surface);
+}
+
+.notice[data-tone="success"] {
+  color: var(--status-success-text);
+  border-inline-start-color: var(--status-success-text);
+  background: var(--status-success-surface);
+}
+
+.notice[data-tone="warning"] {
+  color: var(--status-warning-text);
+  border-inline-start-color: var(--status-warning-text);
+  background: var(--status-warning-surface);
+}
+
+.notice[data-tone="error"],
+.errorSummary {
+  color: var(--status-danger-text);
+  border-inline-start-color: var(--status-danger-text);
+  background: var(--status-danger-surface);
+}
+
+.errorSummary:focus {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-offset);
+}
+
+.errorSummary h2 {
+  margin: 0;
+  font-size: var(--ct-font-size-20);
+}
+
+.errorSummary ul {
+  margin-bottom: 0;
+}
+
+.errorSummary a {
+  display: inline-flex;
+  align-items: center;
+  min-width: var(--ct-target-min);
+  min-height: var(--ct-target-min);
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.dialog {
+  width: var(--dialog-width);
+  max-height: calc(100dvh - var(--ct-space-32));
+  padding: var(--ct-space-24);
+  overflow: auto;
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--ct-radius-12);
+  background: var(--surface-default);
+  box-shadow: var(--dialog-shadow);
+}
+
+.dialog::backdrop {
+  background: var(--surface-scrim);
+}
+
+.dialog h2 {
+  margin-top: 0;
+  font-size: var(--type-section-size);
+  line-height: var(--ct-line-height-heading);
+}
+
+.dialog p {
+  color: var(--text-secondary);
+}
+
+.dialogActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--ct-space-8);
+  margin-top: var(--ct-space-24);
+}
+
+.diagnostics {
+  max-width: var(--layout-body-measure);
+  margin-top: var(--ct-space-24);
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+}
+
+.diagnostics summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--ct-target-min);
+  cursor: pointer;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.diagnostics summary:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-offset);
+}
+
+.diagnosticsBody {
+  padding: var(--ct-space-12) var(--ct-space-16) var(--ct-space-16);
+  overflow-wrap: anywhere;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+  background: var(--surface-subtle);
+}
+
+.diagnosticsBody code,
+.diagnosticsBody dd {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+@media (min-width: 40rem) {
+  .shell {
+    padding-right: max(
+      var(--layout-operator-gutter),
+      env(safe-area-inset-right)
+    );
+    padding-left: max(var(--layout-operator-gutter), env(safe-area-inset-left));
+  }
+
+  .student {
+    padding-right: max(var(--ct-space-24), env(safe-area-inset-right));
+    padding-left: max(var(--ct-space-24), env(safe-area-inset-left));
+  }
+
+  .roleHeader {
+    grid-template-areas: "identity heading tools";
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: start;
+  }
+
+  .headingGroup {
+    padding-inline: var(--ct-space-16);
+  }
+}
+
+@media (max-width: 39.999rem) {
+  .phaseRail li span:last-child {
+    overflow: visible;
+    overflow-wrap: normal;
+    text-overflow: clip;
+    white-space: normal;
+  }
+
+  .dialogActions {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 20rem) {
+  .phaseRail li {
+    padding-inline-end: var(--ct-space-4);
+    font-size: var(--ct-font-size-12);
+  }
+}
+
+@media (prefers-contrast: more) {
+  .roleHeader,
+  .taskCard,
+  .metric,
+  .notice,
+  .errorSummary,
+  .dialog,
+  .diagnostics,
+  .diagnosticsBody,
+  .statusBadge {
+    border-width: 2px;
+  }
+
+  .phaseRail li::before {
+    height: 3px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button,
+  .taskCard,
+  .phaseMarker {
+    transition: none;
+    transform: none;
+  }
+}
+
+@media (forced-colors: active) {
+  .roleHeader,
+  .taskCard,
+  .metric,
+  .notice,
+  .errorSummary,
+  .dialog,
+  .diagnostics,
+  .diagnosticsBody,
+  .statusBadge,
+  .phaseMarker {
+    border-color: CanvasText;
+  }
+
+  .phaseReached::before,
+  .phaseReached .phaseMarker,
+  .phaseRail li:last-child[aria-current="step"] .phaseMarker {
+    border-color: Highlight;
+    background: Highlight;
+  }
+}
+
+/* Compact classroom chrome keeps the active task ahead of account settings. */
+.compactHeader {
+  grid-template-areas: "heading tools";
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--ct-space-12);
+  min-height: var(--ct-header-student-size);
+  padding-bottom: var(--ct-space-12);
+}
+.compactHeader .identity {
+  display: none;
+}
+.compactHeader .headingGroup {
+  padding: 0;
+}
+.compactHeader .headingGroup h1 {
+  font-size: var(--ct-font-size-20);
+}
+.student .compactHeader {
+  grid-template-areas: "heading tools";
+  grid-template-columns: minmax(0, 1fr) auto;
+}
+.accountMenu {
+  grid-area: tools;
+  position: relative;
+}
+.accountMenu > summary {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-8) var(--ct-space-12);
+  border: 1px solid var(--border-default);
+  border-radius: var(--ct-radius-8);
+  cursor: pointer;
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  list-style: none;
+}
+.accountMenu > summary::-webkit-details-marker {
+  display: none;
+}
+
+.accountMenu > summary:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-offset);
+}
+.accountMenuBody {
+  position: absolute;
+  z-index: 20;
+  inset-inline-end: 0;
+  top: calc(100% + var(--ct-space-8));
+  display: grid;
+  gap: var(--ct-space-16);
+  width: min(20rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 7rem);
+  overflow-y: auto;
+  padding: var(--ct-space-16);
+  border: 1px solid var(--border-default);
+  border-radius: var(--ct-radius-12);
+  background: var(--surface-default);
+  box-shadow: var(--ct-shadow-overlay);
+}
+.accountMenuBody > label {
+  margin-top: 0;
+}
+.student.shell {
+  padding-top: max(var(--ct-space-12), env(safe-area-inset-top));
+}
+.compactHeader ~ section .phaseRail {
+  margin-block: var(--ct-space-8);
+}
+@media (min-width: 60rem) {
+  .compactHeader {
+    grid-template-areas: "identity heading tools";
+    grid-template-columns: auto minmax(0, 1fr) auto;
+  }
+  .compactHeader .identity {
+    display: flex;
+    min-height: 0;
+  }
+  .compactHeader .roleLabel {
+    display: none;
+  }
+}
+
+/* Scoped classroom shell, based on the teacher's PULSE V8. */
+.operator {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+}
+.operator > .roleHeader {
+  margin: 0;
+  padding: 12px 24px;
+  min-height: 72px;
+  background: #10133b;
+  color: white;
+  border: 0;
+}
+.operator > .roleHeader .headingGroup h1 {
+  color: white;
+  font-size: 18px;
+}
+.operator > .roleHeader .accountMenu > summary {
+  background: #ffffff18;
+  color: white;
+  border-color: #ffffff70;
+}
+.operator > .roleHeader .accountMenuBody {
+  color: #10133b;
+}
+.operator > section:not([data-workspace]) {
+  margin: 24px auto;
+  width: min(640px, calc(100% - 32px));
+}
+.student {
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(320px, 0.9fr) minmax(420px, 1.1fr);
+  align-items: start;
+}
+.student .compactHeader {
+  grid-template-areas: "identity tools" "heading heading";
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.student .compactHeader .identity {
+  display: flex;
+}
+.student .compactHeader .roleLabel {
+  display: none;
+}
+.student .compactHeader .headingGroup h1 {
+  font-size: 16px;
+  color: var(--text-secondary);
+}
+.display-live {
+  background: #0d00b2;
+}
+@media (max-width: 760px) {
+  .student {
+    display: block;
+  }
+  .operator > .roleHeader {
+    padding: 10px 16px;
+    min-height: 64px;
+  }
+}
+.operator > .roleHeader .identity {
+  display: none;
+}
+.headerContext {
+  grid-area: context;
+  min-width: 0;
+}
+.operator .roleHeader:has(.headerContext) {
+  grid-template-areas: "context tools";
+  grid-template-columns: minmax(0, 1fr) auto;
+  padding: 10px 20px;
+  min-height: 66px;
+  border: 0;
+  background: var(--pulse-header-bg, #10133b);
+  color: var(--pulse-header-text, white);
+}
+.operator .roleHeader:has(.headerContext) .identity {
+  display: none;
+}
+.operator .roleHeader:has(.headerContext) .headingGroup {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.operator .roleHeader:has(.headerContext) .accountMenu > summary {
+  color: var(--pulse-header-text, white);
+  background: var(--pulse-header-action-bg, #ffffff18);
+  border-color: var(--pulse-header-border, #ffffff70);
+}
+.operator .roleHeader .accountMenuBody {
+  color: #10133b;
+}
+@media (max-width: 700px) {
+  .operator .roleHeader:has(.headerContext) {
+    grid-template-areas: "tools tools" "context context";
+    padding: 12px;
+    gap: 10px;
+  }
+}
+
+.toast {
+  position: fixed;
+  inset: 20px 16px auto;
+  z-index: 1000;
+  display: flex;
+  justify-content: center;
+  pointer-events: none;
+}
+.toast .notice {
+  width: max-content;
+  max-width: min(640px, 100%);
+  margin: 0;
+  box-shadow: 0 6px 24px #10133b22;
+}
+
+.toast {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  width: auto;
+  background: transparent;
+  color: inherit;
+}
+.toast:not(:popover-open) {
+  display: none;
+}
+
+.student .compactHeader:has(.headerContext) {
+  grid-template-areas: "identity context tools";
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 8px 16px;
+  margin-bottom: 10px;
+  padding-block: 0;
+}
+.student .compactHeader:has(.headerContext) .headingGroup {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.student .compactHeader:has(.headerContext) .roleLabel {
+  display: block;
+  font-size: 0.75rem;
+}
+@media (max-width: 760px) {
+  .student .compactHeader:has(.headerContext) {
+    grid-template-areas: "identity tools" "context context";
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+/* PULSE 1.1 confirmed controls. */
+.secondary:hover:not(:disabled),.quiet:hover:not(:disabled) {
+ color:var(--text-primary); border-color:var(--border-focus); background:var(--surface-default);
+}
+.secondary:focus-visible:not(:disabled),.quiet:focus-visible:not(:disabled) {
+ color:var(--action-primary); border-color:var(--border-focus); background:var(--surface-brand-subtle);
+}
+.operator .roleHeader:has(.headerContext) {min-height:76px; padding:12px 24px; border-bottom:1px solid var(--border-subtle)}
+.taskCard {border-radius:12px}

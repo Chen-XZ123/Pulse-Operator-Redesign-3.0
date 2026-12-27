@@ -1,0 +1,246 @@
+.viewer {
+  width: 100%;
+  min-width: 0;
+  color: var(--text-primary);
+  background: var(--surface-default);
+}
+
+.toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ct-space-8);
+  padding-block: var(--ct-space-8);
+}
+
+.toolbar label {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--ct-space-8);
+  min-height: var(--ct-target-min);
+}
+
+.toolbar input[type="range"],
+.seek input {
+  min-height: var(--ct-target-min);
+  max-width: 100%;
+}
+
+.pageInput {
+  width: 5rem;
+  min-height: var(--ct-target-min);
+}
+
+.viewport {
+  width: 100%;
+  max-height: min(68dvh, 56rem);
+  min-height: 12rem;
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+  background: var(--surface-subtle);
+}
+
+.viewport:focus-visible {
+  outline: 2px solid var(--action-primary);
+  outline-offset: 2px;
+}
+
+.pdf {
+  min-width: 0;
+}
+
+.pdf canvas {
+  display: block;
+  max-width: none;
+  margin-inline: auto;
+  background: white;
+}
+
+.image {
+  display: block;
+  max-width: none;
+  height: auto;
+  margin-inline: auto;
+  object-fit: contain;
+}
+
+.video {
+  display: block;
+  width: 100%;
+  max-height: 68dvh;
+  background: #000;
+}
+
+.videoControls {
+  padding-block: var(--ct-space-8);
+}
+
+.seek {
+  display: grid;
+  gap: var(--ct-space-4);
+}
+
+.seek input {
+  width: 100%;
+}
+
+.message,
+.blocked {
+  margin: 0;
+  padding: var(--ct-space-16);
+  overflow-wrap: anywhere;
+}
+
+.blocked p {
+  margin-block: 0 var(--ct-space-8);
+}
+
+.hint {
+  margin-block: var(--ct-space-8);
+  font-size: var(--type-caption-size);
+  color: var(--text-secondary);
+  overflow-wrap: anywhere;
+}
+
+.table {
+  border-collapse: collapse;
+  min-width: 100%;
+  background: var(--surface-default);
+}
+
+.table caption {
+  text-align: start;
+  padding: var(--ct-space-12);
+  overflow-wrap: anywhere;
+}
+
+.table th,
+.table td {
+  border: 1px solid var(--border-subtle);
+  padding: var(--ct-space-8) var(--ct-space-12);
+  min-width: 7rem;
+  max-width: 28rem;
+  text-align: start;
+  vertical-align: top;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.table th {
+  position: sticky;
+  inset-block-start: 0;
+  background: var(--surface-subtle);
+}
+
+.markdown {
+  margin: 0;
+  padding: var(--ct-space-16);
+  font: inherit;
+  line-height: 1.65;
+  overflow-wrap: anywhere;
+}
+
+.markdown > :first-child {
+  margin-block-start: 0;
+}
+
+.markdown > :last-child {
+  margin-block-end: 0;
+}
+
+.markdown h2,
+.markdown h3,
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  margin-block: 1.4em 0.55em;
+  line-height: 1.35;
+}
+
+.markdown h2 {
+  font-size: 1.55em;
+}
+
+.markdown h3 {
+  font-size: 1.25em;
+}
+
+.markdown h4,
+.markdown h5,
+.markdown h6 {
+  font-size: 1.1em;
+}
+
+.markdown p,
+.markdown ol,
+.markdown ul {
+  margin-block: 0 1em;
+}
+
+.markdown ol,
+.markdown ul {
+  padding-inline-start: 1.7em;
+}
+
+.markdown li + li {
+  margin-block-start: 0.35em;
+}
+
+.markdown blockquote {
+  margin: 0 0 1em;
+  padding: var(--ct-space-12) var(--ct-space-16);
+  border-inline-start: 3px solid var(--border-default);
+  background: var(--surface-default);
+}
+
+.markdown blockquote p {
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+.markdown code {
+  padding: 0.1em 0.3em;
+  border-radius: var(--ct-radius-4);
+  background: var(--surface-default);
+  font-family: monospace;
+}
+
+.codeBlock {
+  margin: 0 0 1em;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+  background: var(--surface-default);
+  overflow: hidden;
+}
+
+.codeBlock figcaption {
+  padding: var(--ct-space-8) var(--ct-space-12);
+  border-block-end: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: var(--type-caption-size);
+}
+
+.codeBlock pre {
+  margin: 0;
+  padding: var(--ct-space-12);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.codeBlock code {
+  padding: 0;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}

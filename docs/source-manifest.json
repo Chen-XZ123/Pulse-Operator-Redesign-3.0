@@ -1,0 +1,2483 @@
+{
+  "source_repository": "GBU-Vibe-Coding-Class-Center",
+  "source_commit": "f5b839ce1db1fce361f76683c2e57a7a65bc1a4f",
+  "source_mode": "fixed-git-commit",
+  "source_status": [],
+  "baseline_evidence": "2026-11-05 Pulse formal release: courseware-feedback ledger, formal postcheck 09:11:46Z; local main 9e6b60ba includes exact f5b839ce source",
+  "files": [
+    {
+      "source": "apps/web/app/_components/after-class-discussion/command-status.tsx",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/command-status.tsx",
+      "sha256": "829629eebb9af9714dd4c48d8651e9543ef8ec32e23883ef3f6515fd2c790729"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/composer.tsx",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/composer.tsx",
+      "sha256": "bb09342973d4df332851675e9ae69bbbe13f1341897c755f92b3aef5ff06320b"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/discussion-workspace.tsx",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/discussion-workspace.tsx",
+      "sha256": "930924eef28b8d772393ed013bf1a94f17ca0222b968940e1f88ae4e883d94c5"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/discussion.module.css",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/discussion.module.css",
+      "sha256": "986232336292602ea8346d6f1b130d005a9b1542b278a52541fb7434ed47b2ac"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/material-integration.ts",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/material-integration.ts",
+      "sha256": "62f5fcb064a7d1fc28d045edc689b467eada6dc789ac2089e88142e7526b4099"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/material-slots.ts",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/material-slots.ts",
+      "sha256": "42865d12afbe8dbf40c3132a5a1b8423a65d8cbd92c6b647279b800d9afcadf2"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/moderation/moderation-panel.tsx",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/moderation/moderation-panel.tsx",
+      "sha256": "ec687f071478de308af1d889191e50e4d265e90516893cc3441fa4c861690dd7"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/moderator-shortcut.tsx",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/moderator-shortcut.tsx",
+      "sha256": "a62f76316cacafadf6da7bf363d56924bab34ded1d10942fd61d182e92fbb508"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/routes.ts",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/routes.ts",
+      "sha256": "9df82b1a69f2609cfbdef7584916db0972f26ed3d205be59f6e2b774b3f92e75"
+    },
+    {
+      "source": "apps/web/app/_components/after-class-discussion/use-discussion.ts",
+      "destination": "platform/apps/web/app/_components/after-class-discussion/use-discussion.ts",
+      "sha256": "5a819eb5f849d260b9ef6e64c70a7c002455b6ad62b65932152cc8adc70730f8"
+    },
+    {
+      "source": "apps/web/app/_components/auth/build-time-gate.ts",
+      "destination": "platform/apps/web/app/_components/auth/build-time-gate.ts",
+      "sha256": "37d8552d20154bdb94a345df18ea9cf901c7714142cdf55d9283344b69c7c6b9"
+    },
+    {
+      "source": "apps/web/app/_components/auth/index.ts",
+      "destination": "platform/apps/web/app/_components/auth/index.ts",
+      "sha256": "c2fbc5b8bf01faafdf7f9025902a268d8e4302a6377bbe2787fd30709c927d25"
+    },
+    {
+      "source": "apps/web/app/_components/auth/password-sign-in-error.ts",
+      "destination": "platform/apps/web/app/_components/auth/password-sign-in-error.ts",
+      "sha256": "ca76cccf7033bb8ae3bf2a7855fd04858c262f79e0e817b00663ac6cff31cd88"
+    },
+    {
+      "source": "apps/web/app/_components/auth/school-auth.ts",
+      "destination": "platform/apps/web/app/_components/auth/school-auth.ts",
+      "sha256": "5ddde46919ef726e489cba2596fd77dc80dd3a25adb94903dddc5ce7d45af0bb"
+    },
+    {
+      "source": "apps/web/app/_components/auth/session-boundary.ts",
+      "destination": "platform/apps/web/app/_components/auth/session-boundary.ts",
+      "sha256": "fc67cfbf898a7e5946a78195b5fb2efe071707ede1562c301e01d88c757a210c"
+    },
+    {
+      "source": "apps/web/app/_components/auth/session-client.ts",
+      "destination": "platform/apps/web/app/_components/auth/session-client.ts",
+      "sha256": "15e2a807f339abd43860c571368a885a7e6f0c5179acd7dd91a42fd1a74c6389"
+    },
+    {
+      "source": "apps/web/app/_components/auth/session-panel.module.css",
+      "destination": "platform/apps/web/app/_components/auth/session-panel.module.css",
+      "sha256": "a5acae10b74fea268fc37127b04f2e0e13c909d78fe9dab9d960f8be2dc1377d"
+    },
+    {
+      "source": "apps/web/app/_components/auth/session-panel.tsx",
+      "destination": "platform/apps/web/app/_components/auth/session-panel.tsx",
+      "sha256": "0bca16476061f6fadd521fb99bd8f7a0fbb42ae8d4c810f9400d2b79b6d6a448"
+    },
+    {
+      "source": "apps/web/app/_components/auth/session-sign-out.module.css",
+      "destination": "platform/apps/web/app/_components/auth/session-sign-out.module.css",
+      "sha256": "5ef0dc34a19340742268b97df1bd714dbbe66b908258c7ddf1d3445b2e110fa3"
+    },
+    {
+      "source": "apps/web/app/_components/auth/use-write-lease.ts",
+      "destination": "platform/apps/web/app/_components/auth/use-write-lease.ts",
+      "sha256": "061ea23c78905dfe3ed16a5c21abe57c15f61d27a8cbd786423c0602eab44bc7"
+    },
+    {
+      "source": "apps/web/app/_components/auth/write-lease.ts",
+      "destination": "platform/apps/web/app/_components/auth/write-lease.ts",
+      "sha256": "33c1f010be8b3d84fd20fac9721638aba650956a9577eb29c98fd6e9f67d66de"
+    },
+    {
+      "source": "apps/web/app/_components/check-in-state.ts",
+      "destination": "platform/apps/web/app/_components/check-in-state.ts",
+      "sha256": "b5e94ce196c931528e66469a852f00f8af7b7fc1c983009b85f5fa8a23235ecd"
+    },
+    {
+      "source": "apps/web/app/_components/discussion-materials/client.ts",
+      "destination": "platform/apps/web/app/_components/discussion-materials/client.ts",
+      "sha256": "ace6035b3ed414cf94874e9c975e924fed48bc5d7856bf0c5a750911db4dfdd5"
+    },
+    {
+      "source": "apps/web/app/_components/discussion-materials/components.tsx",
+      "destination": "platform/apps/web/app/_components/discussion-materials/components.tsx",
+      "sha256": "ad94d4e4d1614794ec45b281c44c0d193490b1d083da4c55a979c82970c22773"
+    },
+    {
+      "source": "apps/web/app/_components/discussion-materials/index.ts",
+      "destination": "platform/apps/web/app/_components/discussion-materials/index.ts",
+      "sha256": "43bf1fdf3b2e9636f334b1b34091ef00735006c62549febd8782c0e1775eaed5"
+    },
+    {
+      "source": "apps/web/app/_components/discussion-materials/routes.ts",
+      "destination": "platform/apps/web/app/_components/discussion-materials/routes.ts",
+      "sha256": "5b910d462a13ff5c4fde9f89154885d4ae70fd575bbf23a7789f734f15b172cf"
+    },
+    {
+      "source": "apps/web/app/_components/discussion/discussion-panel.tsx",
+      "destination": "platform/apps/web/app/_components/discussion/discussion-panel.tsx",
+      "sha256": "1612338e4ba4c739bb2e7adb88a871867e516a719a475226d90bc693fbd181bd"
+    },
+    {
+      "source": "apps/web/app/_components/discussion/discussion.module.css",
+      "destination": "platform/apps/web/app/_components/discussion/discussion.module.css",
+      "sha256": "560d9c52583a19e8b949737a94e44e90d75de9b1bd2dc275fa5a670e738043ec"
+    },
+    {
+      "source": "apps/web/app/_components/history/history-view.tsx",
+      "destination": "platform/apps/web/app/_components/history/history-view.tsx",
+      "sha256": "cfb31e02b628a73e00c7e17215208a9480e0af41ea62c55c8e015949a10416f6"
+    },
+    {
+      "source": "apps/web/app/_components/history/history.module.css",
+      "destination": "platform/apps/web/app/_components/history/history.module.css",
+      "sha256": "e10a7d567ac3ecd8a9bd9040b3e944681cfc5835c646e92dc2c99a4dd249b581"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/index.ts",
+      "destination": "platform/apps/web/app/_components/i18n/index.ts",
+      "sha256": "0fd19fdcf63bc99056a20f51a659992302e1764181f4040dea62e64b9fcb1cca"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/language-switcher.module.css",
+      "destination": "platform/apps/web/app/_components/i18n/language-switcher.module.css",
+      "sha256": "258ce6c710f7de8c26de9e90f5294e3187b36ca23d27e0669cd2088db76e38a5"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/language-switcher.tsx",
+      "destination": "platform/apps/web/app/_components/i18n/language-switcher.tsx",
+      "sha256": "51575d062fedb3180ffe81ae782186dc356124b04ec7d859307c126676651b06"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/locale.ts",
+      "destination": "platform/apps/web/app/_components/i18n/locale.ts",
+      "sha256": "a83315fadf5fab39975785d3d8103778c7270b6509b321a4fb8a621658a1a842"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/messages.ts",
+      "destination": "platform/apps/web/app/_components/i18n/messages.ts",
+      "sha256": "ce667c4a88bdd8fcd79755d3cd772ca671b1cd670c09415b34e2e85aa3145d58"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/provider.tsx",
+      "destination": "platform/apps/web/app/_components/i18n/provider.tsx",
+      "sha256": "5a440a844efbe286d01c2f8dea80e093e03088b18a236d46333c2c8dac01ed67"
+    },
+    {
+      "source": "apps/web/app/_components/i18n/translator.ts",
+      "destination": "platform/apps/web/app/_components/i18n/translator.ts",
+      "sha256": "df1840767a2cf4704963f2373f70bdb6375ac263e2b197ada7479f818bdec21a"
+    },
+    {
+      "source": "apps/web/app/_components/learning-signal-copy.ts",
+      "destination": "platform/apps/web/app/_components/learning-signal-copy.ts",
+      "sha256": "69057410afb391979c71d62bf47df37a285e9168e75a229b3e2bd926cad39b62"
+    },
+    {
+      "source": "apps/web/app/_components/library/library-management.module.css",
+      "destination": "platform/apps/web/app/_components/library/library-management.module.css",
+      "sha256": "e48101c3e4df5b5ed1fb87ec56de9492abeb20b3134543ab1e2e0be75661406f"
+    },
+    {
+      "source": "apps/web/app/_components/library/library-management.tsx",
+      "destination": "platform/apps/web/app/_components/library/library-management.tsx",
+      "sha256": "6f5e23e866e984fc15eb0b27831d2f52fb9baf07d4188bd2ddf81aee618a5ae9"
+    },
+    {
+      "source": "apps/web/app/_components/live-poll-privacy-copy.ts",
+      "destination": "platform/apps/web/app/_components/live-poll-privacy-copy.ts",
+      "sha256": "fb1cba03e2349298177845b31deea9ee842cf8e858c91e665f0e5e93ba334746"
+    },
+    {
+      "source": "apps/web/app/_components/personal-connection-graph/example-adapter.ts",
+      "destination": "platform/apps/web/app/_components/personal-connection-graph/example-adapter.ts",
+      "sha256": "137b7de93c6b8b06b9bd7cc741a98a8d6e72ab3dce5c3172735f694451e5eb3f"
+    },
+    {
+      "source": "apps/web/app/_components/personal-connection-graph/layout.ts",
+      "destination": "platform/apps/web/app/_components/personal-connection-graph/layout.ts",
+      "sha256": "041db9dfbbbb4ea430e6f4c48155a175ad4f4ae7cb060ea3363680b04afc7fef"
+    },
+    {
+      "source": "apps/web/app/_components/personal-connection-graph/model.ts",
+      "destination": "platform/apps/web/app/_components/personal-connection-graph/model.ts",
+      "sha256": "5a309cf167e64ad10fabdd25b1a297216ae8049cc34e2aa4ccb1946dee02d836"
+    },
+    {
+      "source": "apps/web/app/_components/personal-connection-graph/personal-connection-graph.css",
+      "destination": "platform/apps/web/app/_components/personal-connection-graph/personal-connection-graph.css",
+      "sha256": "f65552d142096555ad9fabf1da0f1b1ff1ec53307e38b7d721911f1cf74887c5"
+    },
+    {
+      "source": "apps/web/app/_components/personal-connection-graph/personal-connection-graph.tsx",
+      "destination": "platform/apps/web/app/_components/personal-connection-graph/personal-connection-graph.tsx",
+      "sha256": "637c7068e76897a862f700b9632d1815ae9b87b2aa7edd24990796872660518c"
+    },
+    {
+      "source": "apps/web/app/_components/profile-graph/index.ts",
+      "destination": "platform/apps/web/app/_components/profile-graph/index.ts",
+      "sha256": "24114ac0a3623049fef7c829f4ef67ea7caf247ea476310fd0a52f679155383a"
+    },
+    {
+      "source": "apps/web/app/_components/profile-graph/profile-graph-deadline.tsx",
+      "destination": "platform/apps/web/app/_components/profile-graph/profile-graph-deadline.tsx",
+      "sha256": "b777cad1916e9406dec9117632fc206b79c064e8886487929f123b903bf11ff8"
+    },
+    {
+      "source": "apps/web/app/_components/profile-graph/profile-graph-dense-layout.ts",
+      "destination": "platform/apps/web/app/_components/profile-graph/profile-graph-dense-layout.ts",
+      "sha256": "b99fb0dca425a129f12d36819448abb83720033fa3f27870e7c56b178029b9ff"
+    },
+    {
+      "source": "apps/web/app/_components/profile-graph/profile-graph-presentation.ts",
+      "destination": "platform/apps/web/app/_components/profile-graph/profile-graph-presentation.ts",
+      "sha256": "fad79f90f39d60f507992e4bef366744a3007c3a1a3f8667444839c660e372cc"
+    },
+    {
+      "source": "apps/web/app/_components/profile-graph/profile-graph.css",
+      "destination": "platform/apps/web/app/_components/profile-graph/profile-graph.css",
+      "sha256": "bdf83527cb0a57a5f25239b01e49a30e649d2ce98b5e8ddf3b0c794fe2ada08a"
+    },
+    {
+      "source": "apps/web/app/_components/profile-graph/profile-graph.tsx",
+      "destination": "platform/apps/web/app/_components/profile-graph/profile-graph.tsx",
+      "sha256": "d3ae9c7b2750138f7eadfc4d755e9884f801c06c44c1c7460a3dfac9fdb8eb38"
+    },
+    {
+      "source": "apps/web/app/_components/project-groups/project-groups.module.css",
+      "destination": "platform/apps/web/app/_components/project-groups/project-groups.module.css",
+      "sha256": "0fd09441d298104ae0b7a07ef16a3efc383d845f2dd4784ba4bb98ea7554c5f1"
+    },
+    {
+      "source": "apps/web/app/_components/project-groups/project-groups.tsx",
+      "destination": "platform/apps/web/app/_components/project-groups/project-groups.tsx",
+      "sha256": "1cb4c0e42f1d3d0e8e3fbc4dbc3c498aa0d83c40ccaad4571878d9117a80b896"
+    },
+    {
+      "source": "apps/web/app/_components/quiz/display.tsx",
+      "destination": "platform/apps/web/app/_components/quiz/display.tsx",
+      "sha256": "a783ff3a9bbc503362f60d3eaeed9738fcaff525471dfb918d454817bfd720b8"
+    },
+    {
+      "source": "apps/web/app/_components/quiz/question.tsx",
+      "destination": "platform/apps/web/app/_components/quiz/question.tsx",
+      "sha256": "fcae270da3e87d5cc441b920861ae6c4d8a38286134fc2dd0a589845a41908a1"
+    },
+    {
+      "source": "apps/web/app/_components/quiz/quiz.module.css",
+      "destination": "platform/apps/web/app/_components/quiz/quiz.module.css",
+      "sha256": "2cc31a11db089b57d9384eef370beab93bacd43e0fc8012bc1b7104d52cdf145"
+    },
+    {
+      "source": "apps/web/app/_components/server-deadline.tsx",
+      "destination": "platform/apps/web/app/_components/server-deadline.tsx",
+      "sha256": "589a1403da599058d750d2f31fff6e02f5bd3be5fe3c653de74f056f6cc953ec"
+    },
+    {
+      "source": "apps/web/app/_components/speed-networking-a1-graph.ts",
+      "destination": "platform/apps/web/app/_components/speed-networking-a1-graph.ts",
+      "sha256": "6f4aeffd92ca254d041fc6e53cfffe46385712509c33cca1cfbf8c6ef888afc5"
+    },
+    {
+      "source": "apps/web/app/_components/student-entry-qr.tsx",
+      "destination": "platform/apps/web/app/_components/student-entry-qr.tsx",
+      "sha256": "afebdda2bc683158548b441b60af43a9d6c96c6f6fa094efe3e63ee22238301c"
+    },
+    {
+      "source": "apps/web/app/_components/survey-result-breakdown.tsx",
+      "destination": "platform/apps/web/app/_components/survey-result-breakdown.tsx",
+      "sha256": "d7995a611e1ab32a4eee700f26f36f2553482eeaa5c57fa7267487798f5152e1"
+    },
+    {
+      "source": "apps/web/app/_components/survey-wall-grid.tsx",
+      "destination": "platform/apps/web/app/_components/survey-wall-grid.tsx",
+      "sha256": "66d510d935138b6ba5006727411bd4a769afd04aec25e00d17da54dfc232c69e"
+    },
+    {
+      "source": "apps/web/app/_components/survey-wall.module.css",
+      "destination": "platform/apps/web/app/_components/survey-wall.module.css",
+      "sha256": "0619bb32fc507ce414944c7ae47e138f5f1f451ee3f1c6d00abb31bb2be4c637"
+    },
+    {
+      "source": "apps/web/app/_components/teaching-console/public-stage.tsx",
+      "destination": "platform/apps/web/app/_components/teaching-console/public-stage.tsx",
+      "sha256": "4ca34ce21955f4dde085f8331bf2c5d9fa8ddf81da856ab8f9831106fcfe236d"
+    },
+    {
+      "source": "apps/web/app/_components/teaching-console/teacher-panel.module.css",
+      "destination": "platform/apps/web/app/_components/teaching-console/teacher-panel.module.css",
+      "sha256": "b96303fc26276b5a8f0d5d1a565d7d77a7d5906d8059cff575b3b00178bc3456"
+    },
+    {
+      "source": "apps/web/app/_components/teaching-console/teacher-panel.tsx",
+      "destination": "platform/apps/web/app/_components/teaching-console/teacher-panel.tsx",
+      "sha256": "b42e3a492a0a75b65a789715c0cd8909f6e6e28e26bcd78865725ab9eb3cd895"
+    },
+    {
+      "source": "apps/web/app/_components/teaching-console/teaching-console.module.css",
+      "destination": "platform/apps/web/app/_components/teaching-console/teaching-console.module.css",
+      "sha256": "2eb384290df40984d0aa1dd04f6eccc71f1a81f6359f529eeb61b022cd952b9d"
+    },
+    {
+      "source": "apps/web/app/_components/timer-sound.ts",
+      "destination": "platform/apps/web/app/_components/timer-sound.ts",
+      "sha256": "4a609adec403bea5465f47e77e0b0e1d3ce8886b1624f0da7c30d314bb6e2348"
+    },
+    {
+      "source": "apps/web/app/_components/ui/app-shell.tsx",
+      "destination": "platform/apps/web/app/_components/ui/app-shell.tsx",
+      "sha256": "9205e23d103b8206e6ee96c6790af73ad86d48e3ba01baaa35e31a66fba044c1"
+    },
+    {
+      "source": "apps/web/app/_components/ui/button.tsx",
+      "destination": "platform/apps/web/app/_components/ui/button.tsx",
+      "sha256": "c361fdd21d2f3b0198b9f3985a8274c755a4d75c30313464dc0f28d20a9837ff"
+    },
+    {
+      "source": "apps/web/app/_components/ui/confirm-dialog.tsx",
+      "destination": "platform/apps/web/app/_components/ui/confirm-dialog.tsx",
+      "sha256": "f9001ac13585e67d26061a35480bfe372169c9d5e9d658ae2fc4678ea9f9afef"
+    },
+    {
+      "source": "apps/web/app/_components/ui/decision-dialog.tsx",
+      "destination": "platform/apps/web/app/_components/ui/decision-dialog.tsx",
+      "sha256": "819da4e9df5b3765f95506dfef9c9ccafb79455db0cd32ac1d36c8d5c1e84e33"
+    },
+    {
+      "source": "apps/web/app/_components/ui/diagnostics.tsx",
+      "destination": "platform/apps/web/app/_components/ui/diagnostics.tsx",
+      "sha256": "c4609d433497d0ccd659a6b4021247bbc3b50dc50081f9b7014bc599f0cc8e93"
+    },
+    {
+      "source": "apps/web/app/_components/ui/error-summary.tsx",
+      "destination": "platform/apps/web/app/_components/ui/error-summary.tsx",
+      "sha256": "68dd6252a1e7538635d5286a0023f0ab22830e8370513404a5db7bb2f5edd5aa"
+    },
+    {
+      "source": "apps/web/app/_components/ui/index.ts",
+      "destination": "platform/apps/web/app/_components/ui/index.ts",
+      "sha256": "73aeff7d37efa81b1e2a53326017ab6f441d1102af10c80db31b59fe5bab2305"
+    },
+    {
+      "source": "apps/web/app/_components/ui/metric.tsx",
+      "destination": "platform/apps/web/app/_components/ui/metric.tsx",
+      "sha256": "780095e1ab40afc945268371c002c38aaad70fd33efc0f4bf604cb2d505f85ea"
+    },
+    {
+      "source": "apps/web/app/_components/ui/notice.tsx",
+      "destination": "platform/apps/web/app/_components/ui/notice.tsx",
+      "sha256": "311036be7af341f231dcfc6369d1ed05d2baa30386939eca9d5ddb58a7ca9086"
+    },
+    {
+      "source": "apps/web/app/_components/ui/phase-rail.tsx",
+      "destination": "platform/apps/web/app/_components/ui/phase-rail.tsx",
+      "sha256": "796ae6f02b906b461027983f24e43d774f8aa692de7f4eb981a1c200f98dad3f"
+    },
+    {
+      "source": "apps/web/app/_components/ui/pulse-brand.tsx",
+      "destination": "platform/apps/web/app/_components/ui/pulse-brand.tsx",
+      "sha256": "86e415d1edd66822d2506bd65381320774c3d676781349fa2cf02fc59ea5cfa6"
+    },
+    {
+      "source": "apps/web/app/_components/ui/pulse-student-intro.tsx",
+      "destination": "platform/apps/web/app/_components/ui/pulse-student-intro.tsx",
+      "sha256": "ce8af66b21bb64862f62b3b9374f2b7d13ce05f888d458f801e19679dbf39212"
+    },
+    {
+      "source": "apps/web/app/_components/ui/pulse.module.css",
+      "destination": "platform/apps/web/app/_components/ui/pulse.module.css",
+      "sha256": "b13af06bc074325b054e7084268896a3837c0572cf3804f45620e43df8ec399c"
+    },
+    {
+      "source": "apps/web/app/_components/ui/role-header.tsx",
+      "destination": "platform/apps/web/app/_components/ui/role-header.tsx",
+      "sha256": "59b8b6b996052c80bf87d131a2f0eca80ec2e10771e25e59cbbfe8cec987129f"
+    },
+    {
+      "source": "apps/web/app/_components/ui/status-badge.tsx",
+      "destination": "platform/apps/web/app/_components/ui/status-badge.tsx",
+      "sha256": "9d1c5febc98f26ea3369b1cf48536d69ed4cf47b0a53528f254e66b1c8184321"
+    },
+    {
+      "source": "apps/web/app/_components/ui/task-card.tsx",
+      "destination": "platform/apps/web/app/_components/ui/task-card.tsx",
+      "sha256": "276c33e18205dfc2e4361266b04ea72e971140310ece595b7a7c57bbdea5277d"
+    },
+    {
+      "source": "apps/web/app/_components/ui/ui.module.css",
+      "destination": "platform/apps/web/app/_components/ui/ui.module.css",
+      "sha256": "7adc0987e3bcf675cacb2b490c7ee648f3daa62bf56d87a293abf667b6ca44d1"
+    },
+    {
+      "source": "apps/web/app/_components/version-status.tsx",
+      "destination": "platform/apps/web/app/_components/version-status.tsx",
+      "sha256": "16dae72885b2e680da29d99bc85c1f727c88e9fa146f82060c67471229ea8f83"
+    },
+    {
+      "source": "apps/web/app/api/v1/anonymous/[...path]/route.ts",
+      "destination": "platform/apps/web/app/api/v1/anonymous/[...path]/route.ts",
+      "sha256": "c2f5ff630856ca102f70985f8d0ae4ac6161af03dd1e3ee36ed17c0130d5b962"
+    },
+    {
+      "source": "apps/web/app/api/v1/student/anonymous-scopes/[...path]/route.ts",
+      "destination": "platform/apps/web/app/api/v1/student/anonymous-scopes/[...path]/route.ts",
+      "sha256": "0af2bd7d2f723d1d4cc9c13783db63e5b8e00550302dd6bd74b9d3fe0229b2f2"
+    },
+    {
+      "source": "apps/web/app/display/continuous-networking-display.tsx",
+      "destination": "platform/apps/web/app/display/continuous-networking-display.tsx",
+      "sha256": "160def5e977de3a833dade11e8c060dce7a526bd00424bd3b6ad28ff09bdf2f3"
+    },
+    {
+      "source": "apps/web/app/display/display-entry.ts",
+      "destination": "platform/apps/web/app/display/display-entry.ts",
+      "sha256": "8a5b0ad262abd70e1a09f34224b824d5450ef411152851c81ace88c4e1ea69c6"
+    },
+    {
+      "source": "apps/web/app/display/display-workspace.tsx",
+      "destination": "platform/apps/web/app/display/display-workspace.tsx",
+      "sha256": "daa5bf4c4d8880c5b552f13245f9ad2e42c1df3b7d6be3e940b9dcbd06b9bbee"
+    },
+    {
+      "source": "apps/web/app/display/display.module.css",
+      "destination": "platform/apps/web/app/display/display.module.css",
+      "sha256": "841ab256f2d184ca235327d4f88ef0c4d2d1f3ad646191d92d7282bc0c8ed641"
+    },
+    {
+      "source": "apps/web/app/display/live-poll-display.tsx",
+      "destination": "platform/apps/web/app/display/live-poll-display.tsx",
+      "sha256": "ebf186432d91c67bebad3700995f52c0201305b772ff358d68bbcadccd9327c1"
+    },
+    {
+      "source": "apps/web/app/display/page.tsx",
+      "destination": "platform/apps/web/app/display/page.tsx",
+      "sha256": "5c4f745af54d5fae64c44bff2ec5c3b2fd1216787d23412932658ddd95f9ed72"
+    },
+    {
+      "source": "apps/web/app/display/profile-graph-display-recovery.ts",
+      "destination": "platform/apps/web/app/display/profile-graph-display-recovery.ts",
+      "sha256": "175363f72917f714b3e51caa6c8a8e22cf3963e680237b5f3654bcc7b3fc137e"
+    },
+    {
+      "source": "apps/web/app/display/profile-graph-display.tsx",
+      "destination": "platform/apps/web/app/display/profile-graph-display.tsx",
+      "sha256": "e0ce38c3a4eab074c6c9d6bf1fe6371afa40078e1fd3062121a907c2fde49fd8"
+    },
+    {
+      "source": "apps/web/app/display/speed-networking-a1-display.tsx",
+      "destination": "platform/apps/web/app/display/speed-networking-a1-display.tsx",
+      "sha256": "3992d96b3a40fcd56d3441f9141653a079ed9ac98a902d64d871c363887d4166"
+    },
+    {
+      "source": "apps/web/app/display/speed-networking-display.tsx",
+      "destination": "platform/apps/web/app/display/speed-networking-display.tsx",
+      "sha256": "80acb8a11875f12edd232416aa0959cbac57c05d64da7b99add71eee6c986867"
+    },
+    {
+      "source": "apps/web/app/display/survey-wall-display.tsx",
+      "destination": "platform/apps/web/app/display/survey-wall-display.tsx",
+      "sha256": "870bab031f01cb3342a046c0d33f07e0f3108f2eaadf21578c5b2bff6a846c79"
+    },
+    {
+      "source": "apps/web/app/display/teaching-console-display.tsx",
+      "destination": "platform/apps/web/app/display/teaching-console-display.tsx",
+      "sha256": "a5c40b92d27c519f4ec70d7d0e25a007efb981032a4fcf0dbcab0ba26abd9082"
+    },
+    {
+      "source": "apps/web/app/globals.css",
+      "destination": "platform/apps/web/app/globals.css",
+      "sha256": "beb9e4c22fde574269ac24ed7c4a1ec012e329d869f1a9154345411cc6b6cc00"
+    },
+    {
+      "source": "apps/web/app/help/help.module.css",
+      "destination": "platform/apps/web/app/help/help.module.css",
+      "sha256": "a40831afbac21ba89947402238cd55e4c57c649642efa49430085477143e5981"
+    },
+    {
+      "source": "apps/web/app/help/page.tsx",
+      "destination": "platform/apps/web/app/help/page.tsx",
+      "sha256": "4844982345a85e119ec99e8b6d506f85a67da5a1acf6e526000131700c10e05c"
+    },
+    {
+      "source": "apps/web/app/layout.tsx",
+      "destination": "platform/apps/web/app/layout.tsx",
+      "sha256": "e62aaebf5dd297b8570341b30963b44389d1a1a3f56593a1d769699e99b173ce"
+    },
+    {
+      "source": "apps/web/app/moderator/page.tsx",
+      "destination": "platform/apps/web/app/moderator/page.tsx",
+      "sha256": "0a258646626623071d9019d9bdb672ab30f1de826202523b92085dbf164a4e38"
+    },
+    {
+      "source": "apps/web/app/moderator/workspace.tsx",
+      "destination": "platform/apps/web/app/moderator/workspace.tsx",
+      "sha256": "db8b282991698923c07c47a0761c51cce04d7eea9020c3d6296f54acaca0e550"
+    },
+    {
+      "source": "apps/web/app/operator/activity-category.tsx",
+      "destination": "platform/apps/web/app/operator/activity-category.tsx",
+      "sha256": "57dceb259c482a821b6dfcd63dc2d738dd47f2ff70bd52ad3d27fcdf77b15ab4"
+    },
+    {
+      "source": "apps/web/app/operator/activity-duration-field.tsx",
+      "destination": "platform/apps/web/app/operator/activity-duration-field.tsx",
+      "sha256": "6c55720d6354f65b6ddc7ef0a053f3abe987ec636c36532e3ee14c59f391b92d"
+    },
+    {
+      "source": "apps/web/app/operator/activity-summary.tsx",
+      "destination": "platform/apps/web/app/operator/activity-summary.tsx",
+      "sha256": "d84b3c2af98b89e9ff69e64fe617ae2c5f369f6f540346313e4e27f367b7d66d"
+    },
+    {
+      "source": "apps/web/app/operator/activity-template-picker.tsx",
+      "destination": "platform/apps/web/app/operator/activity-template-picker.tsx",
+      "sha256": "142e7197acc6edb66f19046189c95d17c27cd31e848c8ffe8ab08ed4cd460db7"
+    },
+    {
+      "source": "apps/web/app/operator/activity-workbench-command.ts",
+      "destination": "platform/apps/web/app/operator/activity-workbench-command.ts",
+      "sha256": "c802b4cff9753620eb8b0b9daa0659324c2ad1931829f26387448809a2fea668"
+    },
+    {
+      "source": "apps/web/app/operator/activity-workbench-recovery.ts",
+      "destination": "platform/apps/web/app/operator/activity-workbench-recovery.ts",
+      "sha256": "0e57c2b4c71606f58ee1de8d88d341c3eeee57b200a43c4550aa8e49205610fe"
+    },
+    {
+      "source": "apps/web/app/operator/activity-workbench.module.css",
+      "destination": "platform/apps/web/app/operator/activity-workbench.module.css",
+      "sha256": "29b06a2ac487ea7b6c356e80bf751395b4a23e975353b16498c4c343dab739f8"
+    },
+    {
+      "source": "apps/web/app/operator/activity-workbench.tsx",
+      "destination": "platform/apps/web/app/operator/activity-workbench.tsx",
+      "sha256": "4234605b9b38f6bc4e78d3337d1c61e1e793b76b18f9b3a1514f4e6b96b219bc"
+    },
+    {
+      "source": "apps/web/app/operator/anonymous-export-controls.tsx",
+      "destination": "platform/apps/web/app/operator/anonymous-export-controls.tsx",
+      "sha256": "1423800d5544c8cc9dc8ba137791f43f3f5bbb31a4db8a37715e804be39ba7c0"
+    },
+    {
+      "source": "apps/web/app/operator/assistant-policy-control.tsx",
+      "destination": "platform/apps/web/app/operator/assistant-policy-control.tsx",
+      "sha256": "cbbb0af9c92cfd248b6df9ceb95d07c076fe9722cb03550550d4fbe9ca408183"
+    },
+    {
+      "source": "apps/web/app/operator/assistant-policy.module.css",
+      "destination": "platform/apps/web/app/operator/assistant-policy.module.css",
+      "sha256": "79029d4715b28d8989a3e8348b20da5979442f813713fdd6cb8894970e73ea91"
+    },
+    {
+      "source": "apps/web/app/operator/class-deck-binding.tsx",
+      "destination": "platform/apps/web/app/operator/class-deck-binding.tsx",
+      "sha256": "125c2709cf5b96f86a80ff4c646922491433c9131c7826535976887d8b75eca3"
+    },
+    {
+      "source": "apps/web/app/operator/class-session-create-form.tsx",
+      "destination": "platform/apps/web/app/operator/class-session-create-form.tsx",
+      "sha256": "275d56a380a22c9b36ae1ff0a20c1fbeea79868082fd395efb0ff68d59c00be8"
+    },
+    {
+      "source": "apps/web/app/operator/class-session-library.tsx",
+      "destination": "platform/apps/web/app/operator/class-session-library.tsx",
+      "sha256": "fcaba12be9a2eca2714756e256b2d5cdea1ca8059e0f7750ced5520418aebb62"
+    },
+    {
+      "source": "apps/web/app/operator/classroom-clock.tsx",
+      "destination": "platform/apps/web/app/operator/classroom-clock.tsx",
+      "sha256": "aab7788fba318d931568c723456567d6beb387003984351344a62c040fb2a332"
+    },
+    {
+      "source": "apps/web/app/operator/classroom-preparation.module.css",
+      "destination": "platform/apps/web/app/operator/classroom-preparation.module.css",
+      "sha256": "48e9542cca1fd44d3f76fc151d3d8b41c94876433bdceab343598a2c7e7da16e"
+    },
+    {
+      "source": "apps/web/app/operator/classroom-preparation.tsx",
+      "destination": "platform/apps/web/app/operator/classroom-preparation.tsx",
+      "sha256": "e28d983b254a59a333445641d83dabe57108cfb04a7a79ca6c1bff208fb894b6"
+    },
+    {
+      "source": "apps/web/app/operator/continuous-networking-panel.tsx",
+      "destination": "platform/apps/web/app/operator/continuous-networking-panel.tsx",
+      "sha256": "36bd95356abd96aead0705a88a14b94fd49d5bb9cf9b90be3af5d652da9431da"
+    },
+    {
+      "source": "apps/web/app/operator/course-deck-client.ts",
+      "destination": "platform/apps/web/app/operator/course-deck-client.ts",
+      "sha256": "963a868dd7129f88810c7704558a00a4ce32f41e283bc7a4a46fe3131c432f21"
+    },
+    {
+      "source": "apps/web/app/operator/course-deck-library.tsx",
+      "destination": "platform/apps/web/app/operator/course-deck-library.tsx",
+      "sha256": "0dbaefecb03ba26ca3b7583aeb20bca03379df3d86e0896261fd914e21827354"
+    },
+    {
+      "source": "apps/web/app/operator/course-deck.module.css",
+      "destination": "platform/apps/web/app/operator/course-deck.module.css",
+      "sha256": "1aea70aec0fe7308ee8c584c95d9a7e046f6076bd9c98e677a0e02295c9500f2"
+    },
+    {
+      "source": "apps/web/app/operator/deck-import.tsx",
+      "destination": "platform/apps/web/app/operator/deck-import.tsx",
+      "sha256": "6e96555f252a11c37861a6fc04361b387ea61a5c7fad5624783bfab30c2a6317"
+    },
+    {
+      "source": "apps/web/app/operator/deck-preparation-browser.module.css",
+      "destination": "platform/apps/web/app/operator/deck-preparation-browser.module.css",
+      "sha256": "1af850d14aeaf600a714e26863722f3dfaea2fdf106b31ec9fb872d62c9d5c66"
+    },
+    {
+      "source": "apps/web/app/operator/deck-preparation-browser.tsx",
+      "destination": "platform/apps/web/app/operator/deck-preparation-browser.tsx",
+      "sha256": "40c4dc7a53f8f34765c7e0e62dd0012904a4caf51dde40a6be3efe9295a017e6"
+    },
+    {
+      "source": "apps/web/app/operator/exit-pulse-default-setting.tsx",
+      "destination": "platform/apps/web/app/operator/exit-pulse-default-setting.tsx",
+      "sha256": "bbc34c3ee30a56484548eb95a9165e93a747b97fbb3b2e2c259b314c236f0e64"
+    },
+    {
+      "source": "apps/web/app/operator/export-panel.tsx",
+      "destination": "platform/apps/web/app/operator/export-panel.tsx",
+      "sha256": "74bb7f143b5deb4376e44b5565a55debb1262bd669bdfdefc2ae76c5b4c00b1d"
+    },
+    {
+      "source": "apps/web/app/operator/hand-raise-panel.tsx",
+      "destination": "platform/apps/web/app/operator/hand-raise-panel.tsx",
+      "sha256": "7cc9149bdc73590feddc762454604d460f2c27c8b776cf751d6c60a2ddbf7b9e"
+    },
+    {
+      "source": "apps/web/app/operator/history-library.tsx",
+      "destination": "platform/apps/web/app/operator/history-library.tsx",
+      "sha256": "93b085b989a1689e13a23115f4add5aba595b5ad6880366dc33402652a8ca400"
+    },
+    {
+      "source": "apps/web/app/operator/identity-reveal-control.tsx",
+      "destination": "platform/apps/web/app/operator/identity-reveal-control.tsx",
+      "sha256": "bca55abf3a9b803ea2ecfcdd34c0df7215ddf7f2a78ed50e2f6572a04972189f"
+    },
+    {
+      "source": "apps/web/app/operator/library-archive-groups.tsx",
+      "destination": "platform/apps/web/app/operator/library-archive-groups.tsx",
+      "sha256": "fac9a04ef94652afe95bec3e78305823f6977844a13e0b94e8853e8365b4dede"
+    },
+    {
+      "source": "apps/web/app/operator/library-workflow.module.css",
+      "destination": "platform/apps/web/app/operator/library-workflow.module.css",
+      "sha256": "7cd69305ea7e345dcff5fa7a466843a4a86307f4fc5d28fdfcf21796ff848e2d"
+    },
+    {
+      "source": "apps/web/app/operator/library-workflow.tsx",
+      "destination": "platform/apps/web/app/operator/library-workflow.tsx",
+      "sha256": "191a1ffd9f43e9a214f766ae92a0a735f1955089604517f0a9864cbf13b0c42f"
+    },
+    {
+      "source": "apps/web/app/operator/long-term-activities.module.css",
+      "destination": "platform/apps/web/app/operator/long-term-activities.module.css",
+      "sha256": "b697a8fd7ac66e6520f2316d459a8c20c89964e10bd3d34183d8e4d23b566d04"
+    },
+    {
+      "source": "apps/web/app/operator/long-term-activities.tsx",
+      "destination": "platform/apps/web/app/operator/long-term-activities.tsx",
+      "sha256": "1093174fbb98a000474bf73a57a9069782f616ac001c6a8904618c37477e8289"
+    },
+    {
+      "source": "apps/web/app/operator/member-authentication.ts",
+      "destination": "platform/apps/web/app/operator/member-authentication.ts",
+      "sha256": "45a623190bcb5661fb53ed564303149f4807ab70cb1b051d99ffa0d13bace893"
+    },
+    {
+      "source": "apps/web/app/operator/member-management-panel.tsx",
+      "destination": "platform/apps/web/app/operator/member-management-panel.tsx",
+      "sha256": "24c994a6281f068ad40d33b3131856869f62da238fa8e1fed7817245daed8bcc"
+    },
+    {
+      "source": "apps/web/app/operator/member-management.module.css",
+      "destination": "platform/apps/web/app/operator/member-management.module.css",
+      "sha256": "80261c1894865c3df26b1f1ee0026d794a51306a19ff28a6a437bd69aaebeb8d"
+    },
+    {
+      "source": "apps/web/app/operator/member-password-dialog.tsx",
+      "destination": "platform/apps/web/app/operator/member-password-dialog.tsx",
+      "sha256": "3fa379181c258ab58f47c63eb263f117968630794889be8196a1393eb2adef85"
+    },
+    {
+      "source": "apps/web/app/operator/moderator-management/moderator-management.tsx",
+      "destination": "platform/apps/web/app/operator/moderator-management/moderator-management.tsx",
+      "sha256": "b7d3e7c31281e783906d6c58381328e166a1a08749d55a81ee0ce43199c96096"
+    },
+    {
+      "source": "apps/web/app/operator/networking/networking-workspace.tsx",
+      "destination": "platform/apps/web/app/operator/networking/networking-workspace.tsx",
+      "sha256": "282d09afef238c1e2981bb0317aea71f7f3544faa7e9cbe2293d9e9bb3d691a0"
+    },
+    {
+      "source": "apps/web/app/operator/networking/networking.module.css",
+      "destination": "platform/apps/web/app/operator/networking/networking.module.css",
+      "sha256": "c27f83db63b7e725d5051994e17667007a01737c9e09b336934b3b4969d8a525"
+    },
+    {
+      "source": "apps/web/app/operator/networking/routes.ts",
+      "destination": "platform/apps/web/app/operator/networking/routes.ts",
+      "sha256": "fb7affcb234901e7803f409dc9db8848eff7412210a3ee54769c81daefa2ac95"
+    },
+    {
+      "source": "apps/web/app/operator/networking/teacher-graph.tsx",
+      "destination": "platform/apps/web/app/operator/networking/teacher-graph.tsx",
+      "sha256": "9fa42eec8087fe1b39a6eaa008f4495ed53a056590c885c2027c1ee4dbdf77fd"
+    },
+    {
+      "source": "apps/web/app/operator/networking/use-networking-teacher.ts",
+      "destination": "platform/apps/web/app/operator/networking/use-networking-teacher.ts",
+      "sha256": "d1543a063c91c468fb0650310d799198b533dfe5b2e8308c9f1a573f3a13b54d"
+    },
+    {
+      "source": "apps/web/app/operator/operator-client.ts",
+      "destination": "platform/apps/web/app/operator/operator-client.ts",
+      "sha256": "50b89a41d01b378d4700e97bfef3cb38eb948fb43b949befb9944d0e565fd7e7"
+    },
+    {
+      "source": "apps/web/app/operator/operator-fetch.ts",
+      "destination": "platform/apps/web/app/operator/operator-fetch.ts",
+      "sha256": "e8bd8c13d2305110506a742f1d319ff681d5d241e36e5c89ac809fcda901114f"
+    },
+    {
+      "source": "apps/web/app/operator/operator-workspace.tsx",
+      "destination": "platform/apps/web/app/operator/operator-workspace.tsx",
+      "sha256": "0cf730527875178072c1329813487267a5e548923da7db4622ffed333bc5db60"
+    },
+    {
+      "source": "apps/web/app/operator/operator.module.css",
+      "destination": "platform/apps/web/app/operator/operator.module.css",
+      "sha256": "3017803c1b315220799e45329d4a521285cc0d40471f08bbaf72f8a51654fc83"
+    },
+    {
+      "source": "apps/web/app/operator/page.tsx",
+      "destination": "platform/apps/web/app/operator/page.tsx",
+      "sha256": "e8d81cb28c7694f987e068ffa08595bd6a93418fe83ea59c1362841a9480edc9"
+    },
+    {
+      "source": "apps/web/app/operator/preparation-import/client.ts",
+      "destination": "platform/apps/web/app/operator/preparation-import/client.ts",
+      "sha256": "8e31282f454858a638a452be300a9819853c401590927bb4cfd9527ea5f611ae"
+    },
+    {
+      "source": "apps/web/app/operator/preparation-import/import-center.module.css",
+      "destination": "platform/apps/web/app/operator/preparation-import/import-center.module.css",
+      "sha256": "f0b0aed51da1eb9f61951d8d30a79d7d248c9c0cc3e84a5e05c614842b50581c"
+    },
+    {
+      "source": "apps/web/app/operator/preparation-import/import-center.tsx",
+      "destination": "platform/apps/web/app/operator/preparation-import/import-center.tsx",
+      "sha256": "37d3f58162425c5e12559cc46ab1fa8907b8853d3dfbc73e880a53861a75451f"
+    },
+    {
+      "source": "apps/web/app/operator/preparation-import/quiz-preview.tsx",
+      "destination": "platform/apps/web/app/operator/preparation-import/quiz-preview.tsx",
+      "sha256": "8d02169a4a0cd0fe7fc269c2985cc04c18971e2de6e6490ed214262f9c28e412"
+    },
+    {
+      "source": "apps/web/app/operator/profile-graph-networking-panel.tsx",
+      "destination": "platform/apps/web/app/operator/profile-graph-networking-panel.tsx",
+      "sha256": "9bda1bc7cdc18511f08cf4506a7f2bf5199bae498084a75024a163af40cc6533"
+    },
+    {
+      "source": "apps/web/app/operator/project-group-import.ts",
+      "destination": "platform/apps/web/app/operator/project-group-import.ts",
+      "sha256": "e5a6c3eeb1974c61896f128a86e987a3c12b88a2f0f026ab68d1e112c10e1ad0"
+    },
+    {
+      "source": "apps/web/app/operator/quiz-library-workflow.ts",
+      "destination": "platform/apps/web/app/operator/quiz-library-workflow.ts",
+      "sha256": "2bcb74c202135c349a365ffeff9d0919c11472d272edb2f05a481a7003eba715"
+    },
+    {
+      "source": "apps/web/app/operator/quiz-library.module.css",
+      "destination": "platform/apps/web/app/operator/quiz-library.module.css",
+      "sha256": "f4c9a3d2c533af5b5a299f92684f735e6c3c5a60361651409968db9544e2e715"
+    },
+    {
+      "source": "apps/web/app/operator/quiz-library.tsx",
+      "destination": "platform/apps/web/app/operator/quiz-library.tsx",
+      "sha256": "591c494b19f2edc96c7d35eb5d1aa0aa970c46e78c20419a3c68d4a13390e0e5"
+    },
+    {
+      "source": "apps/web/app/operator/quiz-markdown.tsx",
+      "destination": "platform/apps/web/app/operator/quiz-markdown.tsx",
+      "sha256": "1e968aa90b3dd08777a7c0a8a173f0906b8d4c36648974a90d0f02765e9825f4"
+    },
+    {
+      "source": "apps/web/app/operator/quiz-panel.tsx",
+      "destination": "platform/apps/web/app/operator/quiz-panel.tsx",
+      "sha256": "21c74a972863707d4eaf9670d6e8017739daf797d0b52bd6cf4924da98484a5e"
+    },
+    {
+      "source": "apps/web/app/operator/roster-reports-panel.tsx",
+      "destination": "platform/apps/web/app/operator/roster-reports-panel.tsx",
+      "sha256": "dd40e822369a1bee56bb6a85ae9d8c32188af07ebe53d734c46bdbbeeb96b94a"
+    },
+    {
+      "source": "apps/web/app/operator/roster-reports.module.css",
+      "destination": "platform/apps/web/app/operator/roster-reports.module.css",
+      "sha256": "eb736418eb56dacdb8e42bb4ab4abf4e57a720804095ad73c1fcdca765bf6076"
+    },
+    {
+      "source": "apps/web/app/operator/slide-resource.tsx",
+      "destination": "platform/apps/web/app/operator/slide-resource.tsx",
+      "sha256": "192c97ef3e97dce56fa927dae22cf3723929bc550ae50e37d8c6b66e38f252af"
+    },
+    {
+      "source": "apps/web/app/operator/student-management-panel.tsx",
+      "destination": "platform/apps/web/app/operator/student-management-panel.tsx",
+      "sha256": "1bbcd523f5b947190fe8a0c266b7e36b74448ab73dc0b30ff8fa8b70a10c5ab0"
+    },
+    {
+      "source": "apps/web/app/operator/student-management.module.css",
+      "destination": "platform/apps/web/app/operator/student-management.module.css",
+      "sha256": "0d99324bb85591ffd89bf5e3c51e0dc3a711ebf9d6bf2a5ca03fbfd0940e8c18"
+    },
+    {
+      "source": "apps/web/app/operator/survey-library-filter.ts",
+      "destination": "platform/apps/web/app/operator/survey-library-filter.ts",
+      "sha256": "9d7d28c8c43663c592bb61853fe8ba0550c6021a1ac9a75151edb3696bc805ae"
+    },
+    {
+      "source": "apps/web/app/operator/survey-panel.tsx",
+      "destination": "platform/apps/web/app/operator/survey-panel.tsx",
+      "sha256": "7322ffe92a9d5233ff64134e39f4ebab43144cc04ed2d0c4abfdfbf37d64dcce"
+    },
+    {
+      "source": "apps/web/app/operator/survey-template-builder.tsx",
+      "destination": "platform/apps/web/app/operator/survey-template-builder.tsx",
+      "sha256": "6f2a4550b994a88fd9ecfec698be189daee35170bbb56b018abe5dd95b2e13e9"
+    },
+    {
+      "source": "apps/web/app/operator/survey-template-recovery.ts",
+      "destination": "platform/apps/web/app/operator/survey-template-recovery.ts",
+      "sha256": "f06ca8267d5a355fd675e1ec68bf4c83bd300ed2a7d51c963e29b1a0e52bf374"
+    },
+    {
+      "source": "apps/web/app/operator/survey-wall-controls.tsx",
+      "destination": "platform/apps/web/app/operator/survey-wall-controls.tsx",
+      "sha256": "fa7c236a96c8268fb19f5a1074af05227a5bc8b3dcb7228a6291edb2b7e468e3"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-classroom-rail.module.css",
+      "destination": "platform/apps/web/app/operator/teacher-classroom-rail.module.css",
+      "sha256": "128646e64f0ceef2d01c6f86bd25f011015092ec3ea7ea0577e89c8420e03965"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-configuration.module.css",
+      "destination": "platform/apps/web/app/operator/teacher-configuration.module.css",
+      "sha256": "b00b94cffc714d70b0807caded3f68358cac44f61e86af9365a160f1c19f5fbd"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-configuration.tsx",
+      "destination": "platform/apps/web/app/operator/teacher-configuration.tsx",
+      "sha256": "d641346b266541f455c16bb97558a33a83c2cb376bc5f3898685597ac3fd1cba"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-control-controls.tsx",
+      "destination": "platform/apps/web/app/operator/teacher-control-controls.tsx",
+      "sha256": "50097e3a94a4ed86b64c09fb0f146307ee7e2a4ed0621fe4a22de4543c52cb08"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-history-management.module.css",
+      "destination": "platform/apps/web/app/operator/teacher-history-management.module.css",
+      "sha256": "f8985c8d13c7f2ac6ccfab6c8905874efa6bed8dad40f30f2d2048685ade7186"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-history-management.tsx",
+      "destination": "platform/apps/web/app/operator/teacher-history-management.tsx",
+      "sha256": "05bda774d62dcf3f9019fcace17a62182dd9717925abf798cb1f2f40b5bcb313"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-notes-editor.tsx",
+      "destination": "platform/apps/web/app/operator/teacher-notes-editor.tsx",
+      "sha256": "63ff79d399d1ebd7b67def3ed5d56bb4d054c9073a65409494a11c0f2ed62d32"
+    },
+    {
+      "source": "apps/web/app/operator/teacher-video-controls.tsx",
+      "destination": "platform/apps/web/app/operator/teacher-video-controls.tsx",
+      "sha256": "8a1a202cf79f9f2ba5992935e0cf9150cc8aab9f3d7e07e6709279f18c638638"
+    },
+    {
+      "source": "apps/web/app/operator/teaching-console.tsx",
+      "destination": "platform/apps/web/app/operator/teaching-console.tsx",
+      "sha256": "0be40b21a2eaa173e25edc753c80bc9fa6dbb12b8bb4485c592bec24ace1927f"
+    },
+    {
+      "source": "apps/web/app/operator/teaching-workspace.module.css",
+      "destination": "platform/apps/web/app/operator/teaching-workspace.module.css",
+      "sha256": "4070dfffd2e9b5d9bb2fcdeb7c4a677c04a14241949584fba28a0899a64a2cac"
+    },
+    {
+      "source": "apps/web/app/operator/temporary-password-field.tsx",
+      "destination": "platform/apps/web/app/operator/temporary-password-field.tsx",
+      "sha256": "fa9f391c5e69c4a0c1a24acf2390b9800dc77ed7efc82ce427f676dfe13e9c32"
+    },
+    {
+      "source": "apps/web/app/operator/unsigned-header.tsx",
+      "destination": "platform/apps/web/app/operator/unsigned-header.tsx",
+      "sha256": "4f833215662b06a36b8f097b960f1dfecb26c9b0a714b90c8a86106415ef777b"
+    },
+    {
+      "source": "apps/web/app/operator/use-command-recovery.ts",
+      "destination": "platform/apps/web/app/operator/use-command-recovery.ts",
+      "sha256": "f29390850ada9005e753651452798e6d728b1cda9881f7f426893ceeba7f427e"
+    },
+    {
+      "source": "apps/web/app/operator/workspace-selection.ts",
+      "destination": "platform/apps/web/app/operator/workspace-selection.ts",
+      "sha256": "e8de825831819fd86d6544eb2ba848ceca12db4ad5566312a2e1a4e2064ee900"
+    },
+    {
+      "source": "apps/web/app/page.tsx",
+      "destination": "platform/apps/web/app/page.tsx",
+      "sha256": "01c3f22f284576bd9e0fcd84a5b7c2a92afa1355f584fab4ea3cdd7cebf6c589"
+    },
+    {
+      "source": "apps/web/app/student/anonymous-survey-panel.tsx",
+      "destination": "platform/apps/web/app/student/anonymous-survey-panel.tsx",
+      "sha256": "005ef056ae92f966f737a3f58aa8d7bded62fd3f8b8e8b8665ea7df37b8e563e"
+    },
+    {
+      "source": "apps/web/app/student/class-session-display-name.tsx",
+      "destination": "platform/apps/web/app/student/class-session-display-name.tsx",
+      "sha256": "f28656f020ddcaabb3f202d04bf464bdbe010d6e242601ec088a4157c63c22de"
+    },
+    {
+      "source": "apps/web/app/student/classroom-activities.tsx",
+      "destination": "platform/apps/web/app/student/classroom-activities.tsx",
+      "sha256": "aae5019c030a147f3e75d9c15e9cd3f559e0f5ef1c4c9efe232bdc8c46b85acd"
+    },
+    {
+      "source": "apps/web/app/student/classroom-cover.tsx",
+      "destination": "platform/apps/web/app/student/classroom-cover.tsx",
+      "sha256": "8e472273814a860fb93c9ae0a8ae981e83aa64a59d8e3a734ea89190f467a526"
+    },
+    {
+      "source": "apps/web/app/student/classroom-history-page.tsx",
+      "destination": "platform/apps/web/app/student/classroom-history-page.tsx",
+      "sha256": "c6f54540258211d295aeb4c25cc7b7703e8f094ea8eaeeac0715ac9a03cd7d66"
+    },
+    {
+      "source": "apps/web/app/student/classroom-lobby.module.css",
+      "destination": "platform/apps/web/app/student/classroom-lobby.module.css",
+      "sha256": "2bb1c613bfbf09ed2faaf9ba46181d1692bb667222afc7777b66c4cf2433b0be"
+    },
+    {
+      "source": "apps/web/app/student/classrooms/[courseId]/[classSessionId]/page.tsx",
+      "destination": "platform/apps/web/app/student/classrooms/[courseId]/[classSessionId]/page.tsx",
+      "sha256": "9ad2ffbaac9851caf8dbee5bbfee9c5b958c92b2a7433c5ef26baba92dde8e89"
+    },
+    {
+      "source": "apps/web/app/student/hand-raise-panel.tsx",
+      "destination": "platform/apps/web/app/student/hand-raise-panel.tsx",
+      "sha256": "1a3e7221808fd275184a55cd4ac9a745005d08c5063df3f8c07cbb850446ee37"
+    },
+    {
+      "source": "apps/web/app/student/history-entrance.tsx",
+      "destination": "platform/apps/web/app/student/history-entrance.tsx",
+      "sha256": "8cbc25330d6ed180cea2875782935131dd9a35511fc4a61f3a013c8dada20f6a"
+    },
+    {
+      "source": "apps/web/app/student/history-list.module.css",
+      "destination": "platform/apps/web/app/student/history-list.module.css",
+      "sha256": "43a86198d9d807d71852f2a7a17a2cf0fd1ed6983bbc7e0bfec88fe23aa35c5e"
+    },
+    {
+      "source": "apps/web/app/student/history/material-reader.tsx",
+      "destination": "platform/apps/web/app/student/history/material-reader.tsx",
+      "sha256": "9806274804adbfb403055c0a6c38664bfc6dcbdffacdb8067fd59442b2ae97f2"
+    },
+    {
+      "source": "apps/web/app/student/history/page.tsx",
+      "destination": "platform/apps/web/app/student/history/page.tsx",
+      "sha256": "66c9ee32b3de06a8709060fac9c0ea15e876a5f00936a306397d17fbc7c572d6"
+    },
+    {
+      "source": "apps/web/app/student/join-scanner.tsx",
+      "destination": "platform/apps/web/app/student/join-scanner.tsx",
+      "sha256": "3a00b6266be3bdcb43f615f5043442e10a72e0b666d19885a9d708b6a2a930fb"
+    },
+    {
+      "source": "apps/web/app/student/learning-client.ts",
+      "destination": "platform/apps/web/app/student/learning-client.ts",
+      "sha256": "685f04d6fd342a4c1b4c490f5e753047e8a1d109f712af77cd48c2d7b7a722d4"
+    },
+    {
+      "source": "apps/web/app/student/learning-history.tsx",
+      "destination": "platform/apps/web/app/student/learning-history.tsx",
+      "sha256": "6a3f744c86e3c8eee8d2c4783d71c6e9ce62f695c4a81a4cbd873f9b1ec782a3"
+    },
+    {
+      "source": "apps/web/app/student/learning-reader.tsx",
+      "destination": "platform/apps/web/app/student/learning-reader.tsx",
+      "sha256": "3fe031c6073238c330015f536991e8055493410fa724a332861b73ada734b625"
+    },
+    {
+      "source": "apps/web/app/student/learning-slide-stage.tsx",
+      "destination": "platform/apps/web/app/student/learning-slide-stage.tsx",
+      "sha256": "ad0d96cc404e5758fd10ce9468ef564cad9c991e69b1177928f9c7ead868f0dc"
+    },
+    {
+      "source": "apps/web/app/student/learning-write-coordinator.ts",
+      "destination": "platform/apps/web/app/student/learning-write-coordinator.ts",
+      "sha256": "a1e709571506c1da8d69d7e61d402d9418f577a8144173014051c8939830d227"
+    },
+    {
+      "source": "apps/web/app/student/learning.module.css",
+      "destination": "platform/apps/web/app/student/learning.module.css",
+      "sha256": "1117f156f8091de07f79e93cc2107721450bf5dff1f49650124c1d122f7a1dce"
+    },
+    {
+      "source": "apps/web/app/student/live-poll-panel.tsx",
+      "destination": "platform/apps/web/app/student/live-poll-panel.tsx",
+      "sha256": "7698e4459e256678b2a921415462b655aa6c0cd2960084ff48874d7c5a747464"
+    },
+    {
+      "source": "apps/web/app/student/networking/connections.tsx",
+      "destination": "platform/apps/web/app/student/networking/connections.tsx",
+      "sha256": "38f386362072bff53833957380c18bbe5a6c6babcc647424b8e53fce0ad1b3b4"
+    },
+    {
+      "source": "apps/web/app/student/networking/discover.tsx",
+      "destination": "platform/apps/web/app/student/networking/discover.tsx",
+      "sha256": "86320f9874e769eb135580f32ccc8fad660935d7a9d8c6578ab5d6b55c811817"
+    },
+    {
+      "source": "apps/web/app/student/networking/networking-workspace.tsx",
+      "destination": "platform/apps/web/app/student/networking/networking-workspace.tsx",
+      "sha256": "8ea0a1a835daf609b6c994e5ef664ae775b2b4ca8308f41f509c22bed8f682e1"
+    },
+    {
+      "source": "apps/web/app/student/networking/networking.module.css",
+      "destination": "platform/apps/web/app/student/networking/networking.module.css",
+      "sha256": "978d27f4c6da28e1cdc21a865c132d177bdf887e83233f40dbc956dcd7b0ae33"
+    },
+    {
+      "source": "apps/web/app/student/networking/pending-intent.ts",
+      "destination": "platform/apps/web/app/student/networking/pending-intent.ts",
+      "sha256": "ba71bc7e1748bc38c793d622d0db9a36c5eb5ea1cd3b11b4c4ea0da4ccdec04d"
+    },
+    {
+      "source": "apps/web/app/student/networking/settings.tsx",
+      "destination": "platform/apps/web/app/student/networking/settings.tsx",
+      "sha256": "a5582e734c4b58779868e9b41ab1b5d29282470d9495f1be3011586a2971cff9"
+    },
+    {
+      "source": "apps/web/app/student/networking/use-networking.ts",
+      "destination": "platform/apps/web/app/student/networking/use-networking.ts",
+      "sha256": "473b55565dddbb28f06f7c63aacb3730903ad94351803c9b21e9986ba1c90c4d"
+    },
+    {
+      "source": "apps/web/app/student/page-helper.module.css",
+      "destination": "platform/apps/web/app/student/page-helper.module.css",
+      "sha256": "3907af2a44350a16af001e5d98dc60322bee23cc1e11c187b1dc9641780a1d5d"
+    },
+    {
+      "source": "apps/web/app/student/page-helper.tsx",
+      "destination": "platform/apps/web/app/student/page-helper.tsx",
+      "sha256": "78a4b8946526437d81310cc8c30800272914d8b39ff4d9039d4ba34363bd907c"
+    },
+    {
+      "source": "apps/web/app/student/page.tsx",
+      "destination": "platform/apps/web/app/student/page.tsx",
+      "sha256": "1608e4381570c0dbd568542ec592624d63a27f79886c56c6332598bccfa963ba"
+    },
+    {
+      "source": "apps/web/app/student/profile-graph-command-recovery.ts",
+      "destination": "platform/apps/web/app/student/profile-graph-command-recovery.ts",
+      "sha256": "ee5f08c53d7d2c3c15d723f723ffc92d169fb45215a72b507ed02363b0f88d22"
+    },
+    {
+      "source": "apps/web/app/student/profile-graph-networking-panel.tsx",
+      "destination": "platform/apps/web/app/student/profile-graph-networking-panel.tsx",
+      "sha256": "278e9a9aa25fd010e604bac5d1b676c3d14bf18331a29b7e549f63fa7b19d53e"
+    },
+    {
+      "source": "apps/web/app/student/quiz-panel.tsx",
+      "destination": "platform/apps/web/app/student/quiz-panel.tsx",
+      "sha256": "2d5083b4bb6d08ee29a225d134a9034ebfd496d28dc4a253f4fdcdc2b613d4b3"
+    },
+    {
+      "source": "apps/web/app/student/returnable-class-sessions.tsx",
+      "destination": "platform/apps/web/app/student/returnable-class-sessions.tsx",
+      "sha256": "ef94e02b3cae75ad6bec5f4ce88352d2e4cf5dc3742e2688d3c929439a42b9a7"
+    },
+    {
+      "source": "apps/web/app/student/student-client.ts",
+      "destination": "platform/apps/web/app/student/student-client.ts",
+      "sha256": "d812561052317881aaae66d2fb63f592399d55299aec9c2feba60796e8cc1fe6"
+    },
+    {
+      "source": "apps/web/app/student/student-dashboard.tsx",
+      "destination": "platform/apps/web/app/student/student-dashboard.tsx",
+      "sha256": "e2aa280cbb3320798c532e8f1cbac1dc63a42ddcf0ad4742f3867d81df9c00fa"
+    },
+    {
+      "source": "apps/web/app/student/student-entry.tsx",
+      "destination": "platform/apps/web/app/student/student-entry.tsx",
+      "sha256": "b3f6e54dcdb34cbcb19888b306b324a20406fdd445337a7529626d1d53c17521"
+    },
+    {
+      "source": "apps/web/app/student/student-header-slot.tsx",
+      "destination": "platform/apps/web/app/student/student-header-slot.tsx",
+      "sha256": "ad519a4c2771a4a14f341ffff3525736c7c76ba90a00f53a500db47268b3463b"
+    },
+    {
+      "source": "apps/web/app/student/student-profile.module.css",
+      "destination": "platform/apps/web/app/student/student-profile.module.css",
+      "sha256": "abadd3cd3f716902d3717665b7e77cc9ac750bc1afcb71bbe2e13491a9de5908"
+    },
+    {
+      "source": "apps/web/app/student/student-profile.tsx",
+      "destination": "platform/apps/web/app/student/student-profile.tsx",
+      "sha256": "eea17ca331d96c071de6dcc1fa03d215b6e08567bed7bc3117172d1345cca786"
+    },
+    {
+      "source": "apps/web/app/student/student-shell.tsx",
+      "destination": "platform/apps/web/app/student/student-shell.tsx",
+      "sha256": "b65a582c926b8386c103b0b22b1d87e478754599ec7e32a54756296c0b5c74f4"
+    },
+    {
+      "source": "apps/web/app/student/student-workspace.tsx",
+      "destination": "platform/apps/web/app/student/student-workspace.tsx",
+      "sha256": "5f29845f8a896868b08e1b096f7bdc57a93f82d5986a75ae85d5feb522d42a9b"
+    },
+    {
+      "source": "apps/web/app/student/student.module.css",
+      "destination": "platform/apps/web/app/student/student.module.css",
+      "sha256": "24e0ef219ecdc36424536c4f697aa7963df5aa843864e850c1ee3e590b351d2c"
+    },
+    {
+      "source": "apps/web/app/student/survey-attempt-reconciliation.ts",
+      "destination": "platform/apps/web/app/student/survey-attempt-reconciliation.ts",
+      "sha256": "8e2540f97cbac0d6a9a7bf5462e8a29027b51abe85ffabb77fc6179ff47623eb"
+    },
+    {
+      "source": "apps/web/app/student/survey-form.tsx",
+      "destination": "platform/apps/web/app/student/survey-form.tsx",
+      "sha256": "478799a50d9cc4818fcb84f5ed8924da1f83d0f1de3c9ecaa2ea95893d6d6cf7"
+    },
+    {
+      "source": "apps/web/app/student/use-page-helper.ts",
+      "destination": "platform/apps/web/app/student/use-page-helper.ts",
+      "sha256": "24d1a5f2b15b27b54ecf7c462087a9f60b2afbb0aa02242375dc1f8112c8e881"
+    },
+    {
+      "source": "apps/web/app/test-materials/history/page.tsx",
+      "destination": "platform/apps/web/app/test-materials/history/page.tsx",
+      "sha256": "30aa7a2757b47c974762490403a664d6f097e6ce934a1944c4394c4277bd4a6d"
+    },
+    {
+      "source": "apps/web/app/test-materials/host.tsx",
+      "destination": "platform/apps/web/app/test-materials/host.tsx",
+      "sha256": "65e81d258275ef2f3fc508ef612a53fb5ece139b24d42269771fe15558518c54"
+    },
+    {
+      "source": "apps/web/app/test-materials/page.tsx",
+      "destination": "platform/apps/web/app/test-materials/page.tsx",
+      "sha256": "54f6cfa4b70c3427f782e7653271f71a74680f18a3fe421a95d9e30ddb554c89"
+    },
+    {
+      "source": "apps/web/lib/anonymous/protocol.ts",
+      "destination": "platform/apps/web/lib/anonymous/protocol.ts",
+      "sha256": "25413cb2fe94857b2aa405298ebe77c1214502174287ee0f66fe44137d2d6f50"
+    },
+    {
+      "source": "apps/web/lib/anonymous/server-proxy.ts",
+      "destination": "platform/apps/web/lib/anonymous/server-proxy.ts",
+      "sha256": "f65bcf98d2a388d25c81ec2b6024f6dac1dc7afc3943e39b6429627eff04abd9"
+    },
+    {
+      "source": "apps/web/lib/anonymous/session-vault.ts",
+      "destination": "platform/apps/web/lib/anonymous/session-vault.ts",
+      "sha256": "cdef74e4a7f35f7a7817a1ed9cc1d022c7871c832a71c402ef80e388e0a38054"
+    },
+    {
+      "source": "apps/web/lib/assistant-policy/client.ts",
+      "destination": "platform/apps/web/lib/assistant-policy/client.ts",
+      "sha256": "e8b4e86f952c33a76eff05735a19a2182b392dec071eaef828f0b59578c3f40b"
+    },
+    {
+      "source": "apps/web/lib/assistant-policy/connection.ts",
+      "destination": "platform/apps/web/lib/assistant-policy/connection.ts",
+      "sha256": "fa97c2a73e2186bcd119d060c46b7a2de36d647c558cc360a8c364baf9b4e356"
+    },
+    {
+      "source": "apps/web/lib/assistant-policy/state.ts",
+      "destination": "platform/apps/web/lib/assistant-policy/state.ts",
+      "sha256": "bc588552aa8204355e56557b11e21130420ac3507783a52def0475e1adab3c19"
+    },
+    {
+      "source": "apps/web/lib/assistant-policy/use-student-policy.ts",
+      "destination": "platform/apps/web/lib/assistant-policy/use-student-policy.ts",
+      "sha256": "9299606a7bac1e7681b19f1b073433580adaca254419f46d4104dbee617d4589"
+    },
+    {
+      "source": "apps/web/lib/course-permissions.ts",
+      "destination": "platform/apps/web/lib/course-permissions.ts",
+      "sha256": "164e55136bb7f3589753cf341c7a16d6e8ad39d8333fec28fe7d3593f5cc2c33"
+    },
+    {
+      "source": "apps/web/lib/platform-read-guidance.ts",
+      "destination": "platform/apps/web/lib/platform-read-guidance.ts",
+      "sha256": "4be1af2457f3397a69834e230e928f5e5c1eb427d3da9a4acfff8f4e9f39189a"
+    },
+    {
+      "source": "apps/web/lib/platform-write/client.ts",
+      "destination": "platform/apps/web/lib/platform-write/client.ts",
+      "sha256": "e31e68ab9a23e39450901bfe589b0c52f0a4d2ed369ab11ad330ff7b0a61fa6d"
+    },
+    {
+      "source": "apps/web/lib/platform-write/learning-confirmation.tsx",
+      "destination": "platform/apps/web/lib/platform-write/learning-confirmation.tsx",
+      "sha256": "cc113a1c83d11605070fe9b6c92177726b8b4aad75b9f30cf19fc31f5eb2946c"
+    },
+    {
+      "source": "apps/web/lib/platform-write/quiz-client.ts",
+      "destination": "platform/apps/web/lib/platform-write/quiz-client.ts",
+      "sha256": "ef4e99c0e4bfbc32c376980841f068179eb4b113fb374dbf81761f41ab422fec"
+    },
+    {
+      "source": "apps/web/lib/platform-write/quiz-confirmation-state.ts",
+      "destination": "platform/apps/web/lib/platform-write/quiz-confirmation-state.ts",
+      "sha256": "a12336f2fbbc08bb2163a1180e04efbe2bf591579823de45efc7baf43f1b3dc9"
+    },
+    {
+      "source": "apps/web/lib/platform-write/quiz-confirmation.tsx",
+      "destination": "platform/apps/web/lib/platform-write/quiz-confirmation.tsx",
+      "sha256": "edd8eb5df8a167783ed7903c829246965be969e49ce8f16753bb207386dfdf3e"
+    },
+    {
+      "source": "apps/web/lib/quiz/client.ts",
+      "destination": "platform/apps/web/lib/quiz/client.ts",
+      "sha256": "723a8bfce995bc4c79e495d40333a857d23da3f2bb17debf9f80a54a08525d69"
+    },
+    {
+      "source": "apps/web/lib/realtime/projection-recovery.ts",
+      "destination": "platform/apps/web/lib/realtime/projection-recovery.ts",
+      "sha256": "7c414f4c09fbad5584ef5b0c61d69c6ae5f288b629600ac28c3442ea91daaf98"
+    },
+    {
+      "source": "apps/web/lib/realtime/stream-budget.ts",
+      "destination": "platform/apps/web/lib/realtime/stream-budget.ts",
+      "sha256": "34a6d9573df3f9eb098c7332732f888d6265c2fd0f5714e8621679d964ab460d"
+    },
+    {
+      "source": "apps/web/lib/realtime/use-continuous-networking-recovery.ts",
+      "destination": "platform/apps/web/lib/realtime/use-continuous-networking-recovery.ts",
+      "sha256": "a2e6d34b694000d88b6ecb29def62e4a629106e2338eb124c7d2f4721df78e2f"
+    },
+    {
+      "source": "apps/web/lib/realtime/use-hand-raise-recovery.ts",
+      "destination": "platform/apps/web/lib/realtime/use-hand-raise-recovery.ts",
+      "sha256": "ee8df2f18b8edcef5bb9000b73f69915e721acdddc49f6db3009ccb2259c0bb5"
+    },
+    {
+      "source": "apps/web/lib/realtime/use-live-poll-recovery.ts",
+      "destination": "platform/apps/web/lib/realtime/use-live-poll-recovery.ts",
+      "sha256": "c48ec54773e49dfaca154a6b2aeaee9dfaec56bc5e34301f7e5098765afa7951"
+    },
+    {
+      "source": "apps/web/lib/realtime/use-profile-graph-recovery.ts",
+      "destination": "platform/apps/web/lib/realtime/use-profile-graph-recovery.ts",
+      "sha256": "29afa1dbc35c460840ccfd8668fba9d41e32f52eeb25a84787b567bf1a80e033"
+    },
+    {
+      "source": "apps/web/lib/surveys/presentation.ts",
+      "destination": "platform/apps/web/lib/surveys/presentation.ts",
+      "sha256": "43c82317255930b8a10394839927b4c7cf87994f22d5d5af63400bfea50e96de"
+    },
+    {
+      "source": "apps/web/lib/surveys/wall-snapshot.ts",
+      "destination": "platform/apps/web/lib/surveys/wall-snapshot.ts",
+      "sha256": "652ee28c7eed65545879f1fca8f62ac734fcc9544f72645f3f9597a24571a727"
+    },
+    {
+      "source": "apps/web/lib/teaching-console/assets.ts",
+      "destination": "platform/apps/web/lib/teaching-console/assets.ts",
+      "sha256": "6a80582d306ceb8bfbb4f241e048b348981d1285422363c2e407a88c3f1beac4"
+    },
+    {
+      "source": "apps/web/lib/teaching-console/deck-language.ts",
+      "destination": "platform/apps/web/lib/teaching-console/deck-language.ts",
+      "sha256": "d7febd18a12635b3d317f0d17e1478ed73fc884a6e6484593db76ae6ae2676e5"
+    },
+    {
+      "source": "apps/web/lib/teaching-console/discussion-attention.ts",
+      "destination": "platform/apps/web/lib/teaching-console/discussion-attention.ts",
+      "sha256": "6823991c0736d875a756d174e8de9bebe7406b018285d0eaf56c4785efb7b7bd"
+    },
+    {
+      "source": "apps/web/lib/teaching-console/protocol.ts",
+      "destination": "platform/apps/web/lib/teaching-console/protocol.ts",
+      "sha256": "683bfe5e0d15db51bd3c35ca17835859ecc01b11d9e6456b443d9624732d754d"
+    },
+    {
+      "source": "apps/web/lib/teaching-console/snapshot.ts",
+      "destination": "platform/apps/web/lib/teaching-console/snapshot.ts",
+      "sha256": "b648b8ff55a245316b2fb8c3b7825cca78e5faff574180a623c81b5cd3d823d2"
+    },
+    {
+      "source": "apps/web/public/brand/gbu-official-lockup.png",
+      "destination": "platform/apps/web/public/brand/gbu-official-lockup.png",
+      "sha256": "39abce6050e457961a37b8c186b407bb501bf9b1b90555c7a44a2df40a7be3af"
+    },
+    {
+      "source": "apps/web/public/vendor/anonymous-rsabssa-0.4.6.d.ts",
+      "destination": "platform/apps/web/public/vendor/anonymous-rsabssa-0.4.6.d.ts",
+      "sha256": "7eedd3d69fa7e765c1b5aba9ca48cb3dcd0be8edfdf4677f2a62659eb038cda0"
+    },
+    {
+      "source": "apps/web/public/vendor/anonymous-rsabssa-0.4.6.js",
+      "destination": "platform/apps/web/public/vendor/anonymous-rsabssa-0.4.6.js",
+      "sha256": "2a2830319d857cd6cd467f7c7b688ee7985c847019bbb1fbc51950f81caa017d"
+    },
+    {
+      "source": "apps/web/public/vendor/anonymous-rsabssa-NOTICES.txt",
+      "destination": "platform/apps/web/public/vendor/anonymous-rsabssa-NOTICES.txt",
+      "sha256": "278ce5c0359afd8feaa6e6fbb93afc75fda989f12c332cf8be6f1b3b3e8d990c"
+    },
+    {
+      "source": "packages/api-client/src/after-class-discussion.ts",
+      "destination": "platform/packages/api-client/src/after-class-discussion.ts",
+      "sha256": "1a8074ade67bdab10af7dbae177dba8ecb4eeaae968d611424c6aae8de63eef8"
+    },
+    {
+      "source": "packages/api-client/src/generated/schema.d.ts",
+      "destination": "platform/packages/api-client/src/generated/schema.d.ts",
+      "sha256": "5bb6fdebc49a7bf663fbea573dbc7fca9237323b9844c8211ee2e52cdaa98cde"
+    },
+    {
+      "source": "packages/api-client/src/index.ts",
+      "destination": "platform/packages/api-client/src/index.ts",
+      "sha256": "28091ca505fe30024bf9707471f6d47ff8f7c8a52110f7886408a548d7851b11"
+    },
+    {
+      "source": "packages/api-client/src/networking-student.ts",
+      "destination": "platform/packages/api-client/src/networking-student.ts",
+      "sha256": "e97ba2c6cead119a519c9fd88eb073ebdf018df07b6ca6cfb48fbb869b09d339"
+    },
+    {
+      "source": "packages/api-client/src/networking-teacher.ts",
+      "destination": "platform/packages/api-client/src/networking-teacher.ts",
+      "sha256": "478c8262265395eaef16a84e6633f54d412f0f740e3433e1bca998caaa7a2228"
+    },
+    {
+      "source": "packages/api-client/src/page-helper.ts",
+      "destination": "platform/packages/api-client/src/page-helper.ts",
+      "sha256": "8ffeeea37114ba3ad2ecc613b143c61ec116c57089e5739c9e7739789a22b901"
+    },
+    {
+      "source": "packages/api-client/src/platform-capabilities.ts",
+      "destination": "platform/packages/api-client/src/platform-capabilities.ts",
+      "sha256": "c2688ccfff1d89dccbcd64b1d4a1471892db61071664e35921af6b5557f925e3"
+    },
+    {
+      "source": "packages/api-client/src/platform-read-guidance.ts",
+      "destination": "platform/packages/api-client/src/platform-read-guidance.ts",
+      "sha256": "97f2d887a5a98a82d2478e33ea03d0f037c8a4229e9492bbd38772d38815b8ea"
+    },
+    {
+      "source": "packages/realtime/src/authorization-port.ts",
+      "destination": "platform/packages/realtime/src/authorization-port.ts",
+      "sha256": "103e07836a8a358a26d804179dfd96ab30e2a05f79bed498d25050aea4af516d"
+    },
+    {
+      "source": "packages/realtime/src/index.ts",
+      "destination": "platform/packages/realtime/src/index.ts",
+      "sha256": "99602304911d86de71e02290ed357d652a3e981845e199d94b3390b067e11d71"
+    },
+    {
+      "source": "packages/realtime/src/projection-invalidation.ts",
+      "destination": "platform/packages/realtime/src/projection-invalidation.ts",
+      "sha256": "60778b02316f9365113ed5895c19f3296db686b5a5c0170dfe622ab040b4d42b"
+    },
+    {
+      "source": "packages/realtime/src/pubsub-port.ts",
+      "destination": "platform/packages/realtime/src/pubsub-port.ts",
+      "sha256": "603b0f7c8c8cc9acdb5c8a56714741c7c1c7ec193e36b259092312cccbae7da4"
+    },
+    {
+      "source": "packages/realtime/src/sse-stream.ts",
+      "destination": "platform/packages/realtime/src/sse-stream.ts",
+      "sha256": "d760e2bfa75c2ea7cbe6491b6b7e11d52de532be9e94e1a3c3f258f2e9e1ac99"
+    },
+    {
+      "source": "packages/realtime/src/web-recovery.ts",
+      "destination": "platform/packages/realtime/src/web-recovery.ts",
+      "sha256": "c66dd1bfab3d50e3c6d069c902c4908a41718c88453525d9c161b9fa399ab65d"
+    },
+    {
+      "source": "apps/web/app/_components/classroom-material-viewer.module.css",
+      "destination": "platform/apps/web/app/_components/classroom-material-viewer.module.css",
+      "sha256": "6a548bb3ae440d80f033bd3764182f4ea0f8bfb9c3ae93885f58e64f2cebef9a"
+    },
+    {
+      "source": "apps/web/app/_components/classroom-material-viewer.tsx",
+      "destination": "platform/apps/web/app/_components/classroom-material-viewer.tsx",
+      "sha256": "48245d2eba0f979c4f700872c80f973eb303ea5cd128989d66a025d45e6bb343"
+    },
+    {
+      "source": "apps/web/app/_components/classroom-materials-client.ts",
+      "destination": "platform/apps/web/app/_components/classroom-materials-client.ts",
+      "sha256": "ddc9ba6a913cdbb359238d4f942fce06d8d39a03e2e503288218bb09fc170dcb"
+    },
+    {
+      "source": "apps/web/app/_components/classroom-materials.module.css",
+      "destination": "platform/apps/web/app/_components/classroom-materials.module.css",
+      "sha256": "6bacb392945df1f925d68639be0c412a21abc30cbff9baa7798a5f00e1e1a986"
+    },
+    {
+      "source": "apps/web/app/_components/classroom-materials.tsx",
+      "destination": "platform/apps/web/app/_components/classroom-materials.tsx",
+      "sha256": "a29c749c1253ba52eb1ef86339692bd151a10742789d54bf76ebdf9c053b763a"
+    },
+    {
+      "source": "apps/web/lib/teaching-console/read-coordinator.ts",
+      "destination": "platform/apps/web/lib/teaching-console/read-coordinator.ts",
+      "sha256": "ca7036b7f48ae1fca580fa5d105d7a0fb35ac78d3fa5b68c1825bc04a517b6ae"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/LICENSE",
+      "destination": "public/vendor/pdfjs/LICENSE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78-EUC-H.bcmap",
+      "sha256": "d92a261336dc18b8c03a46eb4d462382d33f4338fa195d303256b2031434c874"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78-EUC-V.bcmap",
+      "sha256": "61670bebc4e4827b67230c054fd0d820d6e30c3584d02e386804e62bbedc032a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78-H.bcmap",
+      "sha256": "ece6415b853d61e1b2560165151407d35cf16e6556932b85a13ea75276b77402"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78-RKSJ-H.bcmap",
+      "sha256": "696b1f973c97623496703809eaaa5f9b40696c77540057413f4b826a08edfa7b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78-RKSJ-V.bcmap",
+      "sha256": "53cb6d560ab377da48cf65d6dcacb0bdb31f13fab7066c580de38c12a73a7ff9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78-V.bcmap",
+      "sha256": "289000f02fd34872b6975503217f33abae6bee676e7d28f640473a67c8db1712"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78ms-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78ms-RKSJ-H.bcmap",
+      "sha256": "a2442595218f5f8bd8e1b42188e368587d876cfe0cc4cd87196f077c878f72e2"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/78ms-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/78ms-RKSJ-V.bcmap",
+      "sha256": "f8ddceba96bfd9d3740bd1789ee30d1f47c78371520a8084f71f7df58f19be0b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/83pv-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/83pv-RKSJ-H.bcmap",
+      "sha256": "44040051ec818fe09b9703472bea72efd2759d5eeb5ff0d77c718d6bb5e6d1df"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/90ms-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/90ms-RKSJ-H.bcmap",
+      "sha256": "c13e043e85ff715b75bb03801e8fd0fb8f3a75e4a48496faa6baaf92b5b48ba1"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/90ms-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/90ms-RKSJ-V.bcmap",
+      "sha256": "499bb916ce1adbe4289b6e5811f4dc20eb238cdc2ffad20cf26ae56716885bab"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/90msp-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/90msp-RKSJ-H.bcmap",
+      "sha256": "7b8b3b8bbf821702e9a4df9f3596ce292380c8c1b0925dedadbb4e4b2d80498b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/90msp-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/90msp-RKSJ-V.bcmap",
+      "sha256": "6296c2b5c07dca8128e96d5296d621a3268803d4fa0e5812a21e52fe2802aacb"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/90pv-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/90pv-RKSJ-H.bcmap",
+      "sha256": "fb5103f03d3a34547e18d316e52b6d9b26e485c662999222f84d2ba54c2e4fa8"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/90pv-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/90pv-RKSJ-V.bcmap",
+      "sha256": "7bcb5ad2ba55b9662ce379e16c2d9cc2b82d621a579807353741172e4af615c2"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Add-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Add-H.bcmap",
+      "sha256": "a2ffab28b990998181bcca9b0e914bb2207820f100ae31d5c469444892e5ad8e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Add-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Add-RKSJ-H.bcmap",
+      "sha256": "b29f4b52e2465d0485856d5e69f1ba69927deb2848d8fd328c8035583b35bb7e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Add-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Add-RKSJ-V.bcmap",
+      "sha256": "2aa2232c283a3f5d0997c2834a36cead0b79ce2657944cfeed08140c293460ff"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Add-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Add-V.bcmap",
+      "sha256": "25125d3b1be64e86b2df5b3344170b45a42bcaa0b46e43a34314ef73c166e542"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-0.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-0.bcmap",
+      "sha256": "8c65be9d51a9f269a547dc12460707aaf4031ab67ebe8a2900f4b4cc6b3e450e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-1.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-1.bcmap",
+      "sha256": "73152bc1a59cc594b414ac6068be48e5512b96ae85920c40e32a99269fdb0c04"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-2.bcmap",
+      "sha256": "a1b8d353bdef9584c820464e8f1c9e2013d64ebf433cba0aa831dddf515818c2"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-3.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-3.bcmap",
+      "sha256": "2ffc0c75c79fafde506163d3c08c390d183251009f3fbf6ae50d1167d14b9570"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-4.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-4.bcmap",
+      "sha256": "98a1f470c878c6b9691a4d7aef776af8ac9b55f5587c9fafa00547f3bf655716"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-5.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-5.bcmap",
+      "sha256": "ddd6e29955eb8cb545f2ebd09c628c3bbda5023256eda1b728f743c75fb77829"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-6.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-6.bcmap",
+      "sha256": "317bb2db71e0e5b7b0c47b75de1da915c2e22f65f0c0861507f9ca7ba238f8a2"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-CNS1-UCS2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-CNS1-UCS2.bcmap",
+      "sha256": "e665837f2197c6bd08cd8955ad4d6932cee2398e2e328b25b00e6bfb3bd72af9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-0.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-0.bcmap",
+      "sha256": "8b81cce8a11d510e505704953cfa4e4ab080c1a0cab991145a3512ee433946b9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-1.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-1.bcmap",
+      "sha256": "0426983081788ec7202703e71f1efa4b860f75b936994236010b39d89251a81e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-2.bcmap",
+      "sha256": "e67b37a83b160ab3831306a71a605893b24454ee81ac9b6123bf2d3984d268d5"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-3.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-3.bcmap",
+      "sha256": "aa299afc3e12a28726147305f191be28c7498078c8b182ece7886ac79cd99078"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-4.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-4.bcmap",
+      "sha256": "8fbd7d74c2ddb1350c1cecce54a73fde3f5453093d4bed445283ec0033d2097f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-5.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-5.bcmap",
+      "sha256": "c22cb2fcff24112fa31dab2111bdc51957006576d31aad5a25e67793ac01428c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-GB1-UCS2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-GB1-UCS2.bcmap",
+      "sha256": "20507620260c0c935c35afc1e70e5888aa7125d5ec7ffc03cef1959feb2c1641"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-0.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-0.bcmap",
+      "sha256": "464f08905236f5703b1f5cf8358767c8b18e6bcc808840d081f1de2c7ab38134"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-1.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-1.bcmap",
+      "sha256": "4c823848722187d1ffe75ae3f5f9126ccd2d7895a05fad14c919fb119e037008"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-2.bcmap",
+      "sha256": "7810fb808e367e70429e90a9478fe6a3fdc3e214f25c7582ce9c2da6a242315c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-3.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-3.bcmap",
+      "sha256": "84deb1828711ad3d390c9899c38abce1bf619d65ff7bf1a326ec95acc45f08f8"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-4.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-4.bcmap",
+      "sha256": "3f8a4f974919c2b8bae5d10175ffa2673be140481e00840542c85d48ef184067"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-5.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-5.bcmap",
+      "sha256": "1d3ce4ff28d977f8cf37a912ae4ec811f4175c3167b1ec0b2567feec3e79e1db"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-6.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-6.bcmap",
+      "sha256": "5609797b9401b30be72ef9645da62a87829f058c3be4b5c623383119f584b1d9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Japan1-UCS2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Japan1-UCS2.bcmap",
+      "sha256": "66c5d0dc4964f4093e77b194023f3a0f689324028ec8330e1e1d0570bcba7c2f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Korea1-0.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Korea1-0.bcmap",
+      "sha256": "dfb8c3874f0e5a8c3acf597d2c12d2b63e90bc5e4f0fce990ec4c56077d80b32"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Korea1-1.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Korea1-1.bcmap",
+      "sha256": "62f277b7b1c441c007797ae707d5c37258d029ce4661a2b911e2e1ee35e6adc1"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Korea1-2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Korea1-2.bcmap",
+      "sha256": "1d77068af462f96d7ad28ad7e7d43eef6423c685b479d7dc25ff5df38db0380d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Adobe-Korea1-UCS2.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Adobe-Korea1-UCS2.bcmap",
+      "sha256": "857b723088be97255053562bfa41bd1075a7f7910d3bab59a0645c8bbc7060ff"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/B5-H.bcmap",
+      "sha256": "718ad0ffbef4c34f8f3f31292c462e519cd567a5511fc8b346c60010d64f4ef9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/B5-V.bcmap",
+      "sha256": "b5c37383517477620ced927b6b4ffd4f4cc6230d8051b5b46a21d6768e07f7d8"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/B5pc-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/B5pc-H.bcmap",
+      "sha256": "bab6028aead1d6149400e904ab10cfd319082d826473ed4c582c8eeed920f17e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/B5pc-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/B5pc-V.bcmap",
+      "sha256": "41543142b9767f3b76133899fc8453282b01ad3c653acaeea42d78c5a7d08c63"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/CNS-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/CNS-EUC-H.bcmap",
+      "sha256": "e8f89cd61e6486b948205da46499d659ed0aed949b7095fd3c8e95ffe2b0e7a9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/CNS-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/CNS-EUC-V.bcmap",
+      "sha256": "cae422bec2ac6dbe86bf921cec942bacd2d0b733ffcca5f91b3ba14e917025a0"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/CNS1-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/CNS1-H.bcmap",
+      "sha256": "e8487971ab20cd16f3de3e8ac56ec994b72b658ad113f2818239dfd5108f501a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/CNS1-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/CNS1-V.bcmap",
+      "sha256": "42df8076aaa7574505e7304af83a3323ec032c4177d64b1309db8c043d594a8a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/CNS2-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/CNS2-H.bcmap",
+      "sha256": "bc6024d274d440f0625c69e25f37036ef6cb6689432ceaa160d3432a2a716ca7"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/CNS2-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/CNS2-V.bcmap",
+      "sha256": "2e4f70a8afd23a121030fc2e5b5f3816e903b11e7ba8b8c09654b31c80399c38"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/ETHK-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/ETHK-B5-H.bcmap",
+      "sha256": "d2f10fa519336bc4efcc7b6deb9604b75429946b40d82e311cb3a97a1994c89a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/ETHK-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/ETHK-B5-V.bcmap",
+      "sha256": "1fea3fd0d9f0f679f80505800851ef2e4131d81127e18c006938ffa2f4c8b247"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/ETen-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/ETen-B5-H.bcmap",
+      "sha256": "87ee6b3f5bfda5fe26fa35431264c7d73070d10dbbf398a75185d63ae322c18d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/ETen-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/ETen-B5-V.bcmap",
+      "sha256": "47dc0d2c21e3bde317947aec1675ceabc1d5460a60bf9c24334b8c407a17172c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/ETenms-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/ETenms-B5-H.bcmap",
+      "sha256": "d5f5a73da4173b7da9a3a20e16f26f9cd5d12deb1553409919e0cec6fd37fdee"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/ETenms-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/ETenms-B5-V.bcmap",
+      "sha256": "18252fca90f472f479af1bddd60d6ab51c8e1b55dcf6845951426504934543e0"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/EUC-H.bcmap",
+      "sha256": "f9939cd57fccdc65c5d9f4c205fd497ebdbd283643308da5663801a8c1d9c595"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/EUC-V.bcmap",
+      "sha256": "1283a50a706507c4436da83ede9ad7a4440be25378f2e96f6c81a430081426a3"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Ext-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Ext-H.bcmap",
+      "sha256": "4000ed4e61a1c668ef453bbd0603cfa383defa793abd46a57ed870d7f527350b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Ext-RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Ext-RKSJ-H.bcmap",
+      "sha256": "e0d2f0df337660e73813238dd4a725f11f0621b90f3273857db253d0e7694caa"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Ext-RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Ext-RKSJ-V.bcmap",
+      "sha256": "f617a22b6d67febb187990952006c91a9f5a4db21155d268c656252d0c21985d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Ext-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Ext-V.bcmap",
+      "sha256": "c2087fb845a9e3acea0c2922cd40e6af67e11957bec74dcd597f1285edd490ce"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GB-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GB-EUC-H.bcmap",
+      "sha256": "928bad06fd84a48f5ba7150d7716609119fb660f2aaa73eccad81ddab9b9d203"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GB-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GB-EUC-V.bcmap",
+      "sha256": "a9ad88ac2479da529b16dc48abc5952332e27bc355335f91df5729a587533324"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GB-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GB-H.bcmap",
+      "sha256": "1018c777a8910b5bb46d7d54a4aee9d51ca5cff8addb2b41c969d9101cb3fd1c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GB-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GB-V.bcmap",
+      "sha256": "0b96789143c0bbf9f1641ae7165b3456dccd14dabffcbb0bd654d5bf6f94f863"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBK-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBK-EUC-H.bcmap",
+      "sha256": "2103fed28650ede096a2281104a1a8a4304dae0db414342c636867522307123b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBK-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBK-EUC-V.bcmap",
+      "sha256": "a7fd35dd14d9dbdb955f34e6c0630618b6620dfd09d4283b2f65a65ce77fcaea"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBK2K-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBK2K-H.bcmap",
+      "sha256": "3d919ae72af16c5cc6846ec87a4326a9f125e493c59d3628429d35c2c95fe8c4"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBK2K-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBK2K-V.bcmap",
+      "sha256": "b927fdfd595c07ce9158bf2ec13f4641b2e83b01c70989dadfabd6ed7c6ac2dc"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBKp-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBKp-EUC-H.bcmap",
+      "sha256": "d15ebd8e81fb4fe8a244f1b1e877922e03500ac69eddf5001093e502430451d2"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBKp-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBKp-EUC-V.bcmap",
+      "sha256": "fdc736d46e642625dccc8ad8c59f2c69fc7db7a13f2e799c6c6b779e707bb97a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBT-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBT-EUC-H.bcmap",
+      "sha256": "dc5f44e48a39f3367ae28665027d8ab1d8cedb5a9dcc5068a900acd6709f60f9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBT-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBT-EUC-V.bcmap",
+      "sha256": "a1ad24e63653b8aa388c18fa5e498f007564e43dde699a9f91ccb4645c999be8"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBT-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBT-H.bcmap",
+      "sha256": "8afda745a505763f3ff54c8126eeb48ef376ea9ed07d9f42ff9a22c5c547ec57"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBT-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBT-V.bcmap",
+      "sha256": "cdc2ec5c3c7c7033290c9a8894878202f08674eb9b1ae7d36218430326768771"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBTpc-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBTpc-EUC-H.bcmap",
+      "sha256": "7b23e2f7bfdb6c918f567b7324bf858f398bd8cd5f268d74ece19a3c91bf4f32"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBTpc-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBTpc-EUC-V.bcmap",
+      "sha256": "d7a1b13ead9ab511cf2cd01de6ce8b02aa8e8767e84895337d7a3b67f039f93b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBpc-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBpc-EUC-H.bcmap",
+      "sha256": "3c4a4eb82f05abe51f6650985c630e180438bfdd491318f5d20d2ec29236e1c3"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/GBpc-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/GBpc-EUC-V.bcmap",
+      "sha256": "215bdfa2842705624b4cf4cd29b8e3c720f1e192365e0305c11030a424c84d7c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/H.bcmap",
+      "sha256": "a0233e21047ec00b852125b243cbcf30abee511155b6d8159c24f944384bc9ee"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKdla-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKdla-B5-H.bcmap",
+      "sha256": "5242bce18fb13ab4cc59b146a03eba36e4ce42667eeff09e10981a9d2aa4996b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKdla-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKdla-B5-V.bcmap",
+      "sha256": "2e0537f786c0791d41a925f72bad2d4e7268aa6cbf15a1400a722672cec38e2c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKdlb-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKdlb-B5-H.bcmap",
+      "sha256": "fdc8159984bf5dbe475c0d5dfcb621ecee4dea07c38c668bd77f4c679e23b9b3"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKdlb-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKdlb-B5-V.bcmap",
+      "sha256": "b249eb9dcb915ab45057c5d4d7aa55ef88d0efbb092af6bae0b2d4705d139abf"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKgccs-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKgccs-B5-H.bcmap",
+      "sha256": "ab64c7fc5e9b2e97750cc4f269b0da14fd8649e49151b7598c8df86599bac591"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKgccs-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKgccs-B5-V.bcmap",
+      "sha256": "02ebdf7cdffb5395fb21091cd58a013a18ae5388922822f9dc6292ef16b98956"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKm314-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKm314-B5-H.bcmap",
+      "sha256": "bfd8bbde6b36a9da4c1c902c74121a30d9807a7079a00eeea218be6adc223cef"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKm314-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKm314-B5-V.bcmap",
+      "sha256": "2a64a815cfb6fdd480674a868762e3d161fda17543b20c9209978559f0667164"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKm471-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKm471-B5-H.bcmap",
+      "sha256": "49d7c037758826b5b6c0fa329c35bbf25d3943197754e72ecd30c6fb04d745e6"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKm471-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKm471-B5-V.bcmap",
+      "sha256": "be24c109e78aa4fe3c1f27d30aab3ed0741e783fa1b6b6c2719741072b54b132"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKscs-B5-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKscs-B5-H.bcmap",
+      "sha256": "08599378f41d96b40537adef6e6edcc4a787bc63f5accf47c026df4905a13914"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/HKscs-B5-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/HKscs-B5-V.bcmap",
+      "sha256": "d073542b7dad1c4cbf01c1af5f0cd13218d1281a491956e310c55702fc8705c4"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Hankaku.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Hankaku.bcmap",
+      "sha256": "b454701f7aecd7856769016dfd04ca64280a060f2c67a2466d50b4395d24974e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Hiragana.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Hiragana.bcmap",
+      "sha256": "2ed669394756dd9458651cd9995ab29ab691ecb7686659003306cdf22767a414"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSC-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSC-EUC-H.bcmap",
+      "sha256": "6784e16dbc5861c036c23d3e55f0d4ba0975a3e464da0ee8e49bcfff0be070c4"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSC-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSC-EUC-V.bcmap",
+      "sha256": "fdb36bad85e9924823d49db374067988e024cf80fc894711f2c9178951cbbe95"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSC-H.bcmap",
+      "sha256": "c1f6d61f1d3304fd539a65ae72624fa567ecc3853bf52e283958a7a2515b3eee"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSC-Johab-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSC-Johab-H.bcmap",
+      "sha256": "939993d213f68db763bf156217c217ae23af082b91a0eacecf3d11eb4ff8ef8c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSC-Johab-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSC-Johab-V.bcmap",
+      "sha256": "5d61967aac0e666def721e8b8d0fed8f95a879a14f2e76ce516c3d11c621e519"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSC-V.bcmap",
+      "sha256": "d7da5afd9f1fe74816d79c9325f0139a4efb6438664ebfdf9a7aa92f3034360f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSCms-UHC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSCms-UHC-H.bcmap",
+      "sha256": "5b70d8f6a4fa9e2283dc649f0ff95d906d56efbee50a20e8d2faec3a8fed078e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSCms-UHC-HW-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSCms-UHC-HW-H.bcmap",
+      "sha256": "a5e6ba22aceb02fdedee11bfb9ed138463d89e85b87810b9f075b469d936f8ec"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSCms-UHC-HW-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSCms-UHC-HW-V.bcmap",
+      "sha256": "890332a6a26880d463a12f2a6ff048bf9cf7e45077cfb1ca8815b89baa7bf411"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSCms-UHC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSCms-UHC-V.bcmap",
+      "sha256": "1631b531c9a40c8cbe24c2317dba107362e49fa6e18af620414d627c111d570c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSCpc-EUC-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSCpc-EUC-H.bcmap",
+      "sha256": "709480682c55cedbb0124b9960d78e28febeee0df2e34607d61aac6601647ec7"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/KSCpc-EUC-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/KSCpc-EUC-V.bcmap",
+      "sha256": "031707887d6fc2378a36cdb6775334fd7a236c3f95048d8436abf43fe26fc49d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Katakana.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Katakana.bcmap",
+      "sha256": "3b6ca6642fbf8822da00d5e58a8aa275216d5c32dbf2bd73e934197fc9fc5c53"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/LICENSE",
+      "destination": "public/vendor/pdfjs/cmaps/LICENSE",
+      "sha256": "aa92ab5a472974865a96fd4a4e9c13bb41bf6fe1b309cb6b8da48bc9e19839a2"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/NWP-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/NWP-H.bcmap",
+      "sha256": "286c6c9e335da330928a01edc3c97a3a623f1f7f3c42762b0a7dc2f651b1a78f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/NWP-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/NWP-V.bcmap",
+      "sha256": "3a75fb7b59adfb172710758c425d8ac6c93fd5360a64dd4afd5dd04e60ab4b4d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/RKSJ-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/RKSJ-H.bcmap",
+      "sha256": "a70de61a22a898f693f02cc011c3e3cff2e10aaa7cddb4661e456a21ae859f78"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/RKSJ-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/RKSJ-V.bcmap",
+      "sha256": "68c1a64506471a524ea5cfc3b3a9f8f70031989a6bd95427b1351f33ccf50b06"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/Roman.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/Roman.bcmap",
+      "sha256": "1c6b3ef9d9e5cb1aa329142ce9414b90f9b6d7f9182a2a9e927378dab8f0d43f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UCS2-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UCS2-H.bcmap",
+      "sha256": "779428116752f34e2490a1941d24e4634c71e3c22d053b811d2090ae2fb3c704"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UCS2-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UCS2-V.bcmap",
+      "sha256": "1e5cc184b850ea44abc2df8ae5674279df668e8edf5e2a1a2ea2bd77adbd280f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UTF16-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UTF16-H.bcmap",
+      "sha256": "32ff139b3c7b91d6ad25f994701f3ce7b242906022c418fd73e6493fc228bfe5"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UTF16-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UTF16-V.bcmap",
+      "sha256": "278eb1e68d1a236c60ef59472cf0176ee0d45f364285e76ca12419a08d46fb9a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UTF32-H.bcmap",
+      "sha256": "bf26eb67fe19ee5ba915799e80ca72408400aa8342fdf6a244a4f44de8f97336"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UTF32-V.bcmap",
+      "sha256": "f7da3caf83ceb1cb37936fa10700d9ba6e9c3f72c5bc9724e3ac79bff0c0179e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UTF8-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UTF8-H.bcmap",
+      "sha256": "2f2a742bcd1a84a148a4a518b9eed51a8f9c6ca5ed3bc5e2e41fff97de5dc2d8"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniCNS-UTF8-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniCNS-UTF8-V.bcmap",
+      "sha256": "b7c3f10780a8c62dd1c8ff6c30dc1e4e23b6cdc87c3a96fcd514cc98ffd3af9d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UCS2-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UCS2-H.bcmap",
+      "sha256": "9201569b402e81ad8860650bd86350c4fa28e5dd5971f05fcacaf40f51de18ed"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UCS2-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UCS2-V.bcmap",
+      "sha256": "f10282335e4d64203bc2a653a3a47d745ec76c8ae04549f4d50180c1899be216"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UTF16-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UTF16-H.bcmap",
+      "sha256": "386fd39581245c034da016a92d23f3df1117d169f996100050b264fc09a84e35"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UTF16-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UTF16-V.bcmap",
+      "sha256": "0473cfbba612b92dd9918f0ff8aee9112897c48e0ffdc0eb82da3144ed8ea84a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UTF32-H.bcmap",
+      "sha256": "f48a145dc4e3ed1dca1dde7111716a72306a2a4191ab05c6bae3a5c3a961cd2f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UTF32-V.bcmap",
+      "sha256": "106acc49b7118bdef944e32107b4f348238f3929a0a15d3b7aab7b9101535993"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UTF8-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UTF8-H.bcmap",
+      "sha256": "f217b439c80ee5fa1bc2cf6d1defcc319f8d84483d166a00ee199e05a68588df"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniGB-UTF8-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniGB-UTF8-V.bcmap",
+      "sha256": "a64df947632878eacc532fa193c735c92a383b7d66e6f8374ac193af7c64fc63"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UCS2-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UCS2-H.bcmap",
+      "sha256": "ad2352f40870880fbf7f8ee5abadff743fbd025fbf9830b8ada472d1c5e4da0b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UCS2-HW-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UCS2-HW-H.bcmap",
+      "sha256": "16e87edca954177c0881c874859d6783220925d821b5cdfb8755b61ebd93f9ce"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UCS2-HW-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UCS2-HW-V.bcmap",
+      "sha256": "1973457e2c0192819947e56068625b34fb9a72ecc8a476ce6d7eaae5f73e2e5c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UCS2-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UCS2-V.bcmap",
+      "sha256": "42a133d8e2ce9dd6d2288018e01592d2bf2435b326d39b94ea0b6e6a44ac33d3"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UTF16-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UTF16-H.bcmap",
+      "sha256": "f6a89c5688978548c83fcee990e205bc63c74274d5c69b49032a3bd4c49a05ee"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UTF16-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UTF16-V.bcmap",
+      "sha256": "c67126fc7c73850855186bb0d6482ac0a365057e0b58778c4ab9f234683fef53"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UTF32-H.bcmap",
+      "sha256": "96195950ce0fe24443d8eb426fa6b88534ec421d7bef9046f0b2362809cfba73"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UTF32-V.bcmap",
+      "sha256": "ed4dafda402bdd19c4d5d8bf2ab41473c0f86f384552b4c7b963d6627daedeb1"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UTF8-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UTF8-H.bcmap",
+      "sha256": "798fb0bf06ab0788d1f6a91c2db7de581612eef03c628f10e8f7ecd8f70ab448"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS-UTF8-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS-UTF8-V.bcmap",
+      "sha256": "1021611424f913b2df0bfdbe94bd327c04e224ec89d8e821c6501ea3d21f4265"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS2004-UTF16-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS2004-UTF16-H.bcmap",
+      "sha256": "710a32d7cb43fd6bd9dbf30da5971f8c941590f74441e208d852c2be0e74cc97"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS2004-UTF16-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS2004-UTF16-V.bcmap",
+      "sha256": "3b149aff5c5707b57fb3215d1775852c8b1f413ec0f679ea628f25cf87fe098d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS2004-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS2004-UTF32-H.bcmap",
+      "sha256": "8d2658e18741af7937d586a57c89729a6fec0d86121197c1f8518aa58b29cdfb"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS2004-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS2004-UTF32-V.bcmap",
+      "sha256": "6dd475782f2897648a683c48b2fa015a15b8f06856760bddc8a17a63f418bacb"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS2004-UTF8-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS2004-UTF8-H.bcmap",
+      "sha256": "691c614ce432b3e62486efb54e5c84c6da5afe9b51b21253bde4758feb484183"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJIS2004-UTF8-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJIS2004-UTF8-V.bcmap",
+      "sha256": "40a8c7ea2d46711c5f78fc9a878a7db68b1543ba5cd60ecf14f519a2deb829b7"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISPro-UCS2-HW-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISPro-UCS2-HW-V.bcmap",
+      "sha256": "6826f94d789d7bf1960668c1c5819c34c9585c1b23152fbc19ee81c7df08524b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISPro-UCS2-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISPro-UCS2-V.bcmap",
+      "sha256": "493de9fd1a08f7946065d8ab58f0c3c9fe489f5a0f109f2d05a3169b4bd5789f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISPro-UTF8-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISPro-UTF8-V.bcmap",
+      "sha256": "6181d382cf736c5e09492e8be9f26f31fa25b7462253f23ab16646af432cad81"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISX0213-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISX0213-UTF32-H.bcmap",
+      "sha256": "692044e1fb33445668632bc9fe7386805c624864be1ddeb29d65bb0c99fc630c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISX0213-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISX0213-UTF32-V.bcmap",
+      "sha256": "dd54e16ca7bffb3a886242549b2bf7d78a277087f7c60d2636f118c21a5b0646"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISX02132004-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISX02132004-UTF32-H.bcmap",
+      "sha256": "f80ea5a989be30ccda5a8804baef6d3b4b044d2b339bf8b31c671b2466171cf6"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniJISX02132004-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniJISX02132004-UTF32-V.bcmap",
+      "sha256": "94c22bd99e771c5fbe0dd8dc39850570d4db0075074aca13e272813edd7cc57f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UCS2-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UCS2-H.bcmap",
+      "sha256": "a1081396ab4adb6f4a5b6c15f896963c244c1c9bcb65ce5616d06096a1b9811c"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UCS2-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UCS2-V.bcmap",
+      "sha256": "6cab547431958fbdc1d401d06ebd4dd61a73f5509a10f974df32bcbca11a2e43"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UTF16-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UTF16-H.bcmap",
+      "sha256": "42d35b396286499dfae1737a07adb3a64500df37b426580bfb1d3ea872938519"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UTF16-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UTF16-V.bcmap",
+      "sha256": "5bdb7390c80dcc136cb47d41dc7460082560969c17322ee739fe3020fb642410"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UTF32-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UTF32-H.bcmap",
+      "sha256": "3a01ec51ed1b828101351e337ffb8250abe11880032e5210f881170fed2588de"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UTF32-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UTF32-V.bcmap",
+      "sha256": "dfda895eceaed081af030dbbb962b49629eea817fc3c02bae15db93d0c68acd7"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UTF8-H.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UTF8-H.bcmap",
+      "sha256": "3fac9c65145f72d7d42157a3b9c5ed6904632184e6a0888f2b828699afd2002f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/UniKS-UTF8-V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/UniKS-UTF8-V.bcmap",
+      "sha256": "9ecc6cf30dd354b9778ddba163b6cc7302b087ce9f39d1ba73472d2b75ed13ca"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/V.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/V.bcmap",
+      "sha256": "b9ad1c0c09ff14bca52f9a28a9767eb857ad0e8946e64ba14c7387a7eb69866a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/cmaps/WP-Symbol.bcmap",
+      "destination": "public/vendor/pdfjs/cmaps/WP-Symbol.bcmap",
+      "sha256": "543923bead225732aba30976690ee89095a19628277b5863efecc2c728d5d7bf"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/pdf.worker.mjs",
+      "destination": "public/vendor/pdfjs/pdf.worker.mjs",
+      "sha256": "145d2dd3ab0c86151011dba95acfa2d5336e2accd59388ea43dbee0efddaaec6"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitDingbats.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitDingbats.pfb",
+      "sha256": "845c752392b6c914fb989c75a08b7792b88f542d2499042ef2889f8c814a16ed"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitFixed.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitFixed.pfb",
+      "sha256": "b6c8fe53f134b8b6d4578cd2d544df4cee9624c4efa8d51a560fb40ea296101b"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitFixedBold.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitFixedBold.pfb",
+      "sha256": "f1b7159702973f54fc86254ea38bcf3712b2a736eb3a0995751e9f4bb45ad603"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitFixedBoldItalic.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitFixedBoldItalic.pfb",
+      "sha256": "8a000945843bd31add06aee63bf9fd41b7578b4f3242a4b7cd46349ad9d24d4d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitFixedItalic.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitFixedItalic.pfb",
+      "sha256": "5007faf8320fa1fcc08b8894b356ad976f60b992ba29ee5272578bbdebaf3876"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitSerif.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitSerif.pfb",
+      "sha256": "4f57d2b9d884af8f907bf22df6019b52d86cbf6214fdbd02b1ae05472a543f35"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitSerifBold.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitSerifBold.pfb",
+      "sha256": "0bdf4b04e964139818d51eda03d566ba999fc3ba2421b1c6c51f9dc969022e80"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitSerifBoldItalic.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitSerifBoldItalic.pfb",
+      "sha256": "a406cac82583bf98175cb62c87ed5e95c45fbb34eece63a10b0a13e793cb2e10"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitSerifItalic.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitSerifItalic.pfb",
+      "sha256": "610ae0687198045c4db5d1a6650fd5e92536631706382eb8b72e38df578d0ae9"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/FoxitSymbol.pfb",
+      "destination": "public/vendor/pdfjs/standard_fonts/FoxitSymbol.pfb",
+      "sha256": "47967d055530e7357088a08403115425643ec2cdfd6201ba8af0fbd7116c1539"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/LICENSE_FOXIT",
+      "destination": "public/vendor/pdfjs/standard_fonts/LICENSE_FOXIT",
+      "sha256": "b578cdd2345840ada550bd12519533812320d5f1d21cf4c1c7e1b1b0a31c98b7"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/LICENSE_LIBERATION",
+      "destination": "public/vendor/pdfjs/standard_fonts/LICENSE_LIBERATION",
+      "sha256": "d2c4d5b3e115a519cb58eb691aa64538397e2611f9ebe801392cf9667997e7dc"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
+      "destination": "public/vendor/pdfjs/standard_fonts/LiberationSans-Bold.ttf",
+      "sha256": "361c61b82d575c5c35fd9157fda8b0194bcfcd0d88ea8521a4fb5dd53d33dddc"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf",
+      "destination": "public/vendor/pdfjs/standard_fonts/LiberationSans-BoldItalic.ttf",
+      "sha256": "a224075ac17495ad0a3af3bc0a419ac0704a8b3fd1095456201fb9b095fc281d"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
+      "destination": "public/vendor/pdfjs/standard_fonts/LiberationSans-Italic.ttf",
+      "sha256": "832b4406dbef23628800d3aaad21048534ac84d7e3ad955be83b8172ed8ef512"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
+      "destination": "public/vendor/pdfjs/standard_fonts/LiberationSans-Regular.ttf",
+      "sha256": "f8ace1f892b2bd9dc1792ba7f097fa7588f84fed48321480e04de5390828221f"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/LICENSE_JBIG2",
+      "destination": "public/vendor/pdfjs/wasm/LICENSE_JBIG2",
+      "sha256": "9e66b7f1b934a28b37f3bc4dac97915de1674271e79a0a88182a18ed9731b4d1"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/LICENSE_OPENJPEG",
+      "destination": "public/vendor/pdfjs/wasm/LICENSE_OPENJPEG",
+      "sha256": "a6af136f3e15038a666b61f376612a07d9a4e48cb7c01adbf3e33b3f14ab49b6"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/LICENSE_PDFJS_JBIG2",
+      "destination": "public/vendor/pdfjs/wasm/LICENSE_PDFJS_JBIG2",
+      "sha256": "aad3cce09842e00e9e11ad5e8fef8cc02fbc3a3768fe2f007443b9cee37aaee5"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/LICENSE_PDFJS_OPENJPEG",
+      "destination": "public/vendor/pdfjs/wasm/LICENSE_PDFJS_OPENJPEG",
+      "sha256": "717fc62da03292dbb4dd0c8280bd4ce7bb8550dcf31d772bc93455fb50313425"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/LICENSE_PDFJS_QCMS",
+      "destination": "public/vendor/pdfjs/wasm/LICENSE_PDFJS_QCMS",
+      "sha256": "508a77d2e7b51d98adeed32648ad124b7b30241a8e70b2e72c99f92d8e5874d1"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/LICENSE_QCMS",
+      "destination": "public/vendor/pdfjs/wasm/LICENSE_QCMS",
+      "sha256": "36d847ae882f6574ebc72f56a4f354e4f104fde4a584373496482e97d52d31bc"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/jbig2.wasm",
+      "destination": "public/vendor/pdfjs/wasm/jbig2.wasm",
+      "sha256": "466f45c2a61a698152fb5400c27e56ff2ceb73dcb71fde3fc366a502308eaab0"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/jbig2_nowasm_fallback.js",
+      "destination": "public/vendor/pdfjs/wasm/jbig2_nowasm_fallback.js",
+      "sha256": "68686ced624a48c42f84cdaa482ec44b72b0de4dc84a0df903af1fb7b45b5d9a"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/openjpeg.wasm",
+      "destination": "public/vendor/pdfjs/wasm/openjpeg.wasm",
+      "sha256": "95e5002597af0824004aa57b1900fe019715db389e37640b1e58395e42f00cc5"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/openjpeg_nowasm_fallback.js",
+      "destination": "public/vendor/pdfjs/wasm/openjpeg_nowasm_fallback.js",
+      "sha256": "9047b34b6bc142d85e4b0aa1b08b0b9baad4c6f8b7ac87641b9e8f90eb6fd23e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/qcms_bg.wasm",
+      "destination": "public/vendor/pdfjs/wasm/qcms_bg.wasm",
+      "sha256": "663d86126d5f5fcb1c61490f94353e2a8375660b8c5498ab3ebab5a34b08800e"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/quickjs-eval.js",
+      "destination": "public/vendor/pdfjs/wasm/quickjs-eval.js",
+      "sha256": "fe7930418e869791ce892567dbd0bc4698152b7e550b5cefa553992c56ddc325"
+    },
+    {
+      "source": "apps/web/public/vendor/pdfjs/wasm/quickjs-eval.wasm",
+      "destination": "public/vendor/pdfjs/wasm/quickjs-eval.wasm",
+      "sha256": "7bcacc9f22cacf7e9b23866d2a6d1639693d40c7f144e41b7c69ed37ba9cbe8f"
+    },
+    {
+      "source": "packages/api-client/src/classroom-materials.ts",
+      "destination": "platform/packages/api-client/src/classroom-materials.ts",
+      "sha256": "dd4cd0f320e935e024cc109205cf57f587e3377b44d351021018cd85051b6f0e"
+    }
+  ],
+  "contract_generation": {
+    "source": "packages/contracts/openapi/bundled.json",
+    "source_commit": "2a30e19e29f70ce585b13595b38b346daaf53b9e",
+    "source_sha256": "f014701d40903a30e90f46af859e06b258f693d0153f102d47bb757254559687",
+    "output": "src/demo/contracts.json",
+    "method": "Synthetic required-property shapes from the same fixed commit; no real responses."
+  },
+  "previous_source_commit": "2a30e19e29f70ce585b13595b38b346daaf53b9e",
+  "replaces_incorrect_commit": "d10933d64e1f5183a262018103996313a38006af"
+}

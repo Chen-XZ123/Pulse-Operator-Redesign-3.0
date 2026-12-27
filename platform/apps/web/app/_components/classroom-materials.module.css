@@ -1,0 +1,168 @@
+.materials {
+  display: grid;
+  gap: 1rem;
+  min-width: 0;
+}
+.heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+.heading > * {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.heading h2,
+.heading h3 {
+  margin: 0;
+}
+.dialog {
+  width: min(1000px, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  overflow: auto;
+  border: 1px solid var(--border-subtle, #d7ddea);
+  border-radius: 12px;
+  padding: 1.25rem;
+  color: var(--text-primary, #17243c);
+  background: var(--surface, #fff);
+}
+.dialog::backdrop {
+  background: #13203c99;
+}
+.dialog > .heading {
+  margin-bottom: 1rem;
+}
+.upload,
+.uploadBox {
+  display: grid;
+  gap: 0.65rem;
+}
+.upload p,
+.hint {
+  margin: 0;
+  color: var(--text-secondary, #536078);
+  line-height: 1.6;
+}
+.upload label {
+  font-weight: 650;
+}
+.upload input {
+  max-width: 100%;
+}
+.upload ul {
+  padding-left: 1.25rem;
+  overflow-wrap: anywhere;
+}
+.uploadBox {
+  padding: 1rem;
+  border: 1px solid var(--border-subtle, #d7ddea);
+  border-radius: 8px;
+}
+.uploadBox h3 {
+  margin: 0;
+}
+.uploadBox small {
+  color: var(--text-secondary, #536078);
+  font-weight: normal;
+}
+.filter {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  min-width: 0;
+  max-width: 100%;
+}
+.filter select {
+  flex: 1 1 12rem;
+  min-width: 0;
+  max-width: 100%;
+}
+.list {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 1rem;
+  border: 1px solid var(--border-subtle, #d7ddea);
+  border-radius: 8px;
+}
+.info {
+  flex: 1 1 200px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.info p {
+  margin: 0.35rem 0 0;
+  color: var(--text-secondary, #536078);
+}
+.info .status {
+  color: var(--text-primary, #17243c);
+  font-size: 0.9rem;
+}
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.empty {
+  padding: 1rem;
+  color: var(--text-secondary, #536078);
+}
+.preview {
+  min-width: 0;
+  border-top: 1px solid var(--border-subtle, #d7ddea);
+  padding-top: 1rem;
+}
+.preview > .heading {
+  margin-bottom: 1rem;
+}
+.projection {
+  min-width: 0;
+  min-height: 220px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  background: var(--surface, #fff);
+  padding: 0.5rem;
+  overflow: auto;
+}
+.projection > :last-child {
+  flex: 1;
+  min-height: 0;
+}
+@media (max-width: 600px) {
+  .dialog {
+    padding: 0.75rem;
+  }
+  .row {
+    padding: 0.75rem;
+  }
+  .actions {
+    width: 100%;
+  }
+  .actions > button {
+    flex: 1 1 auto;
+  }
+}
+
+/* Teacher attachment cards keep a white surface above the page canvas. */
+:global(main[data-layout-role="operator"]) .uploadBox,
+:global(main[data-layout-role="operator"]) .row {
+  background: var(--surface-default, #ffffff);
+}
+
+/* Classroom uploads reuse the deck library form inside the existing dialog. */
+.classUpload { display: grid; gap: 16px; margin-bottom: 20px; }

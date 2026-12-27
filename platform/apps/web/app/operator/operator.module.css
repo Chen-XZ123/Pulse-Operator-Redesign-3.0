@@ -1,0 +1,2594 @@
+.workspace {
+  display: grid;
+  gap: var(--ct-space-20);
+  margin-top: var(--ct-space-24);
+}
+
+.workspace h2,
+.workspace h3,
+.workspace p {
+  margin-block-start: 0;
+}
+
+.workspaceBody,
+.selectedWorkspace,
+.navigation,
+.navigationGroup {
+  display: grid;
+  min-width: 0;
+}
+
+.workspaceBody,
+.selectedWorkspace {
+  gap: var(--ct-space-20);
+}
+
+.workspaceHeading {
+  margin: 0;
+  font-size: var(--type-section-size);
+  line-height: var(--ct-line-height-heading);
+}
+
+.navigationShell {
+  align-self: start;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  background: var(--surface-default);
+}
+
+.navigationToggle {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-12) var(--ct-space-16);
+  border: 0;
+  border-radius: inherit;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-weight: var(--ct-font-weight-semibold);
+  text-align: start;
+}
+
+.navigationToggle:hover,
+.navigationToggle:focus-visible {
+  color: var(--action-primary);
+  background: var(--surface-subtle);
+}
+
+.navigation {
+  display: none;
+  gap: var(--ct-space-16);
+  padding: 0 var(--ct-space-12) var(--ct-space-16);
+}
+
+.navigation[data-open="true"] {
+  display: grid;
+}
+
+.navigationGroup {
+  gap: var(--ct-space-4);
+}
+
+.navigationGroup h3 {
+  margin: var(--ct-space-8) var(--ct-space-8) var(--ct-space-4);
+  color: var(--text-muted);
+  font-size: var(--type-label-size);
+}
+
+.navigationGroup button {
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-8) var(--ct-space-12);
+  border: 0;
+  border-radius: var(--ct-radius-8);
+  color: var(--text-secondary);
+  background: transparent;
+  font-size: var(--type-label-size);
+  text-align: start;
+  cursor: pointer;
+}
+
+.navigationGroup button:hover,
+.navigationGroup button:focus-visible {
+  color: var(--action-primary);
+  background: var(--surface-subtle);
+}
+
+.navigationGroup button[aria-current="page"] {
+  color: var(--action-primary);
+  background: var(--action-secondary);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.teachingPlane:empty,
+.supportRail:empty {
+  display: none;
+}
+
+.workspace p {
+  color: var(--text-secondary);
+}
+
+.workspace select,
+.workspace input:not([type]),
+.workspace input[type="text"],
+.workspace input[type="password"],
+.workspace input[type="email"],
+.workspace input[type="search"],
+.workspace input[type="url"],
+.workspace input[type="tel"],
+.workspace input[type="number"],
+.workspace textarea {
+  width: 100%;
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-8) var(--ct-space-12);
+  border: 1px solid var(--border-default);
+  border-radius: var(--ct-radius-8);
+  color: var(--text-primary);
+  background: var(--surface-default);
+  font: inherit;
+}
+
+.contextBar {
+  display: grid;
+  gap: var(--ct-space-16);
+  padding: var(--ct-space-20);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  background: var(--surface-default);
+}
+
+.contextBar h2 {
+  margin-bottom: var(--ct-space-4);
+  font-size: var(--ct-font-size-20);
+}
+
+.contextBar p {
+  max-width: 60ch;
+  margin-bottom: 0;
+}
+
+.contextControls,
+.createForm {
+  display: grid;
+  gap: var(--ct-space-8);
+}
+
+.contextControls label,
+.createForm label {
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.consoleGrid,
+.teachingPlane,
+.supportRail {
+  display: grid;
+  min-width: 0;
+  gap: var(--ct-space-20);
+}
+
+.teachingPlane,
+.supportRail {
+  align-content: start;
+}
+
+.taskHeading {
+  display: grid;
+  gap: var(--ct-space-16);
+  margin-bottom: var(--ct-space-20);
+}
+
+.taskHeading h3 {
+  margin-bottom: var(--ct-space-8);
+  font-size: var(--ct-font-size-28);
+}
+
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ct-space-12);
+}
+
+.networkMetrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--ct-space-12);
+  margin-block: var(--ct-space-16);
+}
+
+.networkParticipants {
+  display: grid;
+  gap: var(--ct-space-8);
+  margin: var(--ct-space-12) 0 var(--ct-space-20);
+  padding: 0;
+  list-style: none;
+}
+
+.networkParticipants li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ct-space-8);
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-8) var(--ct-space-12);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+}
+
+.a1PacingHeader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: var(--ct-space-16);
+  align-items: start;
+}
+
+.a1PacingHeader h3 {
+  margin: 0;
+  font-family: var(--type-numeric-family);
+  font-size: var(--ct-font-size-36);
+}
+
+.a1Eyebrow {
+  margin-bottom: var(--ct-space-4);
+  color: var(--text-muted);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+  text-transform: uppercase;
+}
+
+.a1PacingFacts {
+  display: grid;
+  gap: var(--ct-space-8);
+  min-width: 10rem;
+  margin: 0;
+}
+
+.a1PacingFacts div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--ct-space-12);
+}
+
+.a1PacingFacts dt {
+  color: var(--text-secondary);
+}
+
+.a1PacingFacts dd {
+  margin: 0;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.a1PrimaryAction {
+  display: grid;
+  margin-block: var(--ct-space-20) var(--ct-space-12);
+}
+
+.a1SecondaryActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ct-space-8);
+}
+
+.a1Disclosure {
+  margin-top: var(--ct-space-16);
+  padding: var(--ct-space-12);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+}
+
+.a1Disclosure summary {
+  min-height: var(--ct-target-min);
+  cursor: pointer;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.a1Form {
+  display: grid;
+  gap: var(--ct-space-12);
+  margin-top: var(--ct-space-12);
+}
+
+.a1Form fieldset {
+  display: grid;
+  gap: var(--ct-space-8);
+  min-width: 0;
+  padding: var(--ct-space-12);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+}
+
+.a1Form label,
+.a1Form legend {
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.a1SupportList {
+  display: grid;
+  gap: var(--ct-space-8);
+  margin: var(--ct-space-12) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.a1SupportList li {
+  display: grid;
+  gap: var(--ct-space-4);
+  padding: var(--ct-space-8);
+  border-left: 3px solid var(--border-default);
+}
+
+.a1SupportList span {
+  color: var(--text-secondary);
+}
+
+.a1Retry {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ct-space-12);
+}
+
+.a1Retry p {
+  margin: 0;
+}
+
+@media (max-width: 35rem) {
+  .a1PacingHeader {
+    grid-template-columns: 1fr;
+  }
+
+  .a1PacingFacts {
+    min-width: 0;
+  }
+
+  .a1SecondaryActions > * {
+    flex: 0 1 auto;
+  }
+}
+
+@media (forced-colors: active) {
+  .a1SupportList li {
+    border-left-color: CanvasText;
+  }
+}
+
+.accessFacts,
+.courseRead dl,
+.diagnosticsList {
+  display: grid;
+  gap: var(--ct-space-12);
+  margin-block: var(--ct-space-12);
+}
+
+.accessFacts dt,
+.courseRead dt,
+.diagnosticsList dt {
+  color: var(--text-muted);
+  font-size: var(--type-label-size);
+}
+
+.accessFacts dd,
+.courseRead dd,
+.diagnosticsList dd {
+  margin: var(--ct-space-4) 0 0;
+  overflow-wrap: anywhere;
+}
+
+.accessCode {
+  color: var(--text-primary);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: var(--ct-font-size-20);
+  font-weight: var(--ct-font-weight-bold);
+  letter-spacing: 0.08em;
+}
+
+.secondaryActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ct-space-8);
+  margin-top: var(--ct-space-16);
+}
+
+.completeWithoutSurvey {
+  display: grid;
+  justify-items: start;
+  gap: var(--ct-space-8);
+  margin-top: var(--ct-space-20);
+  padding-top: var(--ct-space-16);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.completeWithoutSurvey p {
+  max-width: 60ch;
+  margin: 0;
+}
+
+.surveyEditor,
+.questionEditor,
+.templateEditor,
+.templateQuestions,
+.templateOptions,
+.surveyFacts,
+.surveyResults,
+.exportControls {
+  display: grid;
+  gap: var(--ct-space-12);
+}
+
+.studentPulseLink {
+  display: inline-flex;
+  align-items: center;
+  width: fit-content;
+  min-width: var(--ct-target-min);
+  min-height: var(--ct-target-min);
+}
+
+.srStatus {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.surveyEditor > label,
+.questionEditor label,
+.exportControls > label {
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.surveyEditor fieldset,
+.questionEditor fieldset,
+.templateQuestion,
+.templateCopy,
+.reviewActions {
+  display: grid;
+  gap: var(--ct-space-12);
+  min-width: 0;
+  margin: 0;
+  padding: var(--ct-space-16);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+}
+
+.templateLibrary,
+.templateActions,
+.templateOption {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--ct-space-8);
+}
+
+.templateLibrary > label,
+.templateOption > label,
+.templateOptions > h4 {
+  flex-basis: 100%;
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.templateLibrary > select,
+.templateLibrary > button,
+.templateOption > input {
+  min-width: 0;
+}
+
+.templateLibrary > select,
+.templateOption > input {
+  flex: 1 1 16rem;
+}
+
+.templateActions button,
+.templateOption button {
+  min-width: var(--ct-target-min);
+  min-height: var(--ct-target-min);
+}
+
+.surveyEditor fieldset > label {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: start;
+  gap: var(--ct-space-8);
+  min-height: var(--ct-target-min);
+  padding-block: var(--ct-space-8);
+}
+
+.surveyEditor fieldset small {
+  display: block;
+  margin-top: var(--ct-space-4);
+  color: var(--text-muted);
+  font-weight: var(--ct-font-weight-regular);
+}
+
+.questionEditor h4,
+.surveyResults h4 {
+  margin-bottom: 0;
+}
+
+.lifecycleActions,
+.reviewActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ct-space-8);
+  margin-top: var(--ct-space-16);
+}
+
+.surveyStartActions {
+  margin-bottom: var(--ct-space-20);
+}
+
+.reviewActions legend {
+  width: 100%;
+  padding-inline: var(--ct-space-4);
+  color: var(--text-secondary);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.surveyResults {
+  margin-top: var(--ct-space-20);
+  padding-top: var(--ct-space-16);
+  border-top: 1px solid var(--border-subtle);
+}
+
+.surveyResults ul,
+.exportAttempts {
+  display: grid;
+  gap: var(--ct-space-8);
+  margin: 0;
+  padding-inline-start: var(--ct-space-20);
+}
+
+.exportControls {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: end;
+}
+
+.exportAttempts {
+  margin-top: var(--ct-space-16);
+  padding: 0;
+  list-style: none;
+}
+
+.exportAttempts li,
+.exportAttempts li > div {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ct-space-8);
+}
+
+.exportAttempts li {
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-8) 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.exportFileLabel {
+  display: grid;
+  gap: var(--ct-space-4);
+}
+
+.exportFileLabel small {
+  color: var(--text-muted);
+}
+
+.exportIdentityChoice {
+  display: flex;
+  align-items: center;
+  gap: var(--ct-space-8);
+  min-height: var(--ct-target-min);
+}
+
+.exportIdentityChoice input {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.identityRevealControls {
+  display: grid;
+  justify-items: start;
+  gap: var(--ct-space-8);
+}
+
+.identityMappingDialog {
+  width: min(36rem, calc(100% - var(--ct-space-32)));
+  max-height: calc(100dvh - var(--ct-space-32));
+  padding: var(--ct-space-20);
+  overflow: auto;
+  color: var(--text-primary);
+  background: var(--surface-default);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+}
+
+.identityMappingDialog::backdrop {
+  background: var(--surface-scrim);
+}
+
+.identityMappingDialog ul {
+  display: grid;
+  gap: var(--ct-space-8);
+  margin: var(--ct-space-16) 0;
+  padding: 0;
+  list-style: none;
+}
+
+.identityMappingDialog li {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--ct-space-12);
+  padding-block: var(--ct-space-8);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.disclosure,
+.dangerZone {
+  border-top: 1px solid var(--border-subtle);
+}
+
+.disclosure > summary,
+.dangerZone > summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--ct-target-min);
+  padding-block: var(--ct-space-12);
+  color: var(--text-secondary);
+  cursor: pointer;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.disclosure > :not(summary),
+.dangerZone > :not(summary) {
+  margin-inline: var(--ct-space-4);
+}
+
+.createForm {
+  max-width: 36rem;
+  padding-block-end: var(--ct-space-16);
+}
+
+.sessionList,
+.roster {
+  display: grid;
+  gap: var(--ct-space-8);
+  margin: 0;
+  padding: 0 0 var(--ct-space-16);
+  list-style: none;
+}
+
+.sessionList button {
+  width: 100%;
+  justify-content: space-between;
+  text-align: start;
+}
+
+.courseRead {
+  display: grid;
+  gap: var(--ct-space-20);
+  padding-block-end: var(--ct-space-16);
+}
+
+.roster li {
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-12);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+  background: var(--surface-subtle);
+}
+
+.dangerZone {
+  color: var(--status-danger-text);
+}
+
+@media (min-width: 40rem) {
+  .contextControls {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+  }
+
+  .taskHeading,
+  .courseRead {
+    grid-template-columns: minmax(0, 1.5fr) minmax(10rem, 1fr);
+  }
+
+  .exportControls {
+    grid-template-columns: auto minmax(8rem, 1fr) auto minmax(7rem, 0.6fr);
+  }
+
+  .exportControls button {
+    grid-column: auto / span 2;
+    justify-self: start;
+  }
+}
+
+@media (min-width: 60rem) {
+  .workspaceBody {
+    grid-template-columns: clamp(13rem, 16.5vw, 15rem) minmax(0, 1fr);
+    gap: var(--ct-space-24);
+    align-items: start;
+  }
+
+  .navigationToggle {
+    display: none;
+  }
+
+  .navigation {
+    display: grid;
+    padding-top: var(--ct-space-12);
+  }
+
+  .navigationShell {
+    position: sticky;
+    top: var(--ct-space-16);
+  }
+
+  .contextBar {
+    grid-template-columns: minmax(0, 5fr) minmax(24rem, 4fr);
+    align-items: end;
+  }
+
+  .consoleGrid {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    gap: var(--ct-space-24);
+  }
+
+  .teachingPlane {
+    grid-column: span 8;
+  }
+
+  .teachingPlane:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .supportRail {
+    grid-column: span 4;
+  }
+
+  .teachingPlane:empty + .supportRail {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 80rem) {
+  .workspace {
+    gap: var(--ct-space-24);
+  }
+
+  .consoleGrid {
+    gap: var(--ct-space-32);
+  }
+}
+
+@media (prefers-contrast: more) {
+  .contextBar,
+  .completeWithoutSurvey,
+  .roster li,
+  .workspace select,
+  .workspace input:not([type]),
+  .workspace input[type="text"],
+  .workspace input[type="password"],
+  .workspace input[type="email"],
+  .workspace input[type="search"],
+  .workspace input[type="url"],
+  .workspace input[type="tel"],
+  .workspace input[type="number"],
+  .workspace textarea {
+    border-width: 2px;
+  }
+}
+
+@media (forced-colors: active) {
+  .contextBar,
+  .roster li {
+    border-color: CanvasText;
+  }
+
+  .dangerZone {
+    color: LinkText;
+  }
+}
+.templatePreview {
+  border-left: 0.25rem solid var(--border-default);
+  padding-inline-start: var(--ct-space-16);
+}
+
+.activityEntryPanel {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  display: grid;
+  gap: var(--ct-space-12);
+  padding: var(--ct-space-16);
+}
+
+.activityEntryPanel + .activityEntryPanel {
+  margin-block-start: var(--ct-space-16);
+}
+
+.activityLaunchList {
+  display: grid;
+  gap: var(--ct-space-8);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.activityLaunchList li {
+  align-items: center;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  display: grid;
+  gap: var(--ct-space-12);
+  grid-template-columns: minmax(0, 1fr) minmax(12rem, auto);
+  padding: var(--ct-space-12) var(--ct-space-16);
+}
+
+.activityLaunchList div {
+  display: grid;
+  gap: var(--ct-space-4);
+}
+
+.activityLaunchList small,
+.activityLaunchList span {
+  color: var(--text-muted);
+}
+
+.activityLaunchList span {
+  text-align: end;
+}
+
+@media (max-width: 39.9375rem) {
+  .activityLaunchList li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .activityLaunchList span {
+    text-align: start;
+  }
+}
+
+/* The selected classroom stays compact so the workspace starts in the first screen. */
+.contextBar {
+  gap: var(--ct-space-8) var(--ct-space-16);
+  padding: var(--ct-space-12) var(--ct-space-16);
+}
+.contextBar h2 {
+  margin: 0;
+  font-size: var(--type-label-size);
+}
+.workspace {
+  gap: var(--ct-space-12);
+  margin-top: var(--ct-space-12);
+}
+@media (min-width: 60rem) {
+  .contextBar {
+    grid-template-columns: auto minmax(0, 1fr);
+    align-items: center;
+  }
+  .contextControls {
+    grid-template-columns: auto minmax(0, 1fr) auto minmax(0, 1.25fr);
+  }
+}
+
+.checkInControl {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ct-space-8);
+  margin-bottom: var(--ct-space-16);
+}
+
+.contextBar > div:first-child {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.contextBar {
+  grid-template-columns: minmax(0, 1fr);
+}
+.contextControls {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+}
+.taskHeading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--ct-space-8);
+  margin-bottom: var(--ct-space-12);
+}
+.attendanceInline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--ct-space-8);
+  margin: 0;
+  font-size: var(--type-label-size);
+}
+.attendanceInline strong {
+  font-size: var(--ct-font-size-20);
+  color: var(--text-primary);
+}
+@media (min-width: 60rem) {
+  .contextControls {
+    grid-template-columns: auto minmax(0, 1fr) auto minmax(0, 1.25fr);
+  }
+}
+
+/* PULSE V8 composition. Business panels retain their own controls and state. */
+.workspace {
+  grid-template-columns: 204px minmax(0, 1fr);
+  align-items: start;
+  gap: 0;
+  margin: 0;
+}
+.workspace:has(> .navigationShell[data-folded="true"]) {
+  grid-template-columns: 72px minmax(0, 1fr);
+}
+.workspaceMain {
+  min-width: 0;
+  padding: 16px 20px 24px;
+  display: grid;
+  gap: 14px;
+}
+.workspaceMain > [hidden] {
+  display: none;
+}
+.navigationShell {
+  position: sticky;
+  top: 0;
+  min-height: calc(100dvh - 72px);
+  border: 0;
+  border-right: 1px solid var(--border-subtle);
+  border-radius: 0;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background: white;
+}
+.sidebarBrand {
+  margin-bottom: 8px;
+}
+.foldNavigation {
+  min-height: 44px;
+  width: 44px;
+  margin-left: auto;
+  border: 1px solid var(--border-subtle);
+  border-radius: 6px;
+  background: white;
+  color: var(--text-secondary);
+  font-size: 24px;
+  cursor: pointer;
+}
+.navigation {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.primaryNavigation {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 12px;
+  font: inherit;
+  font-weight: 600;
+  text-align: start;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--text-secondary);
+  cursor: pointer;
+}
+.primaryNavigation > span:first-child {
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+.primaryNavigation[aria-current="page"] {
+  background: #f1f0ff;
+  color: #0d00b2;
+  box-shadow: inset 3px 0 #0d00b2;
+}
+.navigationGroup {
+  display: grid;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-subtle);
+  gap: 4px;
+}
+.navigationGroup button {
+  font-size: 13px;
+}
+.navigationShell[data-folded="true"] {
+  padding-inline: 10px;
+}
+.navigationShell[data-folded="true"] .primaryNavigation {
+  justify-content: center;
+  padding-inline: 0;
+}
+.navigationShell[data-folded="true"] .primaryNavigation > span:last-child {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.navigationShell[data-folded="true"] .navigationGroup {
+  margin-inline: -4px;
+}
+.navigationShell[data-folded="true"] .navigationGroup button {
+  padding-inline: 3px;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.institution {
+  margin-top: auto;
+  padding-top: 32px;
+}
+.institution img {
+  width: 100%;
+  height: auto;
+}
+.workspaceBody {
+  grid-template-columns: minmax(0, 1fr);
+}
+.contextBar {
+  border: 0;
+  padding: 0;
+  background: transparent;
+}
+.contextControls {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.contextControls select {
+  max-width: 36ch;
+}
+.workspaceHeading {
+  font-size: 22px;
+}
+.classCommand:empty {
+  display: none;
+}
+.classCommand > section {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  padding: 12px 16px;
+  border-top: 0;
+}
+.classCommand h2 {
+  font-size: 15px;
+  margin: 0;
+}
+.classCommand .taskHeading,
+.classCommand .checkInControl {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 0;
+}
+.classCommand .attendanceInline {
+  margin: 0;
+  font-size: 13px;
+}
+.classCommand .completeWithoutSurvey {
+  margin: 0 0 0 auto;
+  padding: 0;
+  border: 0;
+}
+.classCommand .completeWithoutSurvey p {
+  font-size: 12px;
+  margin: 0 0 4px;
+}
+@media (max-width: 1200px) and (min-width: 1001px) {
+  .workspace {
+    grid-template-columns: 164px minmax(0, 1fr);
+  }
+  .workspaceMain {
+    padding-inline: 12px;
+  }
+  .navigationShell {
+    padding-inline: 12px;
+  }
+  .contextControls select {
+    max-width: 27ch;
+  }
+}
+@media (max-width: 1000px) {
+  .workspace {
+    grid-template-columns: 150px minmax(0, 1fr);
+  }
+  .workspaceMain {
+    padding: 12px;
+  }
+  .sidebarBrand {
+    transform: scale(0.8);
+    transform-origin: left center;
+  }
+}
+@media (max-width: 700px) {
+  .workspace,
+  .workspace:has(> .navigationShell[data-folded="true"]) {
+    display: block;
+  }
+  .navigationShell {
+    position: static;
+    min-height: 0;
+    padding: 8px;
+    gap: 8px;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+  .sidebarBrand,
+  .foldNavigation,
+  .institution {
+    display: none;
+  }
+  .navigation {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .primaryNavigation {
+    justify-content: center;
+    padding: 8px 4px;
+  }
+  .primaryNavigation > span:first-child {
+    display: none;
+  }
+  .navigationGroup {
+    grid-column: 1 / -1;
+    display: flex;
+    overflow-x: auto;
+    margin: 0;
+    padding: 6px 0 0;
+  }
+  .navigationGroup button {
+    flex: 0 0 auto;
+  }
+  .navigationShell[data-folded="true"] .primaryNavigation > span:last-child {
+    position: static;
+    width: auto;
+    height: auto;
+    clip-path: none;
+  }
+  .contextControls {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+  .contextControls select {
+    max-width: 100%;
+    width: 100%;
+  }
+  .classCommand > section {
+    align-items: flex-start;
+  }
+}
+.memberManagement {
+  min-width: 0;
+}
+.workspaceSection:not([hidden]) {
+  display: contents;
+}
+.workspaceSection[hidden] {
+  display: none;
+}
+.phaseDisclosure {
+  font-size: 12px;
+  color: var(--text-secondary);
+}
+.phaseDisclosure > summary {
+  cursor: pointer;
+  min-height: 28px;
+  display: flex;
+  align-items: center;
+}
+.workspaceMain {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  gap: 0;
+}
+.workspaceContent {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 16px 18px;
+  min-width: 0;
+}
+.navigationShell {
+  min-height: 100dvh;
+  top: 0;
+}
+.contextBar {
+  color: inherit;
+}
+.contextControls label {
+  color: inherit;
+  font-size: 12px;
+}
+.contextControls select {
+  color: inherit;
+  background: #ffffff12;
+  border-color: #ffffff60;
+  font-size: 14px;
+  max-width: 31ch;
+}
+.contextControls select option {
+  color: #10133b;
+  background: white;
+}
+.stageContainer {
+  min-width: 0;
+}
+.workspaceBody:has(.selectedWorkspace > h2:first-child:last-child) {
+  display: none;
+}
+@media (min-width: 1001px) and (min-height: 700px) {
+  .workspace[data-workspace="class"] .workspaceContent {
+    height: calc(100dvh - 66px);
+    min-height: 0;
+  }
+  .workspace[data-workspace="class"] .stageContainer {
+    flex: 1;
+    min-height: 0;
+  }
+  .workspace[data-workspace="class"] .stageContainer > section {
+    height: 100%;
+  }
+  .workspace[data-workspace="class"] .workspaceBody {
+    max-height: 42vh;
+    overflow: auto;
+  }
+  .workspace[data-workspace="class"]:has(.workspaceHeading) .stageContainer {
+    min-height: 300px;
+  }
+}
+@media (max-width: 700px) {
+  .navigationShell {
+    min-height: 0;
+  }
+  .workspaceContent {
+    padding: 12px;
+  }
+  .contextControls select {
+    max-width: 100%;
+  }
+}
+dialog.workspaceBody {
+  position: static;
+  width: 100%;
+  max-width: none;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  color: inherit;
+  background: transparent;
+}
+dialog.workspaceBody:not([open]) {
+  display: none;
+}
+.workspace[data-workspace="class"]
+  dialog.workspaceBody[data-classroom-tools="true"] {
+  position: fixed;
+  inset: 0;
+  width: min(960px, calc(100vw - 40px));
+  max-height: calc(100dvh - 48px);
+  margin: auto;
+  padding: 24px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: white;
+  overflow: auto;
+}
+dialog.workspaceBody::backdrop {
+  background: #10133b70;
+}
+dialog.workspaceBody > button {
+  justify-self: end;
+}
+.workspace[data-workspace="class"]:has(.workspaceHeading) .stageContainer {
+  min-height: 0;
+}
+.workspace[data-workspace="config"] .workspaceMain > header,
+.workspace[data-workspace="prep"] .workspaceMain > header,
+.workspace[data-workspace="class"] .workspaceMain > header {
+  color: #10133b;
+  background: white;
+  border-bottom: 1px solid #e7e3de;
+}
+.workspace[data-workspace="config"] .contextControls select,
+.workspace[data-workspace="prep"] .contextControls select,
+.workspace[data-workspace="class"] .contextControls select {
+  border-color: #d5d0ca;
+  background: #f5f6fa;
+}
+.workspace[data-workspace="config"] .workspaceMain > header details > summary,
+.workspace[data-workspace="prep"] .workspaceMain > header details > summary,
+.workspace[data-workspace="class"] .workspaceMain > header details > summary {
+  background: #f0f1fa;
+  color: #282555;
+  border-color: #d5d0ca;
+}
+.primaryNavigation > span:first-child {
+  display: flex;
+  align-items: center;
+}
+@media (max-width: 700px) {
+  .workspace[data-workspace="class"]
+    dialog.workspaceBody[data-classroom-tools="true"] {
+    width: calc(100vw - 16px);
+    max-height: calc(100dvh - 16px);
+    padding: 16px;
+  }
+}
+.navigationGroup:empty {
+  display: none;
+}
+.classToolLinks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+.configCourses {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+}
+.configCourses[hidden] {
+  display: none;
+}
+.configCourses h2 {
+  font-size: 14px;
+  color: var(--text-secondary);
+}
+.configCourses button {
+  display: grid;
+  gap: 12px;
+  min-height: 120px;
+  padding: 20px;
+  text-align: left;
+  font: inherit;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  color: var(--text-primary);
+  background: white;
+  cursor: pointer;
+}
+.configCourses button[aria-pressed="true"] {
+  border-color: #0d00b2;
+  box-shadow: inset 3px 0 #0d00b2;
+}
+.configCourses button span {
+  font-size: 13px;
+  color: #0d00b2;
+}
+.workspace[data-workspace="config"] dialog.workspaceBody {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+@media (max-width: 900px) {
+  .workspace[data-workspace="config"] dialog.workspaceBody {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .configCourses {
+    display: flex;
+    gap: 12px;
+    overflow: auto;
+  }
+  .configCourses h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .configCourses button {
+    flex: 0 0 220px;
+    min-height: 100px;
+  }
+}
+.workspace[data-workspace="config"],
+.workspace[data-workspace="prep"],
+.workspace[data-workspace="class"] {
+  --pulse-header-bg: white;
+  --pulse-header-text: #10133b;
+  --pulse-header-action-bg: #f0f1fa;
+  --pulse-header-border: #d5d0ca;
+}
+
+.preparationHeading {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  min-width: 0;
+}
+.preparationHeading > div {
+  min-width: 0;
+}
+
+.classCommand [data-current-activity] {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  font-size: 13px;
+}
+.classCommand [data-current-activity] p {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.preparationBar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  padding: 10px 14px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: #fff;
+}
+.preparationTabs {
+  display: flex;
+  flex-wrap: wrap;
+  min-width: 0;
+  gap: 4px;
+}
+.preparationTabs button {
+  border: 0;
+  border-radius: 8px;
+  min-height: 36px;
+  padding: 8px 12px;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.preparationTabs button[aria-current="page"] {
+  color: #0d00b2;
+  background: #eeecff;
+}
+.preparationActivities {
+  display: grid;
+  gap: 20px;
+}
+.templateCards {
+  display: grid;
+  gap: 14px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.templateCards > li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 20px 24px;
+  background: white;
+}
+.templateCards h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+.templateCards p {
+  margin: 4px 0;
+  color: var(--text-secondary);
+}
+.templateEditorHeader {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: grid;
+  gap: 12px;
+  padding-block: 4px 12px;
+  background: white;
+  border-bottom: 1px solid var(--border-subtle);
+}
+.templateEditorHeader h2 {
+  margin: 0;
+  font-size: 21px;
+}
+.templateEditorHeader p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 13px;
+}
+.templateSave {
+  flex-shrink: 0;
+}
+.templateEditor label:has(> input[type="checkbox"]),
+.templateEditor label:has(> input[type="radio"]),
+.surveyEditor label:has(> input[type="checkbox"]),
+.surveyEditor label:has(> input[type="radio"]) {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: fit-content;
+}
+.templateEditor input[type="checkbox"],
+.templateEditor input[type="radio"],
+.surveyEditor input[type="checkbox"],
+.surveyEditor input[type="radio"] {
+  flex: 0 0 auto;
+  width: 18px;
+  min-width: 18px;
+  height: 18px;
+  min-height: 18px;
+}
+@media (max-width: 600px) {
+  .templateCards > li {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 16px;
+  }
+  .templateEditorHeader h2 {
+    font-size: 18px;
+  }
+}
+
+.workspaceBody[data-preparation-content="true"] {
+  display: none;
+}
+.templateIdentity {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 18px;
+}
+.templateIdentity > div {
+  display: grid;
+  align-content: start;
+  gap: 8px;
+}
+.templateParticipation {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  padding: 12px 16px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+}
+.templateParticipation p {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 13px;
+  color: var(--text-secondary);
+}
+.templateParticipation label {
+  min-height: 36px;
+}
+@media (max-width: 600px) {
+  .templateIdentity {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.templateCards h3,
+.templateEditorHeader h2 {
+  overflow-wrap: anywhere;
+}
+.templateCards > li > div {
+  min-width: 0;
+}
+.templateCards > li > button {
+  flex-shrink: 0;
+}
+.templateEditor label:has(> input[type="checkbox"]),
+.templateEditor label:has(> input[type="radio"]) {
+  min-height: 44px;
+}
+
+.templateRowActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.templateRowActions small {
+  flex-basis: 100%;
+  color: var(--text-secondary);
+}
+.templateTarget {
+  padding: 8px 12px;
+  background: #f4f3fd;
+  border-radius: 8px;
+  font-size: 13px;
+}
+.templateTarget p {
+  margin: 4px 0 0;
+}
+.templateEditorHeader > div {
+  min-width: 0;
+}
+
+.questionMetadata {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+.questionMetadata > label:first-child {
+  display: grid;
+  gap: 6px;
+  min-width: 160px;
+}
+.questionMetadata .templateActions {
+  margin-left: auto;
+}
+.templateActions button,
+.templateOption button {
+  background: #f5f5fa;
+  border-color: var(--border-subtle);
+  color: var(--text-secondary);
+  font-weight: 500;
+}
+.templateActions button:last-child,
+.templateOption button:last-child {
+  color: #8d2840;
+}
+@media (max-width: 600px) {
+  .questionMetadata .templateActions {
+    margin-left: 0;
+  }
+}
+
+.templateQuestions > button,
+.templateOptions > button {
+  background: #f6f5ff;
+  color: #0d00b2;
+  border: 1px dashed #b8b3e9;
+}
+@media (max-height: 600px) {
+  .templateEditorHeader {
+    position: static;
+  }
+}
+
+.configurationTabs {
+  display: flex;
+  gap: 24px;
+  border-bottom: 1px solid var(--border-subtle);
+  margin: -4px 0 20px;
+  overflow-x: auto;
+}
+.configurationTabs button {
+  flex-shrink: 0;
+  min-height: 48px;
+  padding: 8px 2px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: var(--text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+.configurationTabs button[aria-current="page"] {
+  border-bottom-color: #0d00b2;
+  color: #0d00b2;
+  font-weight: 650;
+}
+.configurationTabs button:focus-visible {
+  outline: 2px solid #0d00b2;
+  outline-offset: -3px;
+}
+
+.classFilters {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.classFilters label,
+.classEdit label {
+  display: grid;
+  gap: 6px;
+  color: #555c80;
+  font-size: 13px;
+}
+.classFilters select,
+.classEdit input {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  border: 1px solid #bdc1d3;
+  border-radius: 6px;
+  background: white;
+  color: #15193a;
+  padding: 8px;
+  font: inherit;
+}
+.classScheduleScroll {
+  overflow-x: auto;
+  min-width: 0;
+}
+.classSchedule {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+.classSchedule th {
+  color: #606681;
+  background: #f5f6fb;
+  text-align: left;
+  font-weight: 500;
+}
+.classSchedule td,
+.classSchedule th {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e5e7f0;
+}
+.classSchedule td {
+  vertical-align: middle;
+  max-width: 260px;
+  overflow-wrap: anywhere;
+}
+.classSchedule td:nth-child(2) > strong {
+  display: block;
+  color: #12173b;
+  font-size: 14px;
+}
+.classSchedule small {
+  display: block;
+  color: #606681;
+  margin: 6px 0;
+}
+.classRowActions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  min-width: 155px;
+}
+.classEdit {
+  padding: 16px;
+  background: #f5f6fb;
+  border: 1px solid #dddfea;
+  border-radius: 8px;
+  margin-bottom: 18px;
+}
+.classEdit button {
+  margin-right: 8px;
+}
+@media (max-width: 700px) {
+  .classFilters {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .classSchedule {
+    min-width: 650px;
+  }
+}
+
+.classCommand [data-current-display] {
+  display: grid;
+  gap: 4px;
+  padding-left: 14px;
+  border-left: 1px solid #dad6d0;
+}
+.classCommand [data-current-display] > span {
+  font-size: 11px;
+  color: #70675e;
+}
+.classCommand [data-current-display] > strong {
+  font-size: 13px;
+  color: #2f2924;
+}
+
+.workspaceBody[data-classroom-tools="true"] .consoleGrid {
+  display: block;
+}
+.workspaceBody[data-classroom-tools="true"] .supportRail {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  max-height: none;
+  width: 100%;
+}
+
+/* One course context and one shared configuration panel. */
+.workspace[data-workspace="config"] .selectedWorkspace {
+  background: #fff;
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  padding: 24px;
+  gap: 20px;
+}
+.workspace[data-workspace="config"] .configurationTabs {
+  margin: -24px -24px 0;
+  padding: 8px 24px 0;
+}
+.workspace[data-workspace="config"]
+  .selectedWorkspace
+  .workspaceSection
+  > section
+  > h3 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+.workspace[data-workspace="config"] .memberManagement > div > section,
+.workspace[data-workspace="config"]
+  .selectedWorkspace
+  .workspaceSection
+  > div
+  > section {
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  box-shadow: none;
+}
+.workspace[data-workspace="config"] .configCourses h2 {
+  margin-bottom: 0;
+}
+.workspace[data-workspace="config"] .disclosure {
+  margin: 0;
+}
+.classSchedule td:first-child {
+  width: 60px;
+  vertical-align: top;
+}
+.classSchedule td:first-child > strong {
+  color: #0d00b2;
+  font-size: 26px;
+  font-weight: 500;
+}
+.classSchedule td:nth-child(2) {
+  max-width: none;
+}
+.classSchedule td:nth-child(2) > strong {
+  font-size: 16px;
+}
+.classSummary {
+  margin-top: 6px;
+  color: #606681;
+  font-size: 12px;
+  line-height: 1.5;
+}
+.classSchedule td:last-child {
+  width: 160px;
+}
+.classRowActions {
+  min-width: 148px;
+}
+@media (max-width: 700px) {
+  .workspace[data-workspace="config"] .selectedWorkspace {
+    padding: 16px;
+  }
+  .workspace[data-workspace="config"] .configurationTabs {
+    margin: -16px -16px 0;
+    padding-inline: 16px;
+  }
+  .classSchedule {
+    min-width: 520px;
+  }
+}
+
+.configurationHeading {
+  grid-column: 1 / -1;
+  padding: 8px 0 4px;
+}
+.configurationHeading h1 {
+  margin: 12px 0;
+  font-size: 28px;
+}
+.configurationHeading p {
+  margin: 0;
+  color: var(--text-secondary);
+  font-size: 14px;
+}
+.configurationHeading p:first-child {
+  font-size: 11px;
+  font-weight: 650;
+  letter-spacing: 0.12em;
+}
+.workspace[data-workspace="config"] .configurationTabs button {
+  background: transparent;
+  border-radius: 0;
+  transition: none;
+}
+.workspace[data-workspace="config"] .configurationTabs button:hover {
+  background: #f5f5fb;
+}
+.workspace[data-workspace="config"] .workspaceHeading,
+.workspace[data-workspace="config"] .memberManagement > div > section > h2,
+.workspace[data-workspace="config"] .workspaceSection > div > section > h2,
+.workspace[data-workspace="config"] .configCourses > h2 {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.displayConnection {
+  display: grid;
+  gap: 12px;
+}
+.credentialLabel {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.credentialLabel button {
+  min-height: 32px;
+  padding: 5px 10px;
+  font-size: 13px;
+}
+.credentialLabel [role="status"] {
+  font-size: 13px;
+}
+
+.templateLibraryWorkspace {
+  width: 100%;
+  gap: 12px;
+}
+.templateLibraryWorkspace > .templateIdentity {
+  grid-template-columns: minmax(140px, 220px) minmax(180px, 280px);
+  gap: 12px;
+}
+.templateLibraryWorkspace > .templateIdentity > div {
+  gap: 5px;
+}
+.templateLibraryWorkspace > .templateLibrary {
+  max-width: 740px;
+  gap: 6px 10px;
+}
+.templateLibraryWorkspace > .templateLibrary > select {
+  flex-basis: 260px;
+}
+.templateLibraryWorkspace > button {
+  justify-self: start;
+}
+.templateLibraryWorkspace > .templateIdentity select,
+.templateLibraryWorkspace > .templateLibrary select,
+.templateLibraryWorkspace > .templateLibrary button,
+.templateLibraryWorkspace > button,
+.templateLibraryWorkspace > .templateCards button {
+  min-height: 36px;
+  padding: 7px 10px;
+  font-size: 14px;
+}
+.templateLibraryWorkspace > .templateCards {
+  gap: 8px;
+}
+.templateLibraryWorkspace > .templateCards > li {
+  padding: 12px 14px;
+  gap: 12px;
+}
+.templateLibraryWorkspace > .templateCards h3 {
+  font-size: 15px;
+  margin: 0 0 4px;
+}
+.templateLibraryWorkspace > .templateCards p {
+  font-size: 13px;
+  margin: 0;
+}
+@media (max-width: 600px) {
+  .templateLibraryWorkspace > .templateIdentity {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .templateLibraryWorkspace > .templateIdentity select,
+  .templateLibraryWorkspace > .templateLibrary select,
+  .templateLibraryWorkspace > .templateLibrary button,
+  .templateLibraryWorkspace > button,
+  .templateLibraryWorkspace > .templateCards button {
+    min-height: 44px;
+  }
+}
+
+.templateBatchActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+}
+.templateBatchActions p {
+  flex-basis: 100%;
+  margin: 0;
+}
+.templateBatchChoice {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+.templateBatchChoice input {
+  width: 18px;
+  height: 18px;
+}
+
+/* Current time stays beside the top context controls in every workspace. */
+.contextBar {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+}
+.classroomClock {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+  font-size: 16px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.classSelector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.classSelector select {
+  max-width: min(420px, 70vw);
+  min-height: 44px;
+}
+.preparationBar > nav {
+  flex: 1;
+}
+
+.surveyWorkspaces {
+  display: flex;
+  gap: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+  padding-bottom: 12px;
+}
+.surveyWorkspaces button {
+  min-height: 44px;
+  padding: 8px 20px;
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  background: white;
+  color: var(--text-secondary);
+  font: inherit;
+  cursor: pointer;
+}
+.surveyWorkspaces button[aria-current="page"] {
+  color: #0d00b2;
+  background: #f1f0ff;
+  border-color: #0d00b2;
+  font-weight: 600;
+}
+.surveyWorkspace {
+  container: survey-workspace / inline-size;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+.surveyWorkspace[hidden] {
+  display: none;
+}
+.templateEditorFields {
+  display: grid;
+  grid-template-columns:
+    max-content minmax(140px, 200px) minmax(220px, 1fr)
+    minmax(180px, 240px);
+  align-items: end;
+  gap: 12px;
+}
+.templateEditorFields > div,
+.templateSearch,
+.templateLibraryFilter {
+  display: grid;
+  gap: 6px;
+  min-width: 0;
+}
+.templateEditorFields input,
+.templateEditorFields select,
+.templateLibraryToolbar input,
+.templateLibraryToolbar select {
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 12px;
+}
+.templateEditorFields button,
+.templateEditorActions button,
+.templateLibraryToolbar button {
+  min-height: 44px;
+  padding: 8px 12px;
+}
+.templateEditorFooter,
+.templateEditorActions,
+.templateLibraryToolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px 12px;
+}
+.templateEditorFooter {
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.templateEditorFooter p {
+  flex: 1 1 260px;
+}
+.templateEditorActions {
+  flex-wrap: wrap;
+}
+.templateLibraryToolbar {
+  align-items: end;
+  flex-wrap: wrap;
+}
+.templateLibraryToolbar > nav {
+  margin: 0;
+}
+.templateSearch {
+  flex: 0 1 320px;
+  max-width: 360px;
+}
+.templateLibraryFilter {
+  flex: 0 1 260px;
+}
+@container survey-workspace (max-width: 800px) {
+  .templateEditorFields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .templateEditorFields > button {
+    justify-self: start;
+  }
+}
+@container survey-workspace (max-width: 500px) {
+  .templateEditorFields > div {
+    grid-column: 1 / -1;
+  }
+}
+@media (max-width: 600px) {
+  .templateSearch {
+    flex-basis: 100%;
+    max-width: none;
+  }
+  .templateLibraryFilter {
+    flex-grow: 1;
+  }
+}
+
+.preparationBar > .classCommand {
+  flex: 1 1 440px;
+  min-width: 0;
+}
+.preparationBar .classCommand > section {
+  border: 0;
+  box-shadow: none;
+  padding: 0;
+  background: transparent;
+  gap: 8px 12px;
+}
+.preparationBar .classCommand > section > header {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+/* Action controls size to their labels; structural panels keep their existing grid. */
+.createDisclosure {
+  min-width: 0;
+}
+.createDisclosureBody:not([hidden]) {
+  margin-top: var(--ct-space-12);
+}
+.createForm > button {
+  margin-top: var(--ct-space-12);
+}
+.disclosure,
+.dangerZone {
+  border-top: 0;
+}
+.navigationGroup button {
+  justify-content: flex-start;
+}
+.teacherControls {
+  display: grid;
+  gap: var(--ct-space-12);
+  min-width: 0;
+}
+.teacherControls .controlGroup {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ct-space-8);
+  min-width: 0;
+  margin: 0;
+  padding: var(--ct-space-12);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--button-radius);
+}
+.controlGroup > p {
+  flex-basis: 100%;
+  margin: 0;
+}
+.timerReset {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--ct-space-8);
+  max-width: 100%;
+}
+.teacherControls .timerReset input[type="number"] {
+  width: 5rem;
+}
+.controlGroup > button,
+.timerReset > button {
+  flex: 0 1 auto;
+}
+
+/* Compact V8 tab rows without altering the workspace columns. */
+.configurationTabs,
+.preparationTabs,
+.surveyWorkspaces {
+  gap: var(--ct-space-8);
+}
+.workspace[data-workspace="config"] .configurationTabs button {
+  border: 1px solid transparent;
+  border-radius: var(--button-radius);
+  transition: var(--button-transition);
+}
+.workspace[data-workspace="config"]
+  .configurationTabs
+  button[aria-current="page"] {
+  border-color: var(--border-focus);
+  background: var(--surface-brand-subtle);
+}
+.configCourses button {
+  min-height: var(--button-height);
+  justify-self: stretch;
+  gap: var(--ct-space-8);
+}
+@media (min-width: 901px) {
+  .navigationGroup button {
+    width: 100%;
+  }
+}
+
+.contextControls > label,
+.classSelector > label {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+/* Course-scoped preparation keeps its selector and tabs on readable rows. */
+.preparationBar > label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  width: min(320px, 100%);
+}
+.preparationBar > label select {
+  flex: 1;
+  min-width: 0;
+}
+
+.preparationTabs button {
+  white-space: nowrap;
+}
+@media (max-width: 700px) {
+  .preparationBar > label {
+    flex: 1 1 100%;
+  }
+  .preparationBar > nav {
+    flex: 1 1 240px;
+  }
+}
+
+.preparationBar > nav {
+  flex: 1 0 344px;
+  max-width: 100%;
+}
+.preparationBar .preparationTabs {
+  flex-wrap: nowrap;
+  overflow-x: auto;
+}
+.preparationTabs button {
+  flex-shrink: 0;
+  min-height: 44px;
+}
+.preparationBar > .classSelector {
+  flex: 0 1 360px;
+  min-width: 0;
+}
+.preparationBar .classSelector select {
+  min-width: 0;
+  max-width: 100%;
+}
+@media (max-width: 700px) {
+  .preparationBar {
+    gap: 8px;
+    padding: 10px;
+  }
+  .preparationBar > .classSelector {
+    flex: 1 1 100%;
+  }
+  .preparationBar > nav {
+    flex: 1 1 100%;
+  }
+}
+
+/* Match the configuration reference without changing the other workspaces. */
+.workspace[data-workspace="config"] .configCourses button {
+  min-height: 108px;
+  width: 100%;
+  padding: 20px;
+}
+.workspace[data-workspace="config"] .configurationTabs {
+  flex-wrap: wrap;
+}
+.workspace[data-workspace="config"] .configurationTabs button {
+  min-height: 44px;
+  padding: 8px 14px;
+}
+@media (max-width: 900px) {
+  .workspace[data-workspace="config"] .configCourses {
+    display: none;
+  }
+}
+
+/* Questionnaire usage filters and the always-visible lifecycle controls. */
+.surveyUsageTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.surveyUsageTabs button {
+  min-height: 44px;
+  white-space: nowrap;
+}
+.surveyUsageTabs button[aria-pressed="true"] {
+  color: var(--action-primary);
+  background: var(--surface-brand-subtle);
+  border-color: var(--action-primary);
+}
+.surveyLifecycle {
+  display: grid;
+  gap: 12px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border-subtle);
+}
+.surveyLifecycle h3 {
+  margin: 0;
+}
+.surveyLifecycle > button {
+  justify-self: start;
+}
+
+/* Teaching context stays compact; preparation libraries retain their layout. */
+.workspace[data-workspace="class"] .workspaceContent {
+  gap: 10px;
+  padding: 12px 16px;
+}
+.workspace[data-workspace="class"] .preparationBar {
+  gap: 6px 12px;
+  padding: 8px 12px;
+}
+.teachingCourse {
+  max-width: 22ch;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 12px;
+}
+.workspace[data-workspace="class"] .classSelector {
+  flex: 0 1 270px;
+  min-width: 140px;
+}
+.workspace[data-workspace="class"] .classSelector label {
+  font-size: 11px;
+}
+.workspace[data-workspace="class"] .classSelector select {
+  width: 100%;
+  font-size: 12px;
+  min-height: 38px;
+}
+.workspace[data-workspace="class"] .preparationBar > .classCommand {
+  flex: 1 1 auto;
+}
+.workspace[data-workspace="class"] .classCommand > section {
+  gap: 6px 10px;
+}
+.workspace[data-workspace="class"] .classCommand button {
+  font-size: 12px;
+  min-height: 38px;
+  padding: 6px 9px;
+}
+.workspace[data-workspace="class"] .classCommand [data-current-display] {
+  font-size: 11px;
+}
+@media (max-width: 700px) {
+  .workspace[data-workspace="class"] .classSelector {
+    flex: 1 1 190px;
+  }
+  .teachingCourse {
+    max-width: 100%;
+  }
+  .workspace[data-workspace="class"] .classCommand button {
+    min-height: 44px;
+  }
+}
+/* PULSE 1.1 spacing and navigation. */
+.workspaceMain {padding:24px; gap:16px}
+.primaryNavigation,.foldNavigation {border-radius:8px}
+.primaryNavigation[aria-current="page"] {background:var(--surface-brand-subtle); color:var(--action-primary); box-shadow:inset 3px 0 var(--action-primary)}
+@media(min-width:960px) {
+ .workspace {grid-template-columns:210px minmax(0,1fr)}
+ .workspace:has(>.navigationShell[data-folded="true"]) {grid-template-columns:76px minmax(0,1fr)}
+}
+
+/* Desktop teacher workspace. Keep one command row when the available width permits. */
+.modeTitle { font-size: 20px; font-weight: 700; white-space: nowrap; }
+.workspace[data-workspace="class"] .classCommand button.statusAction {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  font-weight: 500;
+  background: white;
+}
+.workspace[data-workspace="class"] .classCommand button.statusAction:hover {
+  border-color: var(--border-focus);
+}
+.statusAction svg, .statusAction strong { color: var(--action-primary); }
+.workspace[data-workspace="class"] .classCommand button.statusAction:focus-visible {
+  background: var(--surface-brand-subtle);
+  color: var(--action-primary);
+}
+.workspaceBody[data-classroom-tools="true"] .supportRail > section > button + .metrics {
+  margin-top: 16px;
+}
+@media (min-width: 960px) {
+  .workspace:is([data-workspace="class"], [data-workspace="prep"]) {
+    --workspace-gap: 16px;
+  }
+  .workspace:is([data-workspace="class"], [data-workspace="prep"]) .workspaceMain {
+    padding: 0;
+    gap: 0;
+  }
+  .workspace:is([data-workspace="class"], [data-workspace="prep"]) .workspaceContent {
+    container: teaching-context / inline-size;
+    height: auto;
+    padding: var(--workspace-gap);
+    gap: var(--workspace-gap);
+  }
+  .workspace:is([data-workspace="class"], [data-workspace="prep"]) .preparationBar {
+    min-height: 76px;
+    padding: 12px 16px;
+    gap: 8px 16px;
+    align-content: center;
+    border-radius: 12px;
+    flex: none;
+    position: relative;
+    z-index: 15;
+  }
+  .workspace[data-workspace="class"] .stageContainer { flex: initial; }
+  .workspace[data-workspace="class"] .stageContainer > section { height: auto; }
+  .workspace .preparationBar .classSelector label,
+  .workspace[data-workspace="class"] .classCommand > section > h2 {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .workspace .preparationBar > .classSelector {
+    flex: 1 1 240px;
+    max-width: 420px;
+    min-width: 188px;
+  }
+  .workspace .preparationBar .classSelector select {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    font-size: 14px;
+    color: var(--text-primary);
+    font-weight: 600;
+    text-overflow: ellipsis;
+  }
+  .workspace .preparationBar > .preparationTabs {
+    flex: 0 0 auto;
+    gap: 4px;
+    align-items: center;
+    overflow: visible;
+  }
+  .workspace .preparationTabs button {
+    color: var(--text-primary);
+    text-align: left;
+    border: 1px solid transparent;
+    font-weight: 500;
+  }
+  .workspace .preparationTabs button[aria-current="page"] {
+    background: var(--surface-brand-subtle);
+    color: var(--action-primary);
+    font-weight: 600;
+  }
+  .workspace .preparationTabs button:hover {
+    border-color: var(--border-focus);
+    background: white;
+  }
+  .workspace .preparationBar > .classCommand {
+    flex: 1 1 auto;
+    min-width: 0;
+    margin-inline-start: auto;
+  }
+  .workspace .preparationBar .classCommand > section {
+    gap: 8px 12px;
+    justify-content: flex-end;
+    margin: 0;
+    width: 100%;
+  }
+  .workspace .preparationBar .classCommand > section > button {
+    padding: 8px 12px;
+    font-size: 14px;
+    white-space: nowrap;
+  }
+  .workspace .classCommand [data-preparation-counts] {
+    margin-inline: auto 0;
+    flex: none;
+  }
+  .workspace .classCommand [data-preparation-counts] p {
+    color: var(--text-secondary);
+    margin: 0;
+    font-size: 13px;
+  }
+  .workspace .classCommand .classroomClock {
+    margin-inline-start: auto;
+    font-size: 16px;
+    color: var(--text-primary);
+  }
+  .workspace .classCommand [aria-label="学生助手使用政策"],
+  .workspace .classCommand [aria-label="Student assistant policy"] {
+    display: flex;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 8px;
+    padding: 0;
+    border: 0;
+  }
+  @container teaching-context (max-width: 1100px) {
+    .workspace .preparationBar > .classSelector { flex-basis: 192px; }
+    .workspace .preparationBar .classCommand > section { gap: 8px; }
+    .workspace .preparationBar .classCommand > section > button { padding-inline: 8px; }
+    .workspace .classCommand [data-preparation-counts] { display: none; }
+    .workspace .classCommand .classroomClock { font-size: 14px; }
+  }
+  @container teaching-context (max-width: 940px) {
+    .workspace .preparationBar > .classSelector { max-width: none; }
+    .workspace[data-workspace="class"] .preparationBar > .classCommand { flex-basis: 100%; }
+    .workspace .preparationBar .classCommand > section { justify-content: flex-start; }
+  }
+  @container teaching-context (max-width: 830px) {
+    .workspace[data-workspace="prep"] .preparationBar > .classCommand { flex-basis: 100%; }
+    .workspace .classCommand [data-preparation-counts] { display: block; margin-inline: 0 auto; }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "jsx": "react-jsx",
+    "strict": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "types": ["vite/client", "node"],
+    "baseUrl": ".",
+    "paths": {
+      "@classroom-tool/api-client": [
+        "platform/packages/api-client/src/index.ts"
+      ],
+      "@classroom-tool/api-client/*": ["platform/packages/api-client/src/*"],
+      "@classroom-tool/realtime": ["platform/packages/realtime/src/index.ts"],
+      "next/navigation": ["src/compat/navigation.ts"],
+      "next/link": ["src/compat/link.tsx"]
+    }
+  },
+  "include": [
+    "src",
+    "platform/apps/web/app",
+    "platform/apps/web/lib",
+    "platform/packages/api-client/src",
+    "platform/packages/realtime/src",
+    "vite.config.ts"
+  ],
+  "exclude": [
+    "platform/apps/web/app/api",
+    "platform/apps/web/app/layout.tsx",
+    "platform/apps/web/app/page.tsx",
+    "platform/apps/web/app/test-materials",
+    "platform/apps/web/app/student/classrooms",
+    "platform/apps/web/lib/anonymous/server-proxy.ts"
+  ]
+}

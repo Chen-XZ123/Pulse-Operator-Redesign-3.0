@@ -1,0 +1,489 @@
+.profile {
+  width: 100%;
+  max-width: 810px;
+  margin: 32px auto;
+  color: var(--text-primary, #10133b);
+}
+
+.eyebrow {
+  margin: 0 0 10px;
+  color: #0d00b2;
+  font-size: 12px;
+  letter-spacing: 0.06em;
+}
+
+.profileTop {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.profileTop h1 {
+  margin: 0;
+  font-size: 30px;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.avatar,
+.editAvatar {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: #eeebff;
+  color: #0d00b2;
+  font-size: 25px;
+}
+
+.membership {
+  margin: 18px 0 22px;
+  padding-inline-start: 17px;
+  color: var(--text-primary, #10133b);
+  font-size: 16px;
+  overflow-wrap: anywhere;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  border-radius: 16px;
+  background: #e4ecff;
+  font-size: 22px;
+}
+
+.entryList {
+  margin-top: 20px;
+  overflow: hidden;
+  border: 1px solid var(--border-default, #d5d0ca);
+  border-radius: 13px;
+  background: white;
+}
+
+.profile .entryList .entry {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  min-height: 74px;
+  padding: 18.5px 25px;
+  border: 0;
+  border-radius: 0;
+  background: white;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.profile .entryList .entry + .entry {
+  border-top: 1px solid var(--border-default, #d5d0ca);
+}
+
+.entry:hover:not(:disabled) {
+  background: #f1f0ff;
+  box-shadow: inset 0 0 0 2px #5e5953;
+}
+
+.entry:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.entry:focus-visible {
+  outline: 3px solid #0d00b2;
+  outline-offset: -4px;
+}
+
+.icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 9px;
+  background: #f1f0ff;
+  color: #0d00b2;
+}
+
+.icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.entryText {
+  flex: 1;
+  min-width: 0;
+}
+
+.entryText strong,
+.entryText small {
+  display: block;
+}
+
+.entryText strong {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.entryText small {
+  margin-top: 4px;
+  color: #65738d;
+  font-size: 12px;
+}
+
+.chevron {
+  width: 8px;
+  height: 8px;
+  margin-inline-end: 4px;
+  border-top: 1.7px solid #65738d;
+  border-right: 1.7px solid #65738d;
+  transform: rotate(45deg);
+}
+
+.help {
+  display: inline-block;
+  margin-top: 25px;
+  color: #0d00b2;
+  font-size: 13px;
+  text-underline-offset: 4px;
+}
+
+.dialog {
+  width: min(600px, calc(100vw - 32px));
+  max-width: none;
+  max-height: 85dvh;
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid #d5d0ca;
+  border-radius: 12px;
+  background: white;
+  color: var(--text-primary, #10133b);
+  box-shadow:
+    0 20px 48px rgb(23 21 19 / 16%),
+    0 4px 12px rgb(23 21 19 / 8%);
+}
+
+.dialog[open] {
+  display: flex;
+  flex-direction: column;
+}
+
+.dialog::backdrop {
+  background: #10162b66;
+  backdrop-filter: blur(2px);
+}
+
+.dialogHeader {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e7e3de;
+}
+
+.dialogHeader h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.dialog .dialogHeader .close {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #65738d;
+  cursor: pointer;
+}
+
+.close:hover {
+  background: #f0effb;
+  color: #0d00b2;
+}
+
+.close svg {
+  width: 18px;
+  height: 18px;
+}
+
+.close:focus-visible,
+.help:focus-visible,
+.dialog input:focus-visible,
+.dialog select:focus-visible {
+  outline: 3px solid #0d00b2;
+  outline-offset: 3px;
+}
+
+.dialogContent {
+  min-height: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.dialogPanel {
+  padding: 27px;
+}
+
+.dialogPanel[hidden] {
+  display: none;
+}
+
+.dialogPanel p {
+  line-height: 1.7;
+}
+
+.editAvatar {
+  margin-bottom: 24px;
+}
+
+.muted,
+.hint {
+  color: #65738d;
+  font-size: 14px;
+}
+
+.nicknameForm label {
+  display: block;
+  margin-bottom: 8px;
+  color: #65738d;
+  font-size: 14px;
+}
+
+.nicknameField {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nicknameField input {
+  flex: 1;
+  min-width: 0;
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #bbc7dc;
+  border-radius: 9px;
+  background: white;
+  color: #122342;
+  font: inherit;
+}
+
+.dialog .nicknameForm .nicknameField button {
+  flex-shrink: 0;
+  min-height: 48px;
+}
+
+.hint {
+  margin: 8px 0 0;
+  font-size: 12px;
+}
+
+.success {
+  color: #136957;
+}
+
+.attendanceHeading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 16px;
+}
+
+.attendanceHeading h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.attendanceHeading label {
+  display: grid;
+  gap: 6px;
+  max-width: 65%;
+  color: #65738d;
+  font-size: 13px;
+}
+
+.attendanceHeading select {
+  min-height: 44px;
+  max-width: 100%;
+  padding: 8px 12px;
+  border: 1px solid #bbc7dc;
+  border-radius: 9px;
+  background: white;
+  color: #122342;
+  font: inherit;
+}
+
+.attendanceList {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.attendanceList li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid #e7e3de;
+}
+
+.attendanceList li:last-child {
+  border-bottom: 0;
+}
+
+.attendanceList li > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.attendanceList strong {
+  font-size: 14px;
+}
+
+.attendanceList p {
+  margin: 4px 0 0;
+  color: #65738d;
+  font-size: 12px;
+}
+
+.checkedIn,
+.late {
+  flex-shrink: 0;
+  padding: 4px 10px;
+  border-radius: 5px;
+  font-size: 12px;
+}
+
+.checkedIn {
+  color: #136957;
+  background: #eaf7f3;
+}
+
+.late {
+  color: #875700;
+  background: #fff4d8;
+}
+
+.groupsPanel > section {
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.groupsPanel > section > h2 {
+  display: none;
+}
+
+.securityLine {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #e7e3de;
+  font-size: 14px;
+}
+
+.securityLine span {
+  color: #65738d;
+}
+
+.securityLine strong {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 600px) {
+  .profile {
+    margin: 20px auto;
+  }
+
+  .profileTop {
+    gap: 12px;
+  }
+
+  .profileTop h1 {
+    font-size: 22px;
+  }
+
+  .avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    font-size: 20px;
+  }
+
+  .membership {
+    padding-inline-start: 14px;
+    margin-bottom: 18px;
+    font-size: 13px;
+  }
+
+  .entryList {
+    display: grid;
+    gap: 13px;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+  }
+
+  .profile .entryList .entry,
+  .profile .entryList .entry + .entry {
+    gap: 12px;
+    min-height: 49px;
+    padding: 7px 14px;
+    border: 1px solid var(--border-default, #d5d0ca);
+    border-radius: 10px;
+  }
+
+  .icon {
+    width: 30px;
+    height: 30px;
+    background: transparent;
+  }
+
+  .entryText strong {
+    font-size: 15px;
+  }
+
+  .dialog {
+    width: calc(100vw - 28px);
+    max-width: 440px;
+    max-height: 82dvh;
+  }
+
+  .dialogHeader {
+    padding: 14px 18px;
+  }
+
+  .dialogHeader h2 {
+    font-size: 17px;
+  }
+
+  .dialogPanel {
+    padding: 22px 18px;
+  }
+
+  .nicknameField {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .nicknameField input {
+    flex-basis: 160px;
+  }
+}

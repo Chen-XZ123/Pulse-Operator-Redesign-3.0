@@ -1,0 +1,132 @@
+.panel {
+  display: grid;
+  gap: var(--ct-space-12);
+  max-width: var(--layout-body-measure);
+  margin-top: var(--ct-space-24);
+  padding: var(--ct-space-16);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  background: var(--surface-default);
+}
+
+.status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--ct-space-8);
+  max-width: 100%;
+}
+
+.status p {
+  margin: 0;
+}
+
+.status:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-offset);
+}
+
+.panel h2,
+.panel p {
+  margin: 0;
+}
+
+.panel h2 {
+  font-size: var(--ct-font-size-18);
+}
+
+.panel h2:focus-visible {
+  outline: var(--focus-outline);
+  outline-offset: var(--focus-offset);
+}
+
+.body,
+.form {
+  display: grid;
+  gap: var(--ct-space-12);
+}
+
+.form label {
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.form input {
+  width: 100%;
+}
+
+.passwordDialog {
+  width: min(30rem, calc(100vw - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: var(--ct-space-24);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  color: var(--text-primary);
+  background: var(--surface-default);
+}
+
+.passwordDialog::backdrop {
+  background: rgb(0 0 0 / 45%);
+}
+
+.passwordDialog .form {
+  margin-block: var(--ct-space-16);
+}
+
+.panel[data-session-state="signed-in"] {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  padding-block: var(--ct-space-12);
+}
+
+.panel[data-session-state="signed-in"] .body {
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+}
+
+@media (max-width: 39.999rem) {
+  .panel[data-session-state="signed-in"],
+  .panel[data-session-state="signed-in"] .body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .form button {
+    width: fit-content;
+  }
+}
+
+@media (prefers-contrast: more) {
+  .panel {
+    border-color: var(--border-strong);
+    border-width: 2px;
+  }
+}
+
+@media (forced-colors: active) {
+  .panel {
+    border-color: CanvasText;
+  }
+
+  .panel h2:focus-visible {
+    outline-color: Highlight;
+  }
+}
+
+.status {
+  justify-content: stretch;
+}
+.status > p {
+  flex-basis: 100%;
+}
+.status > button {
+  flex: 0 1 auto;
+}
+
+.schoolOption {
+  display: grid;
+  gap: var(--ct-space-12);
+  padding-block-start: var(--ct-space-12);
+  border-block-start: 1px solid var(--border-subtle);
+}

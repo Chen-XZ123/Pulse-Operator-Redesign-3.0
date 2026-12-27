@@ -1,0 +1,12 @@
+export { AppShell, type AppShellRole } from "./app-shell";
+export { Button, type ButtonProps, type ButtonVariant } from "./button";
+export { ConfirmDialog } from "./confirm-dialog";
+export { DecisionDialog } from "./decision-dialog";
+export { Diagnostics } from "./diagnostics";
+export { ErrorSummary, type ErrorSummaryItem } from "./error-summary";
+export { Metric } from "./metric";
+export { Notice, type NoticeTone } from "./notice";
+export { PhaseRail, type ClassroomPhase } from "./phase-rail";
+export { RoleHeader } from "./role-header";
+export { StatusBadge, type StatusTone } from "./status-badge";
+export { TaskCard, type TaskCardState } from "./task-card";

@@ -1,0 +1,273 @@
+{
+  "$schema": "https://design-tokens.github.io/community-group/format/",
+  "meta": {
+    "name": "Classroom Tool Light Theme",
+    "version": "2026-08-14",
+    "status": "design-baseline",
+    "theme": "light-only-mvp"
+  },
+  "global": {
+    "color": {
+      "neutral": {
+        "0": "#FFFFFF",
+        "25": "#FFFDFC",
+        "50": "#FAF9F7",
+        "100": "#F4F2EF",
+        "200": "#E7E3DE",
+        "300": "#D5D0CA",
+        "500": "#77716A",
+        "600": "#5E5953",
+        "700": "#3D3935",
+        "900": "#171513"
+      },
+      "blue": {
+        "50": "#F1F0FF",
+        "100": "#E4E2FF",
+        "200": "#C8C4FF",
+        "300": "#A49DFF",
+        "400": "#756CF2",
+        "500": "#4B3FE0",
+        "600": "#2519C8",
+        "700": "#0D00B2",
+        "800": "#100686",
+        "900": "#100A5C"
+      },
+      "coral": {
+        "50": "#FFF4EF",
+        "100": "#FFE7DE",
+        "200": "#FFCCBA",
+        "300": "#FFB397",
+        "400": "#F28A68",
+        "500": "#D96946",
+        "600": "#B94D2E",
+        "700": "#8E351F"
+      },
+      "green": {
+        "50": "#EEF9F3",
+        "600": "#18794E",
+        "800": "#0D5A38"
+      },
+      "amber": {
+        "50": "#FFF7E0",
+        "600": "#8A5A00",
+        "800": "#663F00"
+      },
+      "red": {
+        "50": "#FFF1F0",
+        "600": "#B42318",
+        "800": "#7A1B14"
+      }
+    },
+    "font": {
+      "family": {
+        "sans": "Inter Variable, Inter, Noto Sans SC, Source Han Sans SC, system-ui, sans-serif",
+        "numeric": "Inter Variable, Inter, Noto Sans SC, system-ui, sans-serif"
+      },
+      "size": {
+        "xs": "0.75rem",
+        "sm": "0.875rem",
+        "md": "1rem",
+        "lg": "1.125rem",
+        "xl": "1.25rem",
+        "2xl": "1.75rem",
+        "3xl": "2.25rem",
+        "4xl": "3.5rem",
+        "display": "4.5rem"
+      },
+      "lineHeight": {
+        "tight": "1.2",
+        "heading": "1.28",
+        "body": "1.5",
+        "relaxed": "1.65"
+      },
+      "weight": {
+        "regular": "400",
+        "medium": "500",
+        "semibold": "600",
+        "bold": "700"
+      }
+    },
+    "space": {
+      "0": "0px",
+      "1": "4px",
+      "2": "8px",
+      "3": "12px",
+      "4": "16px",
+      "5": "20px",
+      "6": "24px",
+      "8": "32px",
+      "10": "40px",
+      "12": "48px",
+      "16": "64px",
+      "20": "80px",
+      "24": "96px"
+    },
+    "radius": {
+      "sm": "6px",
+      "md": "8px",
+      "lg": "12px",
+      "pill": "9999px"
+    },
+    "shadow": {
+      "overlay": "0 12px 32px rgba(23, 21, 19, 0.12), 0 2px 8px rgba(23, 21, 19, 0.08)",
+      "dialog": "0 20px 48px rgba(23, 21, 19, 0.16), 0 4px 12px rgba(23, 21, 19, 0.08)",
+      "focus": "0 0 0 3px rgba(37, 25, 200, 0.24)"
+    },
+    "motion": {
+      "duration": {
+        "none": "0ms",
+        "fast": "120ms",
+        "standard": "160ms",
+        "deliberate": "200ms"
+      },
+      "easing": {
+        "standard": "cubic-bezier(0.2, 0, 0, 1)",
+        "exit": "cubic-bezier(0.4, 0, 1, 1)"
+      }
+    },
+    "size": {
+      "targetMinimum": "44px",
+      "control": "44px",
+      "controlProminent": "48px",
+      "headerTeacher": "64px",
+      "headerStudent": "56px"
+    },
+    "breakpoint": {
+      "mobile": "320px",
+      "tablet": "768px",
+      "desktop": "1024px",
+      "wide": "1440px"
+    }
+  },
+  "semantic": {
+    "color": {
+      "surface": {
+        "canvas": "{global.color.neutral.25}",
+        "default": "{global.color.neutral.0}",
+        "subtle": "{global.color.neutral.50}",
+        "muted": "{global.color.neutral.100}",
+        "brandSubtle": "{global.color.blue.50}",
+        "warmSubtle": "{global.color.coral.50}",
+        "scrim": "rgba(23, 21, 19, 0.48)"
+      },
+      "text": {
+        "primary": "{global.color.neutral.900}",
+        "secondary": "{global.color.neutral.700}",
+        "muted": "{global.color.neutral.600}",
+        "inverse": "{global.color.neutral.0}",
+        "link": "{global.color.blue.700}",
+        "onBrand": "{global.color.neutral.0}"
+      },
+      "border": {
+        "subtle": "{global.color.neutral.200}",
+        "default": "{global.color.neutral.300}",
+        "strong": "{global.color.neutral.600}",
+        "focus": "{global.color.blue.600}"
+      },
+      "action": {
+        "primary": "{global.color.blue.700}",
+        "primaryHover": "{global.color.blue.800}",
+        "primaryText": "{global.color.neutral.0}",
+        "secondary": "{global.color.neutral.0}",
+        "secondaryHover": "{global.color.neutral.100}",
+        "secondaryText": "{global.color.neutral.900}",
+        "danger": "{global.color.red.600}",
+        "disabled": "{global.color.neutral.200}",
+        "disabledText": "{global.color.neutral.600}"
+      },
+      "status": {
+        "infoSurface": "{global.color.blue.50}",
+        "infoText": "{global.color.blue.800}",
+        "successSurface": "{global.color.green.50}",
+        "successText": "{global.color.green.600}",
+        "warningSurface": "{global.color.amber.50}",
+        "warningText": "{global.color.amber.600}",
+        "dangerSurface": "{global.color.red.50}",
+        "dangerText": "{global.color.red.600}",
+        "accentSurface": "{global.color.coral.50}",
+        "accentText": "{global.color.coral.700}"
+      }
+    },
+    "layout": {
+      "teacherMaxWidth": "1440px",
+      "teacherGutter": "24px",
+      "studentMaxWidth": "640px",
+      "studentGutterMobile": "16px",
+      "studentGutterWide": "24px",
+      "displaySafeMargin": "64px",
+      "bodyMeasure": "72ch"
+    },
+    "type": {
+      "body": {
+        "fontFamily": "{global.font.family.sans}",
+        "fontSize": "{global.font.size.md}",
+        "lineHeight": "{global.font.lineHeight.body}",
+        "fontWeight": "{global.font.weight.regular}"
+      },
+      "label": {
+        "fontFamily": "{global.font.family.sans}",
+        "fontSize": "{global.font.size.sm}",
+        "lineHeight": "1.43",
+        "fontWeight": "{global.font.weight.medium}"
+      },
+      "headingPage": {
+        "fontFamily": "{global.font.family.sans}",
+        "fontSize": "{global.font.size.3xl}",
+        "lineHeight": "{global.font.lineHeight.heading}",
+        "fontWeight": "{global.font.weight.semibold}"
+      },
+      "display": {
+        "fontFamily": "{global.font.family.sans}",
+        "fontSize": "{global.font.size.display}",
+        "lineHeight": "{global.font.lineHeight.tight}",
+        "fontWeight": "{global.font.weight.semibold}"
+      },
+      "numeric": {
+        "fontFamily": "{global.font.family.numeric}",
+        "fontVariantNumeric": "tabular-nums",
+        "fontFeatureSettings": "tnum"
+      }
+    }
+  },
+  "component": {
+    "button": {
+      "height": "{global.size.control}",
+      "prominentHeight": "{global.size.controlProminent}",
+      "radius": "{global.radius.md}",
+      "paddingInline": "{global.space.4}",
+      "gap": "{global.space.2}",
+      "transition": "background-color {global.motion.duration.standard} {global.motion.easing.standard}, border-color {global.motion.duration.standard} {global.motion.easing.standard}"
+    },
+    "input": {
+      "minHeight": "{global.size.control}",
+      "radius": "{global.radius.md}",
+      "paddingInline": "{global.space.3}",
+      "background": "{semantic.color.surface.default}",
+      "border": "{semantic.color.border.default}"
+    },
+    "card": {
+      "radius": "{global.radius.lg}",
+      "background": "{semantic.color.surface.default}",
+      "border": "{semantic.color.border.subtle}",
+      "paddingTeacher": "{global.space.5}",
+      "paddingStudent": "{global.space.6}"
+    },
+    "statusBadge": {
+      "radius": "{global.radius.pill}",
+      "minHeight": "28px",
+      "paddingInline": "{global.space.3}",
+      "fontSize": "{global.font.size.sm}"
+    },
+    "focusRing": {
+      "outline": "2px solid {semantic.color.border.focus}",
+      "outlineOffset": "2px",
+      "shadow": "{global.shadow.focus}"
+    },
+    "timer": {
+      "teacherSize": "{global.font.size.3xl}",
+      "studentSize": "{global.font.size.4xl}",
+      "displaySize": "clamp(72px, 10vw, 160px)",
+      "fontVariantNumeric": "tabular-nums"
+    }
+  }
+}

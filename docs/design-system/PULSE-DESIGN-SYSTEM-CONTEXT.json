@@ -1,0 +1,165 @@
+{
+  "name": "PULSE Design System Context",
+  "product": "PULSE",
+  "scope": "student, teacher, classroom display, learning assistant",
+  "version": "1.1",
+  "updated": "2026-10-18",
+  "language": ["zh-CN", "en"],
+  "source_precedence": [
+    "D:/codex/pulse/PULSE素材",
+    "D:/codex/pulse/PULSE素材/02-design-system/current",
+    "D:/codex/pulse/教师端/教师端可点击稿-2.0.html",
+    "D:/codex/pulse/教师端/teacher.css",
+    "D:/codex/pulse/教师端/teacher-tools.css",
+    "D:/codex/pulse/学生端/究极无敌最终版.zip",
+    "public_design_system_references"
+  ],
+  "precedence_rule": "When a public reference conflicts with existing Pulse materials or confirmed Pulse tokens, Pulse materials win.",
+  "status_labels": {
+    "supplement_marker": "【补充】",
+    "supplement_color": "#B42318",
+    "supplement_meaning": "Added from public standards because no confirmed Pulse rule was found; requires later confirmation."
+  },
+  "brand_assets": {
+    "pulse_logo_files": [
+      "PULSE素材/01-brand-assets/pulse.svg",
+      "PULSE素材/01-brand-assets/pulse-mark.svg",
+      "PULSE素材/01-brand-assets/derived/pulse-mark-white.svg"
+    ],
+    "logo_orange": "#FF5900",
+    "logo_guideline_status": "not_frozen",
+    "logo_guideline_missing": ["clear space", "minimum size", "background variants", "lockup rules", "misuse examples"]
+  },
+  "fonts": {
+    "web_stack": ["Inter Variable", "Inter", "Noto Sans SC", "Source Han Sans SC", "system-ui", "sans-serif"],
+    "english_numeric": "Inter Variable",
+    "chinese": "Noto Sans SC",
+    "weights": {"body": 400, "label": 500, "heading": 600, "strong_heading": 700},
+    "v8_subset_note": "GBU Sans subset is a V8 demonstration asset; do not treat it as the complete product font."
+  },
+  "color_tokens": {
+    "brand_primary": "#0D00B2",
+    "brand_deep": "#100686",
+    "brand_dark": "#100A5C",
+    "brand_orange": "#FF5900",
+    "text_primary": "#10133B",
+    "text_muted": "#5E5953",
+    "surface_canvas": "#F3F4F8",
+    "surface_default": "#FFFFFF",
+    "surface_info": "#F1F0FF",
+    "border_default": "#D5D0CA",
+    "border_focus": "#2519C8",
+    "disabled_surface": "#E7E3DE",
+    "success_surface": "#EEF9F3",
+    "success_text": "#18794E",
+    "warning_surface": "#FFF7E0",
+    "warning_text": "#8A5A00",
+    "danger_surface": "#FFF1F0",
+    "danger_text": "#B42318",
+    "accent_surface": "#FFF4EF",
+    "accent_text": "#8E351F"
+  },
+  "status_mapping": {
+    "in_progress": {"surface": "#F1F0FF", "text": "#0D00B2"},
+    "success": {"surface": "#EEF9F3", "text": "#18794E"},
+    "warning": {"surface": "#FFF7E0", "text": "#8A5A00"},
+    "danger": {"surface": "#FFF1F0", "text": "#B42318"},
+    "disabled": {"surface": "#E7E3DE", "text": "#5E5953"}
+  },
+  "geometry": {
+    "spacing_scale_px": [4, 8, 12, 16, 20, 24, 32, 40, 48],
+    "control_height_px": "42-44",
+    "minimum_target_px": 44,
+    "control_radius_px": 8,
+    "card_radius_px": "10-12",
+    "pill_radius": 9999,
+    "teacher_sidebar_px": 210,
+    "teacher_sidebar_collapsed_px": 76,
+    "teacher_topbar_px": 76
+  },
+  "button_rules": {
+    "types": ["primary", "secondary", "tertiary", "icon", "danger", "floating"],
+    "states": ["default", "hover", "pressed", "focus", "disabled", "static_processing", "success", "error"],
+    "primary": {"surface": "#0D00B2", "text": "#FFFFFF", "hover_surface": "#100686"},
+    "white_hover": {"surface": "#FFFFFF", "border": "#2519C8", "text": "#10133B"},
+    "white_focus": {"surface": "#F1F0FF", "text": "#0D00B2", "outline": "#2519C8"},
+    "disabled": {"surface": "#E7E3DE", "text": "#5E5953"},
+    "motion": "No animation requirement currently. Do not add spinner or rotation by default.",
+    "danger_reference": "Use the user-provided danger-button screenshot as the visual authority; archive it as a standard asset."
+  },
+  "forms": {
+    "surface": "#FFFFFF",
+    "radius_px": 8,
+    "min_height_px": "42-44",
+    "error_requires_text": true,
+    "keyboard_order": "visual reading order: navigation, page actions, fields, submit actions",
+    "focus_return_after_dialog": true,
+    "supplemental_rules": ["error summary", "aria-describedby", "focus first invalid field"]
+  },
+  "expand_dropdown_alignment": {
+    "status": "confirmed_from_user_screenshot",
+    "icon_area_px": "24x24 recommended",
+    "alignment": "center icon horizontally and vertically",
+    "inset_rule": "distance from icon area to top, bottom and right edges must be equal",
+    "control_rule": "label, arrow and full hit area are one aligned control",
+    "avoid": ["right-edge-only positioning", "asymmetric vertical padding", "arrow shifting with label length"],
+    "exact_padding": "supplemental; confirm against final control height and source screenshot"
+  },
+  "tables": {
+    "header_surface": "#F3F4F8",
+    "row_min_height_px": 44,
+    "required_states": ["loading", "empty", "no_results", "error", "sorted", "filtered", "paginated"],
+    "mobile_behavior": "Keep key fields visible; move secondary fields to detail or horizontal scroll."
+  },
+  "dialogs_drawers": {
+    "dialog_surface": "#FFFFFF",
+    "overlay_required": true,
+    "escape_closes_cancelable": true,
+    "focus_trap": true,
+    "restore_focus_to_trigger": true,
+    "mobile_preference": "near-fullscreen dialog or bottom drawer"
+  },
+  "learning_assistant": {
+    "parts": ["floating_entry", "panel", "context", "suggested_questions", "messages", "input", "send_button"],
+    "required_states": ["closed", "open", "loading", "error", "offline", "paused", "permission_denied"],
+    "status": "supplemental; final dimensions, placement and permissions are not frozen"
+  },
+  "icons_svg": {
+    "viewbox": "24 24",
+    "default_stroke_width": 1.8,
+    "color": "currentColor",
+    "sizes_px": [20, 24, 28, 32],
+    "minimum_button_target_px": 44,
+    "naming": "lowercase-kebab-case.svg",
+    "existing_samples": ["class.svg", "config.svg", "hand.svg", "panel-arrow.svg", "prep.svg"],
+    "emoji_as_function_icon": false
+  },
+  "responsive": {
+    "mobile": "0-639px",
+    "tablet": "640-959px",
+    "desktop": "960-1279px",
+    "wide": "1280px+",
+    "classroom_display": "Calibrate separately by resolution and viewing distance.",
+    "supplemental_display_guidance": {"body_min_px": 24, "key_target_min_px": 48}
+  },
+  "accessibility": {
+    "target": "WCAG 2.2 AA supplemental baseline",
+    "requirements": ["visible focus", "keyboard access", "labels", "error association", "non-color status", "reduced motion", "text zoom", "live-region notifications"],
+    "status": "partially present in current drafts; requires implementation audit"
+  },
+  "content_rules": {
+    "button_voice": "Use action verbs.",
+    "status_examples": ["进行中", "已完成", "待处理", "已暂停", "加载中"],
+    "error_voice": "Explain what happened and what to do next.",
+    "irreversible_action": "Name the object and consequence in confirmation copy.",
+    "bilingual": "Keep product names and URLs unchanged; preserve business meaning across languages."
+  },
+  "preview_assets": [
+    "1.1/svg/pulse-ui-reference.svg",
+    "1.1/svg/button-states.svg",
+    "1.1/svg/status-colors.svg",
+    "1.1/svg/form-states.svg",
+    "1.1/统一设计标准-1.1.html"
+  ],
+  "unresolved": ["logo guideline", "final font loading policy", "V8 orange relationship", "danger screenshot archive", "table interaction details", "learning assistant final UI", "classroom display validation", "component versioning workflow"]
+}

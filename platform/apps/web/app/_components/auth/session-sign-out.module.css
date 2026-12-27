@@ -1,0 +1,20 @@
+.menuAction {
+  border-top: 1px solid var(--border-default, #e7e3de);
+  padding-top: 12px;
+  display: grid;
+  gap: 12px;
+}
+
+.signOut {
+  width: 100%;
+  justify-content: flex-start;
+  color: #b42336;
+  background: transparent;
+  border-color: transparent;
+}
+
+.signOut:hover:not(:disabled) {
+  color: #971a2a;
+  background: #fff1f3;
+  border-color: #f0bbc1;
+}

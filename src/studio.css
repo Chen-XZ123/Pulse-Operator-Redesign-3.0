@@ -1,0 +1,183 @@
+.studio-bar {
+  position: relative;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  min-height: 52px;
+  padding: 8px 24px;
+  background: #183d33;
+  color: #f4f8ee;
+  font:
+    13px/1.5 system-ui,
+    sans-serif;
+  flex-wrap: wrap;
+}
+.studio-bar a {
+  color: inherit;
+  text-decoration: none;
+}
+.studio-title {
+  font-weight: 750;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+}
+.studio-title span {
+  font-weight: 400;
+  font-size: 12px;
+  letter-spacing: 0;
+  opacity: 0.8;
+  margin-left: 8px;
+}
+.studio-bar nav {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.studio-bar nav a {
+  padding: 5px 12px;
+  border-radius: 5px;
+  white-space: nowrap;
+}
+.studio-bar nav a[aria-current],
+.studio-bar nav a:hover {
+  background: #ffffff22;
+}
+.studio-tools {
+  margin-left: auto;
+}
+.studio-tools summary {
+  cursor: pointer;
+  padding: 5px 10px;
+  border: 1px solid #ffffff55;
+  border-radius: 5px;
+  list-style: none;
+}
+.studio-settings {
+  position: absolute;
+  right: 20px;
+  top: 100%;
+  width: min(330px, calc(100vw - 32px));
+  padding: 20px;
+  display: grid;
+  gap: 16px;
+  background: #fff;
+  color: #233d34;
+  border: 1px solid #dce2d7;
+  border-radius: 8px;
+  box-shadow: 0 12px 30px #163d3326;
+}
+.studio-settings p {
+  margin: 0;
+  font-size: 13px;
+}
+.studio-settings label {
+  display: grid;
+  gap: 6px;
+  font-weight: 600;
+}
+.studio-settings select,
+.studio-settings button {
+  font: inherit;
+  padding: 9px;
+  border: 1px solid #b7c8bd;
+  border-radius: 5px;
+  background: #fafcf7;
+  color: #183d33;
+}
+.studio-settings small {
+  color: #5e6d64;
+}
+.studio-synthetic {
+  font-size: 11px;
+  border: 1px solid #9cbcad;
+  border-radius: 20px;
+  padding: 2px 8px;
+  white-space: nowrap;
+}
+.studio-notice {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+  background: #fff4d9;
+  color: #574318;
+  font: 14px/1.5 system-ui;
+}
+.studio-notice button {
+  background: none;
+  border: 0;
+  font-size: 22px;
+  cursor: pointer;
+}
+.studio-error {
+  max-width: 700px;
+  margin: 80px auto;
+  padding: 24px;
+}
+.studio-bar :focus-visible {
+  outline: 2px solid #f5bc80;
+  outline-offset: 3px;
+}
+.studio-settings a {
+  color: #1c6650;
+  text-decoration: underline;
+}
+@media (max-width: 600px) {
+  .studio-bar {
+    gap: 8px;
+    padding: 10px 12px;
+  }
+  .studio-title {
+    flex: 1;
+  }
+  .studio-bar nav {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .studio-bar nav a {
+    padding: 6px 12px;
+  }
+  .studio-synthetic {
+    display: none;
+  }
+  .studio-settings {
+    right: 12px;
+  }
+  .studio-tools {
+    margin-left: 0;
+  }
+}
+
+.studio-enter {
+  border: 1px solid #d7e4d6;
+  border-radius: 5px;
+  background: #eef4e7;
+  color: #183d33;
+  padding: 6px 10px;
+  font: inherit;
+  cursor: pointer;
+}
+
+.studio-field {
+  display: grid;
+  gap: 6px;
+}
+/* PULSE 1.1 prototype tools. */
+.studio-bar {gap:16px; min-height:56px; padding:8px 24px; border-bottom:1px solid #d5d0ca; background:#fff; color:#10133b; font:14px/1.55 var(--ct-font-family-sans)}
+.studio-title {color:#0d00b2 !important; letter-spacing:0}
+.studio-bar nav a {display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:8px 16px; border-radius:8px}
+.studio-bar nav a[aria-current],.studio-bar nav a:hover {background:#f1f0ff; color:#0d00b2}
+.studio-tools summary {display:flex; align-items:center; justify-content:space-between; gap:12px; min-height:44px; padding:9px 10px 9px 12px; border-color:#d5d0ca; border-radius:8px}
+.studio-tools summary::after {content:"⌄"; display:grid; place-items:center; width:24px; height:24px}
+.studio-tools summary:hover {border-color:#2519c8}
+.studio-settings {gap:16px; border-color:#d5d0ca; border-radius:12px; color:#10133b}
+.studio-settings select,.studio-settings button {min-height:44px; border-color:#d5d0ca; border-radius:8px; background:#fff; color:#10133b}
+.studio-settings button:hover {border-color:#2519c8}
+.studio-settings a {color:#0d00b2}
+.studio-settings small,.studio-synthetic {color:#5e5953}
+.studio-synthetic {border-color:#d5d0ca}
+.studio-bar :focus-visible {outline:2px solid #2519c8; outline-offset:2px}
+.studio-enter {border-radius:8px; background:#0d00b2; color:white; min-height:44px}
+@media(max-width:639px) {.studio-bar {padding:8px 16px; gap:8px} .studio-bar nav a {padding-inline:12px}}

@@ -1,0 +1,374 @@
+.profileGraph {
+  display: grid;
+  gap: var(--ct-space-12);
+  min-width: 0;
+  color: var(--text-primary);
+}
+
+.profileGraph__summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ct-space-8) var(--ct-space-16);
+  margin: 0;
+  color: var(--text-secondary);
+  font-family: var(--type-numeric-family);
+  font-size: var(--type-label-size);
+  font-variant-numeric: tabular-nums;
+}
+
+.profileGraph__deadline {
+  margin: 0;
+  color: var(--text-primary);
+  font-family: var(--type-numeric-family);
+  font-variant-numeric: tabular-nums;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.profileGraph__filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: var(--ct-space-12);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.profileGraph__filters legend {
+  padding: 0;
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.profileGraph__filters label {
+  display: grid;
+  flex: 1 1 10rem;
+  gap: var(--ct-space-4);
+  min-width: min(100%, 10rem);
+  color: var(--text-secondary);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.profileGraph__controls button,
+.profileGraph__list button {
+  color: var(--action-secondary-text);
+  border-color: var(--border-default);
+  background: var(--action-secondary);
+}
+
+.profileGraph__controls button:hover:not(:disabled),
+.profileGraph__list button:hover:not(:disabled) {
+  color: var(--action-secondary-text);
+  border-color: var(--border-strong);
+  background: var(--action-secondary-hover);
+}
+
+.profileGraph__viewport {
+  min-width: 0;
+  min-height: 20rem;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-12);
+  background: var(--surface-subtle);
+}
+
+.profileGraph__viewport .react-flow {
+  background: var(--surface-subtle);
+}
+
+.profileGraph__viewport .react-flow__edge-path {
+  stroke: var(--border-strong);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+}
+
+.profileGraph__viewport
+  .react-flow__edge.profileGraph__edge--selected
+  .react-flow__edge-path {
+  stroke: var(--action-primary);
+  stroke-width: 2.5;
+}
+
+.profileGraph__viewport .react-flow__node-profile {
+  inline-size: 2.75rem;
+  block-size: 2.75rem;
+  transition: transform var(--profile-graph-local-relaxation, 750ms)
+    var(--ct-easing-standard);
+}
+
+.profileGraph__node {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  inline-size: 2.75rem;
+  min-inline-size: 2.75rem;
+  block-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding: 0;
+  overflow: visible;
+  border: 2px solid var(--border-strong);
+  border-radius: 50%;
+  color: var(--text-primary);
+  animation: profileGraphAmbientDrift var(--profile-graph-drift-duration, 10s)
+    ease-in-out infinite;
+  transition:
+    border-color var(--ct-duration-160) var(--ct-easing-standard),
+    box-shadow var(--ct-duration-160) var(--ct-easing-standard);
+}
+
+.profileGraph__node[data-color="0"] {
+  background: #69a7e8;
+}
+
+.profileGraph__node[data-color="1"] {
+  background: #59ae91;
+}
+
+.profileGraph__node[data-color="2"] {
+  background: #e48772;
+}
+
+.profileGraph__node[data-color="3"] {
+  background: #d5a84c;
+}
+
+.profileGraph__node[data-color="4"] {
+  background: #9b83cf;
+}
+
+button.profileGraph__node {
+  cursor: pointer;
+}
+
+.profileGraph__node[data-interactive="true"]:hover {
+  border-color: var(--action-primary);
+}
+
+.profileGraph__node[data-selected="true"],
+.profileGraph__node[data-neighbour="true"] {
+  border-color: var(--action-primary);
+}
+
+.profileGraph__node[data-selected="true"] {
+  box-shadow: 0 0 0 3px var(--surface-default);
+}
+
+.profileGraph__node[data-selected="true"],
+.profileGraph__node[data-poking="true"],
+.profileGraph__node[data-interactive="true"]:hover,
+.profileGraph__node[data-interactive="true"]:focus-visible {
+  animation: none;
+  transform: translate(0, 0);
+}
+
+.profileGraph__nodeMark {
+  inline-size: 0.625rem;
+  block-size: 0.625rem;
+  border: 1px solid rgb(255 255 255 / 72%);
+  border-radius: var(--ct-radius-pill);
+  background: rgb(255 255 255 / 42%);
+}
+
+.profileGraph__nodeLabel {
+  position: absolute;
+  z-index: 3;
+  inset-block-start: calc(100% + var(--ct-space-4));
+  inset-inline-start: 50%;
+  width: max-content;
+  max-width: 10rem;
+  padding: 0.125rem var(--ct-space-4);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-4);
+  opacity: 0;
+  color: var(--text-primary);
+  background: var(--surface-default);
+  box-shadow: var(--ct-shadow-overlay);
+  font-size: var(--type-label-size);
+  font-weight: var(--ct-font-weight-semibold);
+  line-height: var(--ct-line-height-tight);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(-50%);
+  transition: opacity var(--ct-duration-160) var(--ct-easing-standard);
+}
+
+.profileGraph__node[data-show-label="true"] .profileGraph__nodeLabel,
+.profileGraph__node[data-interactive="true"][data-selected="true"]
+  .profileGraph__nodeLabel,
+.profileGraph__node[data-interactive="true"]:hover .profileGraph__nodeLabel,
+.profileGraph__node[data-interactive="true"]:focus-visible
+  .profileGraph__nodeLabel {
+  opacity: 1;
+}
+
+.profileGraph__node::before {
+  position: absolute;
+  inset: -0.5rem;
+  border: 3px solid var(--status-accent-text);
+  border-radius: 50%;
+  opacity: 0;
+  content: "";
+  pointer-events: none;
+}
+
+.profileGraph__node[data-poking="true"]::before {
+  opacity: 0.75;
+  animation: profileGraphPokeHalo 900ms ease-out infinite;
+}
+
+@keyframes profileGraphAmbientDrift {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+
+  43% {
+    transform: translate(
+      var(--profile-graph-drift-x, 1px),
+      var(--profile-graph-drift-y, -1px)
+    );
+  }
+
+  76% {
+    transform: translate(
+      calc(var(--profile-graph-drift-x, 1px) * -0.5),
+      calc(var(--profile-graph-drift-y, -1px) * -0.5)
+    );
+  }
+}
+
+@keyframes profileGraphPokeHalo {
+  0%,
+  100% {
+    transform: scale(0.92);
+  }
+
+  55% {
+    transform: scale(1.08);
+  }
+}
+
+/* A projection can show an entire classroom at once. Dense Dots stay compact;
+ * their shared labels follow the same zoom threshold as the standard graph. */
+.profileGraph--display.profileGraph--dense .profileGraph__node {
+  inline-size: 1.5rem;
+  min-inline-size: 1.5rem;
+  block-size: 1.5rem;
+  min-block-size: 1.5rem;
+  padding: 0;
+  border-width: 1px;
+}
+
+.profileGraph--display.profileGraph--dense .react-flow__node-profile {
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+}
+
+.profileGraph--display.profileGraph--dense .profileGraph__nodeMark {
+  inline-size: 0.625rem;
+  block-size: 0.625rem;
+}
+
+.profileGraph__handle {
+  border: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.profileGraph__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--ct-space-8);
+}
+
+.profileGraph__controls button {
+  min-width: var(--ct-target-min);
+  min-height: var(--ct-target-min);
+  padding-inline: var(--ct-space-12);
+  box-shadow: none;
+}
+
+.profileGraph__list {
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--ct-radius-8);
+  background: var(--surface-default);
+}
+
+.profileGraph__list summary {
+  min-height: var(--ct-target-min);
+  padding: var(--ct-space-12) var(--ct-space-16);
+  cursor: pointer;
+  font-weight: var(--ct-font-weight-semibold);
+}
+
+.profileGraph__list ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
+  gap: var(--ct-space-8);
+  margin: 0;
+  padding: 0 var(--ct-space-12) var(--ct-space-12);
+  list-style: none;
+}
+
+.profileGraph__list button {
+  inline-size: 100%;
+  justify-content: flex-start;
+  text-align: start;
+}
+
+@media (min-width: 64rem) {
+  .profileGraph--display .profileGraph__viewport {
+    height: clamp(32rem, 68vh, 52rem);
+  }
+}
+
+@media (max-width: 20rem) {
+  .profileGraph__filters label {
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .profileGraph__viewport .react-flow__node-profile,
+  .profileGraph__node,
+  .profileGraph__node[data-poking="true"]::before,
+  .profileGraph__nodeLabel {
+    animation: none;
+    transition-duration: var(--ct-duration-0);
+  }
+
+  .profileGraph__node[data-poking="true"]::before {
+    opacity: 1;
+  }
+}
+
+@media (forced-colors: active) {
+  .profileGraph__viewport,
+  .profileGraph__list,
+  .profileGraph__node {
+    border-color: CanvasText;
+  }
+
+  .profileGraph__node[data-selected="true"],
+  .profileGraph__node:focus-visible,
+  .profileGraph__controls button:focus-visible,
+  .profileGraph__list button:focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  .profileGraph__nodeMark {
+    background: CanvasText;
+  }
+
+  .profileGraph__node[data-poking="true"]::before {
+    border-color: Highlight;
+  }
+}

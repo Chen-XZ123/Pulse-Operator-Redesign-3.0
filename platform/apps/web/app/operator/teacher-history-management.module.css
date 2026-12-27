@@ -1,0 +1,105 @@
+.management .panes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e7e3de;
+}
+
+.management .panes button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #e7e3de;
+  border-radius: 10px;
+  background: #fff;
+  color: #5e5953;
+  font-weight: 600;
+}
+
+.management .panes button[aria-current="page"] {
+  border-color: #0d00b2;
+  background: #f1f0ff;
+  color: #0d00b2;
+}
+
+.management [hidden] {
+  display: none;
+}
+
+.management .content {
+  min-width: 0;
+}
+
+.management .content button,
+.management .content input:not([type="checkbox"]):not([type="radio"]),
+.management .content select,
+.dialog button {
+  min-height: 44px;
+}
+
+.dialog {
+  width: min(1040px, calc(100vw - 48px));
+  max-height: calc(100dvh - 48px);
+  overflow: auto;
+  overscroll-behavior: contain;
+  border: 1px solid #e7e3de;
+  border-radius: 16px;
+  padding: 0 24px 24px;
+  color: #10133b;
+  background: #fff;
+}
+
+.dialog::backdrop {
+  background: rgb(16 19 59 / 35%);
+}
+
+.dialog > section {
+  min-width: 0;
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.dialog > section > section {
+  min-width: 0;
+}
+
+.dialog > header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 -24px 20px;
+  padding: 16px 24px;
+  border-bottom: 1px solid #e7e3de;
+  background: #fff;
+}
+
+.dialog > header h2 {
+  margin: 0;
+  font-size: 20px;
+}
+
+.feedback:focus {
+  outline: 2px solid #0d00b2;
+  outline-offset: 4px;
+}
+
+@media (max-width: 600px) {
+  .management .panes button {
+    flex: 1 1 120px;
+  }
+
+  .dialog {
+    width: calc(100vw - 24px);
+    max-height: calc(100dvh - 24px);
+    padding: 0 16px 16px;
+  }
+
+  .dialog > header {
+    margin: 0 -16px 16px;
+    padding: 12px 16px;
+  }
+}

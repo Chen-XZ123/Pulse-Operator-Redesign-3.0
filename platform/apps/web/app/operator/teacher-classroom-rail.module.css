@@ -1,0 +1,301 @@
+.rail[data-teacher-classroom-rail] {
+  align-items: stretch;
+  gap: 16px;
+  padding-bottom: 2px;
+  color: #10133b;
+  scrollbar-gutter: stable;
+}
+
+.rail[data-teacher-classroom-rail][hidden] {
+  display: none;
+}
+
+.rail[data-teacher-classroom-rail] > * {
+  min-width: 0;
+  flex: none;
+}
+
+.rail[data-teacher-classroom-rail] .preview,
+.rail[data-teacher-classroom-rail] .handRaise > div > section,
+.rail[data-teacher-classroom-rail] .discussionSlot > section,
+.rail[data-teacher-classroom-rail] .tail > section {
+  border: 1px solid #e7e3de;
+  border-radius: 12px;
+  background: #fff;
+  color: #10133b;
+  padding: 16px;
+  min-width: 0;
+  min-height: 0;
+  overflow-wrap: anywhere;
+}
+
+.rail[data-teacher-classroom-rail] .preview > header {
+  padding: 0;
+}
+
+.rail[data-teacher-classroom-rail] .previewHeading {
+  gap: 8px;
+  align-items: center;
+}
+
+.rail[data-teacher-classroom-rail] .previewHeading h3,
+.rail[data-teacher-classroom-rail] .handRaise h2,
+.rail[data-teacher-classroom-rail] .discussionSlot h3,
+.rail[data-teacher-classroom-rail] .tail strong {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.4;
+  font-weight: 600;
+  min-width: 0;
+}
+
+.rail[data-teacher-classroom-rail] .preview > header > p {
+  margin: 8px 0 12px;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5e5953;
+}
+
+.rail[data-teacher-classroom-rail] .preview > [aria-hidden="true"] {
+  border-radius: 6px;
+}
+
+.rail[data-teacher-classroom-rail] .previewHeading button,
+.rail[data-teacher-classroom-rail] .previewFeedback button,
+.rail[data-teacher-classroom-rail] .handRaise > div > section button,
+.rail[data-teacher-classroom-rail]
+  .discussionSlot
+  [data-discussion-panel]
+  button,
+.rail[data-teacher-classroom-rail] .tail > section button {
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  padding: 8px 10px;
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.rail[data-teacher-classroom-rail] .previewHeading button {
+  border: 1px solid #d5d0ca;
+  border-radius: 8px;
+  background: #fff;
+  color: #10133b;
+}
+
+.rail[data-teacher-classroom-rail] .previewFeedback {
+  margin-top: 12px;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.rail[data-teacher-classroom-rail] .previewFeedback p {
+  margin: 0 0 8px;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise {
+  flex: none;
+  max-height: none;
+  overflow: visible;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise > div {
+  padding: 0;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise > div > section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 12px 8px;
+  align-items: center;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise > div > section > * {
+  grid-column: 1 / -1;
+  min-width: 0;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise > div > section > h2 {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.rail[data-teacher-classroom-rail]
+  .handRaise
+  > div
+  > section
+  > [data-hand-raise-disclosure] {
+  grid-column: 2;
+  grid-row: 1;
+  border: 0;
+  background: transparent;
+  color: #5e5953;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise [data-rail-queue-body] ol {
+  margin: 0;
+  max-height: 280px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise [data-rail-queue-body] li {
+  border-top: 1px solid #e7e3de;
+  padding-block: 12px;
+  margin: 0;
+  gap: 8px;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise li > div {
+  flex-wrap: wrap;
+  min-width: 0;
+  max-width: 100%;
+  gap: 6px;
+}
+
+.rail[data-teacher-classroom-rail] .handRaise p {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+.rail[data-teacher-classroom-rail] .discussionSlot {
+  flex: none;
+  min-height: 0;
+  display: block;
+}
+
+.rail[data-teacher-classroom-rail] .discussionSlot > section {
+  display: block;
+  overflow: visible;
+}
+
+.rail[data-teacher-classroom-rail] .discussionSlot > section > header {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.rail[data-teacher-classroom-rail] .discussionSlot > section > header h3 {
+  flex: 1 1 100%;
+}
+
+.rail[data-teacher-classroom-rail]
+  .discussionSlot
+  [data-discussion-panel]
+  button {
+  border-radius: 8px;
+  border-color: #d5d0ca;
+  background: #fff;
+  color: #10133b;
+}
+
+.rail[data-teacher-classroom-rail] .discussionSlot > section > div {
+  min-height: 0;
+}
+
+.rail[data-teacher-classroom-rail] .discussionSlot [data-discussion-panel] ol {
+  min-height: 0;
+  max-height: 280px;
+  margin: 12px 0;
+  flex: none;
+  overscroll-behavior: contain;
+}
+
+.rail[data-teacher-classroom-rail]
+  .discussionSlot
+  [data-discussion-panel]
+  li
+  > div {
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.rail[data-teacher-classroom-rail]
+  .discussionSlot
+  [data-discussion-panel]
+  li
+  p {
+  background: #f1f0ff;
+  border-radius: 7px;
+  padding: 9px;
+}
+
+.rail[data-teacher-classroom-rail]
+  .discussionSlot
+  [data-discussion-panel]
+  textarea {
+  max-width: 100%;
+  min-height: 70px;
+  max-height: 160px;
+  border-color: #d5d0ca;
+  padding: 8px;
+  line-height: 1.5;
+}
+
+.rail[data-teacher-classroom-rail] .tail > section {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+
+.rail[data-teacher-classroom-rail] .tail > section > div {
+  min-width: 0;
+}
+
+.rail[data-teacher-classroom-rail] .tail p {
+  margin: 8px 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5e5953;
+}
+
+.rail[data-teacher-classroom-rail] .tail small {
+  display: block;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #5e5953;
+}
+
+.rail[data-teacher-classroom-rail] .tail > section > div:last-child {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.rail[data-teacher-classroom-rail] .tail > section button {
+  width: 100%;
+}
+
+@media (min-width: 1400px) {
+  .rail[data-teacher-classroom-rail] .discussionSlot > section > header h3 {
+    flex-basis: auto;
+  }
+}
+
+@media (max-width: 1000px) and (min-width: 701px) {
+  .rail[data-teacher-classroom-rail] {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+}
+
+@media (max-width: 700px) {
+  .rail[data-teacher-classroom-rail] {
+    overflow: visible;
+  }
+}
+
+@media (forced-colors: active) {
+  .rail[data-teacher-classroom-rail] .previewHeading button,
+  .rail[data-teacher-classroom-rail]
+    .discussionSlot
+    [data-discussion-panel]
+    button {
+    border-color: ButtonText;
+  }
+}

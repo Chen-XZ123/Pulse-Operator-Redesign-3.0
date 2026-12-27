@@ -1,0 +1,173 @@
+.personalConnections {
+  display: grid;
+  gap: var(--ct-space-12, 12px);
+  min-width: 0;
+  color: var(--text-primary, #10133b);
+  font-family: var(--ct-font-family-sans, sans-serif);
+}
+.personalConnections p,
+.personalConnections h2 {
+  margin: 0;
+}
+.personalConnections__header,
+.personalConnections__tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+.personalConnections__header {
+  justify-content: space-between;
+}
+.personalConnections__header h2 {
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+.personalConnections__header p,
+.personalConnections__summary {
+  color: var(--text-secondary, #3d3935);
+}
+.personalConnections button,
+.personalConnections summary {
+  min-height: 44px;
+  font: inherit;
+  overflow-wrap: anywhere;
+}
+.personalConnections button {
+  padding: 8px 16px;
+  color: var(--action-secondary-text, #0d00b2);
+  background: var(--action-secondary, #fff);
+  border: 1px solid var(--border-strong, #77716a);
+  border-radius: var(--ct-radius-12, 12px);
+  cursor: pointer;
+}
+.personalConnections button:hover:not(:disabled) {
+  background: var(--action-secondary-hover, #f1f0ff);
+}
+.personalConnections button:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+.personalConnections button[aria-pressed="true"] {
+  border: 3px solid var(--action-primary, #0d00b2);
+}
+.personalConnections button:focus-visible,
+.personalConnections summary:focus-visible {
+  outline: 3px solid var(--action-primary, #0d00b2);
+  outline-offset: 4px;
+}
+.personalConnections__viewport {
+  height: clamp(24rem, 60vh, 40rem);
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle, #d5d0ca);
+  border-radius: var(--ct-radius-12, 12px);
+  background: var(--surface-subtle, #f3f4f8);
+}
+.personalConnections .react-flow__node-person {
+  width: 72px;
+  height: 72px;
+}
+:root .personalConnections button.personalConnections__person {
+  pointer-events: auto;
+  position: relative;
+  display: grid;
+  place-content: center;
+  width: 72px;
+  height: 72px;
+  padding: 4px;
+  border-radius: 50%;
+  background: var(--surface-default, #fff);
+  color: var(--text-primary, #10133b);
+}
+.personalConnections__person[aria-label$="，本人"] {
+  background: var(--action-primary, #0d00b2) !important;
+  color: var(--text-on-brand, #fff) !important;
+}
+.personalConnections__initial {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.personalConnections__name {
+  position: absolute;
+  top: 78px;
+  left: -28px;
+  width: 128px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text-primary, #10133b);
+  font-size: 14px;
+  font-weight: 600;
+}
+.personalConnections__role {
+  font-size: 11px;
+  white-space: nowrap;
+}
+.personalConnections .react-flow__handle.personalConnections__handle {
+  opacity: 0;
+  pointer-events: none;
+  top: 50%;
+}
+.personalConnections .react-flow__edge-path {
+  stroke: var(--border-strong, #77716a);
+  stroke-width: 1.5;
+}
+.personalConnections__list {
+  border-top: 1px solid var(--border-subtle, #d5d0ca);
+  padding-top: 12px;
+}
+.personalConnections__list summary {
+  cursor: pointer;
+  align-content: center;
+}
+.personalConnections__list ul {
+  display: grid;
+  gap: 8px;
+  padding: 0;
+  list-style: none;
+}
+.personalConnections__list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 16px;
+}
+.personalConnections__list span {
+  overflow-wrap: anywhere;
+  color: var(--text-secondary, #3d3935);
+}
+.personalConnections__empty {
+  padding: 24px;
+  background: var(--surface-subtle, #f3f4f8);
+}
+@media (max-width: 480px) {
+  .personalConnections__header {
+    align-items: stretch;
+    flex-direction: column;
+  }
+  .personalConnections__list li {
+    align-items: stretch;
+    flex-direction: column;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .personalConnections *,
+  .personalConnections *::before,
+  .personalConnections *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media (forced-colors: active) {
+  .personalConnections button[aria-pressed="true"] {
+    border-color: Highlight;
+  }
+  .personalConnections button:focus-visible,
+  .personalConnections summary:focus-visible {
+    outline-color: Highlight;
+  }
+  .personalConnections .react-flow__edge-path {
+    stroke: CanvasText;
+  }
+}

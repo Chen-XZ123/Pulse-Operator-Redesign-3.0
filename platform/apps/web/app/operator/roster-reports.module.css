@@ -1,0 +1,319 @@
+.panel {
+  min-width: 0;
+  max-width: 100%;
+  color: var(--text-primary, #10133b);
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.intro {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.intro p,
+.exports > p {
+  margin: 0;
+  color: var(--text-secondary, #626781);
+}
+
+.intro > button {
+  flex-shrink: 0;
+}
+
+.loadState {
+  margin: 0 0 12px;
+  color: var(--text-secondary, #626781);
+}
+
+.recordHeader {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 88px auto;
+  gap: 10px;
+  align-items: end;
+}
+
+.recordHeader > label,
+.query > label {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+}
+
+.recordHeader > label:last-of-type,
+.controls > label,
+.query > label {
+  font-weight: 600;
+}
+
+.recordHeader select,
+.controls select,
+.query input {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid var(--border-default, #bdc1d3);
+  border-radius: 8px;
+  background: var(--surface-default, #fff);
+  color: var(--text-primary, #10133b);
+  font: inherit;
+}
+
+.recordHeader select:disabled,
+.controls select:disabled,
+.query input:disabled {
+  opacity: 1;
+  color: var(--text-secondary, #626781);
+  cursor: not-allowed;
+}
+
+.recordTabs {
+  display: flex;
+  gap: 12px;
+  min-width: 0;
+  overflow-x: auto;
+  margin-top: 10px;
+  border-bottom: 1px solid var(--border-default, #dddfea);
+}
+
+.panel .recordTabs button[type="button"] {
+  flex-shrink: 0;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 0;
+  background: none;
+  color: var(--text-secondary, #626781);
+  font: inherit;
+  cursor: pointer;
+}
+
+.panel .recordTabs button[type="button"][aria-current="page"] {
+  color: var(--action-primary, #0d00b2);
+  border-bottom-color: var(--action-primary, #0d00b2);
+  font-weight: 600;
+}
+
+.panel .recordTabs button[type="button"]:disabled {
+  cursor: not-allowed;
+}
+
+.controls {
+  display: grid;
+  gap: 5px;
+  min-width: 0;
+  margin-top: 10px;
+}
+
+.recordDate {
+  color: var(--text-secondary, #626781);
+  font-size: 12px;
+}
+
+.controls .confirmation {
+  display: flex;
+  align-items: start;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 5px;
+  padding-block: 8px;
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.confirmation input {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  margin: 0;
+  accent-color: var(--action-primary, #0d00b2);
+}
+
+.query {
+  display: flex;
+  align-items: end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 10px 0;
+}
+
+.query > label {
+  width: 270px;
+  max-width: 100%;
+}
+
+.tableRegion {
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+  margin-block: 14px;
+  border: 1px solid var(--border-default, #dddfea);
+  border-radius: 8px;
+}
+
+.tableRegion table {
+  border-collapse: collapse;
+  width: 100%;
+  font-size: 14px;
+}
+
+.tableRegion th,
+.tableRegion td {
+  padding: 12px;
+  border-bottom: 1px solid var(--border-default, #dddfea);
+  text-align: start;
+  vertical-align: top;
+}
+
+.tableRegion thead th {
+  background: var(--surface-subtle, #f6f7fb);
+}
+
+.tableRegion tbody tr:last-child > * {
+  border-bottom: 0;
+}
+
+.tableRegion th {
+  white-space: nowrap;
+}
+
+.tableRegion td {
+  min-width: 6rem;
+  max-width: 24rem;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}
+
+.tableRegion caption {
+  padding: 12px;
+  text-align: start;
+  font-weight: 600;
+}
+
+.tableRegion > p {
+  margin: 0;
+  padding: 16px 12px;
+  color: var(--text-secondary, #626781);
+}
+
+.pagination {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  margin-block: 10px 16px;
+}
+
+.pagination > span {
+  color: var(--text-secondary, #626781);
+}
+
+.exports > h3 {
+  margin: 12px 0 8px;
+  font-size: 18px;
+  line-height: 1.4;
+}
+
+.exports > .noFiles {
+  padding-top: 4px;
+  font-size: 12px;
+}
+
+.files {
+  margin: 4px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.files li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+  padding-block: 12px;
+  border-bottom: 1px solid var(--border-default, #dddfea);
+}
+
+.files li > span:first-child {
+  overflow-wrap: anywhere;
+}
+
+.files li:last-child {
+  border-bottom: 0;
+}
+
+.panel :is(button, select, input):focus-visible,
+.tableRegion:focus-visible {
+  outline: 2px solid var(--action-primary, #0d00b2);
+  outline-offset: 3px;
+}
+
+.panel .recordTabs button[type="button"]:focus-visible {
+  outline-offset: -3px;
+}
+
+@media (max-width: 620px) {
+  .intro {
+    align-items: start;
+  }
+
+  .recordHeader {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .recordHeader > label:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .recordHeader > button {
+    min-width: 0;
+    white-space: normal;
+  }
+
+  .recordTabs {
+    gap: 0;
+  }
+
+  .query > label {
+    width: 100%;
+  }
+
+  .pagination {
+    gap: 8px;
+  }
+
+  .files li > span:first-child {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 380px) {
+  .intro {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .recordHeader {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .recordHeader > button {
+    justify-self: start;
+  }
+}

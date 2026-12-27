@@ -1,0 +1,237 @@
+.page {
+  padding: clamp(16px, 3vw, 40px);
+  color: var(--text-primary, #10133b);
+  min-width: 0;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.page h1 {
+  font-size: 26px;
+  margin: 0;
+}
+.page h2 {
+  font-size: 20px;
+}
+.page h3 {
+  font-size: 16px;
+}
+.page p {
+  color: var(--text-secondary, #626782);
+  line-height: 1.7;
+}
+.tabs,
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+.panel,
+.metric {
+  background: var(--surface, #fff);
+  border: 1px solid var(--border-subtle, #dddfea);
+  border-radius: 12px;
+  padding: 24px;
+  margin: 20px 0;
+  min-width: 0;
+}
+.badge {
+  display: inline-block;
+  padding: 5px 10px;
+  margin-left: 8px;
+  background: #edf1fa;
+  color: #263c6b;
+  font-size: 13px;
+  font-weight: 500;
+  border-radius: 6px;
+}
+.metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+}
+.metric {
+  margin: 0;
+}
+.metric h3 {
+  margin: 0 0 24px;
+}
+.metric strong {
+  color: var(--accent, #0d00b2);
+  font-size: 40px;
+  margin-right: 8px;
+}
+.metric span {
+  color: #626782;
+  font-size: 13px;
+}
+.tools label {
+  display: grid;
+  gap: 8px;
+  max-width: 100%;
+}
+.tools input {
+  border: 1px solid #a6abc5;
+  background: white;
+  color: #10133b;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font: inherit;
+  min-width: 0;
+  width: min(300px, 100%);
+  box-sizing: border-box;
+}
+.graphLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 240px;
+  gap: 20px;
+}
+.canvas {
+  height: 520px;
+  border: 1px solid #dddfea;
+  border-radius: 8px;
+}
+.personNode {
+  position: relative;
+  width: 48px;
+  height: 48px;
+}
+.personNode .handle {
+  top: 50%;
+  left: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+.canvas .personNode .person {
+  display: grid;
+  justify-items: center;
+  position: relative;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  color: #10133b;
+}
+.person > span {
+  display: grid;
+  place-items: center;
+  height: 48px;
+  width: 48px;
+  border-radius: 50%;
+  border: 1.5px solid #777fa2;
+  background: #f1f0ff;
+  font-size: 18px;
+}
+.person[aria-pressed="true"] > span {
+  color: white;
+  background: #0d00b2;
+  border-color: #0d00b2;
+}
+.person small {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 110px;
+  overflow-wrap: anywhere;
+  margin-top: 6px;
+  font-size: 12px;
+}
+.personDetail {
+  border-left: 1px solid #dddfea;
+  padding-left: 20px;
+  overflow-wrap: anywhere;
+}
+.personDetail ul,
+.identityList ul {
+  list-style: none;
+  padding: 0;
+}
+.personDetail li {
+  border-bottom: 1px solid #dddfea;
+  padding: 12px 0;
+}
+.personDetail button,
+.identityList button {
+  background: white;
+  color: #0d00b2;
+  border: 1px solid #dddfea;
+  border-radius: 6px;
+  padding: 8px;
+  cursor: pointer;
+  font: inherit;
+}
+.personDetail small,
+.tableWrap small {
+  display: block;
+  color: #626782;
+  margin-top: 6px;
+}
+.identityList {
+  border-top: 1px solid #dddfea;
+  padding-top: 16px;
+}
+.identityList summary {
+  cursor: pointer;
+}
+.identityList ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tableWrap {
+  max-width: 100%;
+  overflow: auto;
+}
+.tableWrap table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.tableWrap th,
+.tableWrap td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #dddfea;
+  min-width: 110px;
+}
+.page :focus-visible {
+  outline: 3px solid #0d00b2;
+  outline-offset: 3px;
+}
+@media (max-width: 1000px) {
+  .metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .graphLayout {
+    grid-template-columns: 1fr;
+  }
+  .personDetail {
+    border-left: 0;
+    border-top: 1px solid #dddfea;
+    padding: 12px 0;
+  }
+}
+@media (max-width: 600px) {
+  .panel,
+  .metric {
+    padding: 16px;
+  }
+  .metric strong {
+    font-size: 32px;
+  }
+  .canvas {
+    height: 380px;
+  }
+  .header {
+    align-items: flex-start;
+  }
+}

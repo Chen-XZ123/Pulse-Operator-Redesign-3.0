@@ -1,0 +1,319 @@
+.panel {
+  display: grid;
+  gap: 0.875rem;
+  min-width: 0;
+  color: var(--text-primary, #10133b);
+}
+.panel label {
+  display: grid;
+  gap: 0.4rem;
+  min-width: 0;
+}
+.panel select,
+.panel input,
+.panel textarea {
+  min-width: 0;
+  max-width: 100%;
+  min-height: 44px;
+  padding: 0.65rem;
+  border: 1px solid var(--border-default, #e7e3de);
+  border-radius: 0.45rem;
+  background: var(--surface-default, white);
+  color: inherit;
+  font: inherit;
+}
+.panel :is(input, select, textarea, button, summary):focus-visible {
+  outline: var(--focus-outline, 3px solid #0d00b2);
+  outline-offset: var(--focus-offset, 2px);
+}
+.panel input[type="radio"] {
+  min-height: auto;
+  padding: 0;
+}
+.panel fieldset {
+  display: grid;
+  gap: 1rem;
+  padding: 0;
+  border: 0;
+}
+.panel h2,
+.panel h3,
+.panel h4 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.panel h3 {
+  font-size: 1rem;
+}
+.panel h4 {
+  font-size: 0.95rem;
+}
+.row,
+.toolbar,
+.sectionHeading,
+.groupTitle {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;
+}
+.toolbar,
+.sectionHeading {
+  justify-content: space-between;
+}
+.totals {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  font-size: 0.875rem;
+  color: var(--text-secondary, #566486);
+}
+.totals strong {
+  font-size: 1.125rem;
+  color: var(--text-primary, #10133b);
+}
+.totals .attention,
+.attention strong {
+  color: var(--status-warning-text, #85521a);
+}
+.rule,
+.meta {
+  margin: 0;
+  color: var(--text-secondary, #566486);
+  font-size: 0.8125rem;
+  overflow-wrap: anywhere;
+}
+.sectionHeading {
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+.groupTitle {
+  gap: 0.5rem;
+}
+.card,
+.groupCard,
+.movePanel,
+.capacity {
+  min-width: 0;
+  border: 1px solid var(--border-default, #e7e3de);
+  border-radius: 0.6rem;
+  background: var(--surface-default, white);
+}
+.card,
+.movePanel {
+  display: grid;
+  gap: 0.875rem;
+  padding: 1rem;
+  background: var(--surface-subtle, #f7f8fc);
+}
+.card p,
+.card ul {
+  margin-block: 0;
+}
+.description {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.capacity {
+  display: grid;
+  gap: 0.625rem;
+  padding: 1rem;
+  background: var(--surface-subtle, #f7f8fc);
+}
+.capacity .sectionHeading {
+  margin: 0;
+}
+.capacityForm {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: 0.75rem;
+}
+.capacityForm label {
+  flex: 0 1 14rem;
+  font-size: 0.875rem;
+}
+.capacity input {
+  width: 100%;
+}
+.capacity p {
+  margin: 0;
+}
+.ungroupedButton {
+  justify-self: start;
+  color: var(--status-warning-text, #85521a);
+  background: var(--status-warning-surface, #fff5e8);
+}
+.search {
+  font-size: 0.875rem;
+}
+.search input {
+  width: 100%;
+}
+.groupGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+.groupCard {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+  padding: 0.875rem;
+}
+.groupCard .sectionHeading {
+  margin: 0;
+}
+.groupCard button {
+  font-size: 0.8125rem;
+}
+.badge {
+  padding: 0.15rem 0.45rem;
+  border-radius: 0.3rem;
+  background: var(--status-warning-surface, #fff5e8);
+  color: var(--status-warning-text, #85521a);
+  font-size: 0.75rem;
+  white-space: nowrap;
+}
+.badge[data-formed="true"] {
+  background: var(--status-success-surface, #edf7f1);
+  color: var(--status-success-text, #28674d);
+}
+.members {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.375rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.members li {
+  min-width: 0;
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.3rem;
+  background: var(--surface-subtle, #f7f8fc);
+  font-size: 0.875rem;
+  overflow-wrap: anywhere;
+}
+.members li[data-inactive="true"] {
+  color: var(--text-secondary, #566486);
+}
+.members mark {
+  background: var(--status-warning-surface, #fff5e8);
+  color: var(--status-warning-text, #85521a);
+}
+.ungroupedHeading {
+  margin-block: 0.75rem;
+  padding: 0.875rem;
+  border: 1px solid var(--border-default, #e7e3de);
+  border-radius: 0.5rem;
+  background: var(--status-warning-surface, #fff5e8);
+}
+.ungroupedHeading h3 {
+  margin-bottom: 0.375rem;
+}
+.students {
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--border-default, #e7e3de);
+  border-radius: 0.5rem;
+  list-style: none;
+}
+.student {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--border-default, #e7e3de);
+}
+.student:last-child {
+  border-bottom: 0;
+}
+.student > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.student .account {
+  margin-inline-start: 0.625rem;
+  color: var(--text-secondary, #566486);
+  font-size: 0.8125rem;
+}
+.student [data-pending="true"] {
+  color: var(--status-warning-text, #85521a);
+}
+.empty {
+  grid-column: 1 / -1;
+  margin: 0;
+  padding: 1rem;
+  color: var(--text-secondary, #566486);
+}
+.movePanel .row {
+  align-items: end;
+}
+.movePanel label {
+  flex: 1 1 14rem;
+}
+.disclosure {
+  padding-block: 0.5rem;
+  border-top: 1px solid var(--border-default, #e7e3de);
+}
+.disclosure summary {
+  align-content: center;
+  min-height: 44px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+.disclosure ul {
+  display: grid;
+  gap: 0.625rem;
+  margin-bottom: 0;
+  padding-inline-start: 1.25rem;
+}
+.dialog {
+  width: min(36rem, calc(100% - 2rem));
+  max-height: calc(100dvh - 2rem);
+  padding: 1.5rem;
+  overflow: auto;
+  border: 1px solid var(--border-default, #e7e3de);
+  border-radius: 0.75rem;
+  background: var(--surface-default, white);
+  color: var(--text-primary, #10133b);
+}
+.dialog form {
+  display: grid;
+  gap: 1rem;
+}
+.dialog::backdrop {
+  background: var(--surface-scrim, rgb(0 0 0 / 35%));
+}
+.panel pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 600px) {
+  .groupGrid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .capacityForm label {
+    flex-basis: 100%;
+  }
+  .totals {
+    gap: 0.375rem 0.875rem;
+  }
+}
+@media (pointer: coarse) {
+  .panel input,
+  .panel select,
+  .panel textarea {
+    font-size: 16px;
+  }
+}
+@media (forced-colors: active) {
+  .badge,
+  .members li {
+    border: 1px solid CanvasText;
+  }
+}

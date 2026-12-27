@@ -1,0 +1,44 @@
+.guide {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+.guide h1 {
+  font-size: clamp(1.75rem, 5vw, 2.4rem);
+}
+.guide h2 {
+  margin-top: 2.5rem;
+  font-size: 1.4rem;
+}
+.guide h3 {
+  margin-top: 1.5rem;
+  font-size: 1.1rem;
+}
+.guide nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  margin: 1.5rem 0;
+}
+.guide a {
+  text-underline-offset: 0.2em;
+}
+.guide a:focus-visible {
+  outline: 3px solid currentColor;
+  outline-offset: 4px;
+}
+.guide section {
+  scroll-margin-top: 1rem;
+}
+.guide dt {
+  font-weight: 650;
+  margin-top: 1.25rem;
+}
+.guide dd {
+  margin: 0.25rem 0 0;
+}
+.guide footer {
+  margin-top: 2rem;
+}

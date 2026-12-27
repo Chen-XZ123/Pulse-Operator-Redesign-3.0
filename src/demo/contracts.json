@@ -1,0 +1,4896 @@
+[
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/returnable",
+    "status": 200,
+    "schema": "ReturnableClassSessionList",
+    "example": {
+      "class_sessions": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console",
+    "status": 200,
+    "schema": "TeachingConsoleSnapshot",
+    "example": {
+      "public": {
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "mode": "legacy",
+        "deck_id": "00000000-0000-4000-8000-000000000001",
+        "activity_kind": "exit_pulse",
+        "deck": {
+          "deck_id": "00000000-0000-4000-8000-000000000001",
+          "package": {
+            "version": 1,
+            "title": "visual-demo",
+            "slides": [],
+            "html": "visual-demo"
+          },
+          "slide_id": "visual-demo",
+          "step": 1
+        },
+        "activity_id": "00000000-0000-4000-8000-000000000001",
+        "activity": {
+          "kind": "exit_pulse",
+          "prompts": [],
+          "snapshot": {}
+        }
+      },
+      "decks": [],
+      "receipts": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console/decks",
+    "status": 201,
+    "schema": "TeachingConsoleImported",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console/control",
+    "status": 200,
+    "schema": "TeachingConsoleRevision",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/teaching-console",
+    "status": 200,
+    "schema": "TeachingConsolePublicState",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "revision": 1,
+      "mode": "legacy",
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "activity_kind": "exit_pulse",
+      "deck": {
+        "deck_id": "00000000-0000-4000-8000-000000000001",
+        "package": {
+          "version": 1,
+          "title": "visual-demo",
+          "slides": [],
+          "html": "visual-demo"
+        },
+        "slide_id": "visual-demo",
+        "step": 1
+      },
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "activity": {
+        "kind": "exit_pulse",
+        "prompts": [],
+        "snapshot": {}
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/display/class-sessions/{classSessionId}/teaching-console/receipt",
+    "status": 200,
+    "schema": "TeachingConsoleRevision",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/health/live",
+    "status": 200,
+    "schema": "Liveness",
+    "example": {
+      "status": "ok"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/health/ready",
+    "status": 200,
+    "schema": "Readiness",
+    "example": {
+      "status": "ready",
+      "checks": {
+        "postgres": "up"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/meta/version",
+    "status": 200,
+    "schema": "Version",
+    "example": {
+      "service": "classroom-tool-api",
+      "apiVersion": "v1",
+      "buildCommit": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/auth/csrf",
+    "status": 200,
+    "schema": "CsrfBootstrap",
+    "example": {
+      "csrf_token": "visual-demo",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/auth/synthetic/session",
+    "status": 201,
+    "schema": "SessionView",
+    "example": {
+      "authenticated": true,
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "issued_at": "2026-10-24T02:00:00.000Z",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/session",
+    "status": 200,
+    "schema": "SessionView",
+    "example": {
+      "authenticated": true,
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "issued_at": "2026-10-24T02:00:00.000Z",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/session",
+    "status": 204,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses",
+    "status": 200,
+    "schema": "OperatorCourseList",
+    "example": {
+      "courses": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}",
+    "status": 200,
+    "schema": "OperatorCourseDetail",
+    "example": {
+      "course": {
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "stable_course_key": "visual-demo",
+        "display_name": "visual-demo",
+        "operator_label": "Admin"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/roster",
+    "status": 200,
+    "schema": "OperatorCourseRoster",
+    "example": {
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "members": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses",
+    "status": 200,
+    "schema": "StudentCourseList",
+    "example": {
+      "courses": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/me",
+    "status": 200,
+    "schema": "StudentRosterSelfResponse",
+    "example": {
+      "course": {
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "stable_course_key": "visual-demo",
+        "display_name": "visual-demo"
+      },
+      "roster_member": {
+        "stable_roster_key": "visual-demo",
+        "display_name": "visual-demo",
+        "project_group": "visual-demo"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/realtime/projection-invalidations",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions",
+    "status": 200,
+    "schema": "ClassSessionList",
+    "example": {
+      "class_sessions": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions",
+    "status": 201,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/open-check-in",
+    "status": 200,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/launch",
+    "status": 200,
+    "schema": "LaunchPackage",
+    "example": {
+      "class_session": {
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "title": "visual-demo",
+        "state": "draft",
+        "late_entry_open": false,
+        "version": 1,
+        "projection_version": 1,
+        "synthetic": false,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+        "activated_at": "2026-10-24T02:00:00.000Z",
+        "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+        "completed_at": "2026-10-24T02:00:00.000Z"
+      },
+      "join_ticket_family_id": "00000000-0000-4000-8000-000000000001",
+      "rotating_join_token": "visual-demo",
+      "classroom_access_code": "visual-demo",
+      "short_link": "visual-demo",
+      "bucket": 1,
+      "bucket_seconds": 10,
+      "server_time": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/activate",
+    "status": 200,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/revoke-entry",
+    "status": 200,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/attendance",
+    "status": 200,
+    "schema": "AttendanceSummary",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "present": 1,
+      "late": 1,
+      "total": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/display-grants",
+    "status": 201,
+    "schema": "DisplayGrant",
+    "example": {
+      "display_grant_id": "00000000-0000-4000-8000-000000000001",
+      "display_grant": "visual-demo",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "issued_at": "2026-10-24T02:00:00.000Z",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/display-grants/{displayGrantId}",
+    "status": 200,
+    "schema": "DisplayGrantRevocation",
+    "example": {
+      "revoked": true
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/complete",
+    "status": 200,
+    "schema": "FrozenResultRevision",
+    "example": {
+      "frozen_result_revision_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "revision": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "attendance": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}",
+    "status": 200,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}",
+    "status": 200,
+    "schema": "ClassSessionDeletion",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "deleted": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/join/exchange",
+    "status": 201,
+    "schema": "JoinFlowHandle",
+    "example": {
+      "join_flow_handle": "visual-demo",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "issued_at": "2026-10-24T02:00:00.000Z",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/class-sessions/{classSessionId}/check-in",
+    "status": 200,
+    "schema": "AttendanceConfirmation",
+    "example": {
+      "attendance_id": "00000000-0000-4000-8000-000000000001",
+      "session_participant_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "status": "present",
+      "recorded_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/me",
+    "status": 200,
+    "schema": "AttendanceConfirmation",
+    "example": {
+      "attendance_id": "00000000-0000-4000-8000-000000000001",
+      "session_participant_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "status": "present",
+      "recorded_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/classroom-snapshot",
+    "status": 200,
+    "schema": "StudentClassroomSnapshot",
+    "example": {
+      "schema_version": 1,
+      "projection_scope": {
+        "course_reference": "visual-demo",
+        "session_reference": "visual-demo",
+        "projection": "class-session.v1"
+      },
+      "projection_version": 1,
+      "class_session": {
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "title": "visual-demo",
+        "state": "draft",
+        "activated_at": "2026-10-24T02:00:00.000Z",
+        "late_check_in_closes_at": "2026-10-24T02:00:00.000Z"
+      },
+      "current_activity": {
+        "activity_kind": "exit_pulse",
+        "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+        "state": "lobby",
+        "state_version": 1
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/frozen-result-revisions",
+    "status": 200,
+    "schema": "ExitPulseFrozenResultRevisionList",
+    "example": {
+      "revisions": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/survey-export-attempts",
+    "status": 200,
+    "schema": "ExitPulseExportAttemptList",
+    "example": {
+      "attempts": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/survey-export-attempts",
+    "status": 201,
+    "schema": "ExitPulseExportAttempt",
+    "example": {
+      "export_attempt_id": "00000000-0000-4000-8000-000000000001",
+      "frozen_result_revision_id": "00000000-0000-4000-8000-000000000001",
+      "format": "csv",
+      "identity_presentation": "pseudonym",
+      "identity_access_audit_id": "00000000-0000-4000-8000-000000000001",
+      "status": "pending",
+      "failure_code": "visual-demo",
+      "export_artifact_id": "00000000-0000-4000-8000-000000000001",
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/survey-export-attempts/{exportAttemptId}",
+    "status": 200,
+    "schema": "ExitPulseExportAttempt",
+    "example": {
+      "export_attempt_id": "00000000-0000-4000-8000-000000000001",
+      "frozen_result_revision_id": "00000000-0000-4000-8000-000000000001",
+      "format": "csv",
+      "identity_presentation": "pseudonym",
+      "identity_access_audit_id": "00000000-0000-4000-8000-000000000001",
+      "status": "pending",
+      "failure_code": "visual-demo",
+      "export_artifact_id": "00000000-0000-4000-8000-000000000001",
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/survey-export-artifacts/{exportArtifactId}/download-authorizations",
+    "status": 201,
+    "schema": "SurveyExportDownloadAuthorization",
+    "example": {
+      "download_grant": "visual-demo",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/survey-export-artifacts/{exportArtifactId}/download",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/operator/courses/{courseId}/survey-export-artifacts/{exportArtifactId}",
+    "status": 200,
+    "schema": "SurveyExportDeletion",
+    "example": {
+      "deleted": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}",
+    "status": 200,
+    "schema": "DisplaySessionProjection",
+    "example": {
+      "class_session": {
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "title": "visual-demo",
+        "state": "draft",
+        "late_entry_open": false,
+        "version": 1,
+        "projection_version": 1,
+        "synthetic": false,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+        "activated_at": "2026-10-24T02:00:00.000Z",
+        "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+        "completed_at": "2026-10-24T02:00:00.000Z"
+      },
+      "attendance": {
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "present": 1,
+        "late": 1,
+        "total": 1
+      },
+      "display_grant_expires_at": "2026-10-24T02:00:00.000Z",
+      "projection_scope": {
+        "course_reference": "visual-demo",
+        "session_reference": "visual-demo",
+        "projection": "class-session.v1"
+      },
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "current_activity": {
+        "activity_kind": "exit_pulse",
+        "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+        "state": "lobby",
+        "state_version": 1
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/survey-identity-reveals",
+    "status": 201,
+    "schema": "SurveyIdentityReveal",
+    "example": {
+      "audit_id": "00000000-0000-4000-8000-000000000001",
+      "target_instance_id": "00000000-0000-4000-8000-000000000001",
+      "mappings": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/surveys",
+    "status": 200,
+    "schema": "SurveyDefinitionList",
+    "example": {
+      "surveys": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/surveys",
+    "status": 201,
+    "schema": "SurveyDefinition",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "preset_kind": "learning_signal",
+      "default_participation_mode": "identified",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "questions": [],
+      "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/surveys/{surveyDefinitionId}/copy",
+    "status": 201,
+    "schema": "SurveyDefinition",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "preset_kind": "learning_signal",
+      "default_participation_mode": "identified",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "questions": [],
+      "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/surveys/{surveyDefinitionId}",
+    "status": 200,
+    "schema": "SurveyDefinition",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "preset_kind": "learning_signal",
+      "default_participation_mode": "identified",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "questions": [],
+      "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/operator/courses/{courseId}/surveys/{surveyDefinitionId}",
+    "status": 200,
+    "schema": "SurveyDefinition",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "preset_kind": "learning_signal",
+      "default_participation_mode": "identified",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "questions": [],
+      "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/operator/courses/{courseId}/surveys/{surveyDefinitionId}",
+    "status": 200,
+    "schema": "SurveyDefinition",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "preset_kind": "learning_signal",
+      "default_participation_mode": "identified",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "questions": [],
+      "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking",
+    "status": 201,
+    "schema": "SpeedNetworkingInstance",
+    "example": {
+      "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "opened_at": "2026-10-24T02:00:00.000Z",
+      "closed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking",
+    "status": 200,
+    "schema": "OperatorSpeedNetworkingSnapshot",
+    "example": {
+      "instance": {
+        "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "opened_at": "2026-10-24T02:00:00.000Z",
+        "closed_at": "2026-10-24T02:00:00.000Z"
+      },
+      "projection_version": 1,
+      "aggregate": {
+        "eligible_participant_count": 1,
+        "participating_participant_count": 1,
+        "pending_intent_count": 1,
+        "confirmed_connection_count": 1,
+        "confirmed_participant_count": 1,
+        "nonparticipant_count": 1
+      },
+      "participants": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/hand-raises",
+    "status": 200,
+    "schema": "OperatorHandRaiseQueue",
+    "example": {
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "projection_version": 1,
+      "items": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/hand-raises/{handRaiseItemId}/acknowledge",
+    "status": 200,
+    "schema": "OperatorHandRaiseItem",
+    "example": {
+      "hand_raise_item_id": "00000000-0000-4000-8000-000000000001",
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "state": "raised",
+      "version": 1,
+      "projection_version": 1,
+      "raised_at": "2026-10-24T02:00:00.000Z",
+      "acknowledged_at": "2026-10-24T02:00:00.000Z",
+      "served_at": "2026-10-24T02:00:00.000Z",
+      "withdrawn_at": "2026-10-24T02:00:00.000Z",
+      "cleared_at": "2026-10-24T02:00:00.000Z",
+      "display_name": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/hand-raises/{handRaiseItemId}/serve",
+    "status": 200,
+    "schema": "OperatorHandRaiseItem",
+    "example": {
+      "hand_raise_item_id": "00000000-0000-4000-8000-000000000001",
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "state": "raised",
+      "version": 1,
+      "projection_version": 1,
+      "raised_at": "2026-10-24T02:00:00.000Z",
+      "acknowledged_at": "2026-10-24T02:00:00.000Z",
+      "served_at": "2026-10-24T02:00:00.000Z",
+      "withdrawn_at": "2026-10-24T02:00:00.000Z",
+      "cleared_at": "2026-10-24T02:00:00.000Z",
+      "display_name": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/hand-raises/{handRaiseItemId}/clear",
+    "status": 200,
+    "schema": "OperatorHandRaiseItem",
+    "example": {
+      "hand_raise_item_id": "00000000-0000-4000-8000-000000000001",
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "state": "raised",
+      "version": 1,
+      "projection_version": 1,
+      "raised_at": "2026-10-24T02:00:00.000Z",
+      "acknowledged_at": "2026-10-24T02:00:00.000Z",
+      "served_at": "2026-10-24T02:00:00.000Z",
+      "withdrawn_at": "2026-10-24T02:00:00.000Z",
+      "cleared_at": "2026-10-24T02:00:00.000Z",
+      "display_name": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/{instanceId}/open",
+    "status": 200,
+    "schema": "SpeedNetworkingInstance",
+    "example": {
+      "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "opened_at": "2026-10-24T02:00:00.000Z",
+      "closed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/{instanceId}/close",
+    "status": 200,
+    "schema": "SpeedNetworkingInstance",
+    "example": {
+      "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "opened_at": "2026-10-24T02:00:00.000Z",
+      "closed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/{instanceId}",
+    "status": 200,
+    "schema": "OperatorSpeedNetworkingSnapshot",
+    "example": {
+      "instance": {
+        "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "opened_at": "2026-10-24T02:00:00.000Z",
+        "closed_at": "2026-10-24T02:00:00.000Z"
+      },
+      "projection_version": 1,
+      "aggregate": {
+        "eligible_participant_count": 1,
+        "participating_participant_count": 1,
+        "pending_intent_count": 1,
+        "confirmed_connection_count": 1,
+        "confirmed_participant_count": 1,
+        "nonparticipant_count": 1
+      },
+      "participants": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/live-polls",
+    "status": 201,
+    "schema": "LivePoll",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/live-polls",
+    "status": 200,
+    "schema": "StudentLiveClassroomSurvey",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/operator/courses/{courseId}/live-polls/{livePollInstanceId}/lobby",
+    "status": 200,
+    "schema": "LivePoll",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/live-polls/{livePollInstanceId}/open",
+    "status": 200,
+    "schema": "LivePoll",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/live-polls/{livePollInstanceId}/lock-due",
+    "status": 200,
+    "schema": "LivePoll",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/live-polls/{livePollInstanceId}/add-one-minute",
+    "status": 200,
+    "schema": "LivePoll",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/live-polls/{livePollInstanceId}/close",
+    "status": 200,
+    "schema": "LivePoll",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/learning-signals/{learningSignalInstanceId}/close",
+    "status": 200,
+    "schema": "LearningSignal",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "learning_signal",
+      "learning_signal_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/live-polls/{livePollInstanceId}/results",
+    "status": 200,
+    "schema": "LivePollResult",
+    "example": {
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/learning-signals/{learningSignalInstanceId}/results",
+    "status": 200,
+    "schema": "LearningSignalResult",
+    "example": {
+      "activity_kind": "learning_signal",
+      "learning_signal_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/exit-pulse",
+    "status": 201,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/exit-pulse",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/lobby",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/open",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/add-one-minute",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/lock-due",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/close",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/review",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/publish",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/exit-pulses/{exitPulseInstanceId}/results",
+    "status": 200,
+    "schema": "SurveyResult",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/display-name",
+    "status": 200,
+    "schema": "ClassSessionDisplayName",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "display_name": "visual-demo",
+      "state": "unconfirmed",
+      "version": 1
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/student/class-sessions/{classSessionId}/display-name",
+    "status": 200,
+    "schema": "ClassSessionDisplayName",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "display_name": "visual-demo",
+      "state": "unconfirmed",
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/hand-raise",
+    "status": 200,
+    "schema": "StudentHandRaiseSnapshot",
+    "example": {
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "projection_version": 1,
+      "own_item": {
+        "hand_raise_item_id": "00000000-0000-4000-8000-000000000001",
+        "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "state": "raised",
+        "version": 1,
+        "projection_version": 1,
+        "raised_at": "2026-10-24T02:00:00.000Z",
+        "acknowledged_at": "2026-10-24T02:00:00.000Z",
+        "served_at": "2026-10-24T02:00:00.000Z",
+        "withdrawn_at": "2026-10-24T02:00:00.000Z",
+        "cleared_at": "2026-10-24T02:00:00.000Z"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/class-sessions/{classSessionId}/hand-raise",
+    "status": 201,
+    "schema": "StudentHandRaiseItem",
+    "example": {
+      "hand_raise_item_id": "00000000-0000-4000-8000-000000000001",
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "state": "raised",
+      "version": 1,
+      "projection_version": 1,
+      "raised_at": "2026-10-24T02:00:00.000Z",
+      "acknowledged_at": "2026-10-24T02:00:00.000Z",
+      "served_at": "2026-10-24T02:00:00.000Z",
+      "withdrawn_at": "2026-10-24T02:00:00.000Z",
+      "cleared_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/hand-raises/{handRaiseItemId}/withdraw",
+    "status": 200,
+    "schema": "StudentHandRaiseItem",
+    "example": {
+      "hand_raise_item_id": "00000000-0000-4000-8000-000000000001",
+      "hand_raise_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "state": "raised",
+      "version": 1,
+      "projection_version": 1,
+      "raised_at": "2026-10-24T02:00:00.000Z",
+      "acknowledged_at": "2026-10-24T02:00:00.000Z",
+      "served_at": "2026-10-24T02:00:00.000Z",
+      "withdrawn_at": "2026-10-24T02:00:00.000Z",
+      "cleared_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/speed-networking",
+    "status": 200,
+    "schema": "StudentSpeedNetworkingSnapshot",
+    "example": {
+      "instance": {
+        "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "opened_at": "2026-10-24T02:00:00.000Z",
+        "closed_at": "2026-10-24T02:00:00.000Z"
+      },
+      "projection_version": 1,
+      "own_code": {
+        "pairing_code_id": "00000000-0000-4000-8000-000000000001",
+        "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+        "issued_at": "2026-10-24T02:00:00.000Z",
+        "expires_at": "2026-10-24T02:00:00.000Z",
+        "revoked_at": "2026-10-24T02:00:00.000Z",
+        "projection_version": 1,
+        "pairing_code": "visual-demo"
+      },
+      "pending": [],
+      "confirmed_partners": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/speed-networking/{instanceId}",
+    "status": 200,
+    "schema": "StudentSpeedNetworkingSnapshot",
+    "example": {
+      "instance": {
+        "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "opened_at": "2026-10-24T02:00:00.000Z",
+        "closed_at": "2026-10-24T02:00:00.000Z"
+      },
+      "projection_version": 1,
+      "own_code": {
+        "pairing_code_id": "00000000-0000-4000-8000-000000000001",
+        "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+        "issued_at": "2026-10-24T02:00:00.000Z",
+        "expires_at": "2026-10-24T02:00:00.000Z",
+        "revoked_at": "2026-10-24T02:00:00.000Z",
+        "projection_version": 1,
+        "pairing_code": "visual-demo"
+      },
+      "pending": [],
+      "confirmed_partners": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/{instanceId}/codes",
+    "status": 201,
+    "schema": "SpeedNetworkingCode",
+    "example": {
+      "pairing_code_id": "00000000-0000-4000-8000-000000000001",
+      "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+      "issued_at": "2026-10-24T02:00:00.000Z",
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "revoked_at": "2026-10-24T02:00:00.000Z",
+      "projection_version": 1,
+      "pairing_code": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/{instanceId}/codes/{pairingCodeId}/revoke",
+    "status": 200,
+    "schema": "SpeedNetworkingCodeMetadata",
+    "example": {
+      "pairing_code_id": "00000000-0000-4000-8000-000000000001",
+      "speed_networking_instance_id": "00000000-0000-4000-8000-000000000001",
+      "issued_at": "2026-10-24T02:00:00.000Z",
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "revoked_at": "2026-10-24T02:00:00.000Z",
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/{instanceId}/confirmations",
+    "status": 200,
+    "schema": "SpeedNetworkingConfirmation",
+    "example": {
+      "state": "pending",
+      "partner_display_name": "visual-demo",
+      "accepted_at": "2026-10-24T02:00:00.000Z",
+      "connected_at": "2026-10-24T02:00:00.000Z",
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/live-poll",
+    "status": 200,
+    "schema": "StudentLiveClassroomSurvey",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/live-polls/{livePollInstanceId}/submit",
+    "status": 201,
+    "schema": "LivePollReceipt",
+    "example": {
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001",
+      "attempt_id": "00000000-0000-4000-8000-000000000001",
+      "receipt": "00000000-0000-4000-8000-000000000001",
+      "submitted_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/live-polls/{livePollInstanceId}/attempts/{attemptId}/receipt",
+    "status": 200,
+    "schema": "LivePollReceipt",
+    "example": {
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001",
+      "attempt_id": "00000000-0000-4000-8000-000000000001",
+      "receipt": "00000000-0000-4000-8000-000000000001",
+      "submitted_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/learning-signals/{learningSignalInstanceId}/attempts/{attemptId}/receipt",
+    "status": 200,
+    "schema": "LearningSignalReceipt",
+    "example": {
+      "learning_signal_instance_id": "00000000-0000-4000-8000-000000000001",
+      "attempt_id": "00000000-0000-4000-8000-000000000001",
+      "receipt": "00000000-0000-4000-8000-000000000001",
+      "submitted_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/exit-pulse",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/exit-pulses/{exitPulseInstanceId}",
+    "status": 200,
+    "schema": "ExitPulse",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/exit-pulses/{exitPulseInstanceId}/submit",
+    "status": 201,
+    "schema": "SurveyReceipt",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "attempt_id": "00000000-0000-4000-8000-000000000001",
+      "receipt": "00000000-0000-4000-8000-000000000001",
+      "submitted_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/exit-pulses/{exitPulseInstanceId}/attempts/{attemptId}/receipt",
+    "status": 200,
+    "schema": "SurveyReceipt",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "attempt_id": "00000000-0000-4000-8000-000000000001",
+      "receipt": "00000000-0000-4000-8000-000000000001",
+      "submitted_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/speed-networking",
+    "status": 200,
+    "schema": "DisplaySpeedNetworkingSnapshot",
+    "example": {
+      "state": "draft",
+      "projection_version": 1,
+      "aggregate": {
+        "eligible_participant_count": 1,
+        "participating_participant_count": 1,
+        "pending_intent_count": 1,
+        "confirmed_connection_count": 1,
+        "confirmed_participant_count": 1,
+        "nonparticipant_count": 1
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/live-poll",
+    "status": 200,
+    "schema": "DisplayLivePollResult",
+    "example": {
+      "activity_kind": "live_poll",
+      "live_poll_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state_version": 1,
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/exit-pulse",
+    "status": 200,
+    "schema": "DisplaySurveyResult",
+    "example": {}
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking/teacher-a1",
+    "status": 201,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking/teacher-a1",
+    "status": 200,
+    "schema": "TeacherA1OperatorSnapshot",
+    "example": {
+      "activity": {
+        "activity_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "interaction_model": "teacher_a1_v1",
+        "state": "draft",
+        "wave": "H1",
+        "wave_position": 1,
+        "layout": {
+          "blue": {
+            "rows": 1,
+            "columns": 1
+          },
+          "orange": {
+            "rows": 1,
+            "columns": 1
+          }
+        },
+        "eligible_participant_count": 1,
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "opened_at": "2026-10-24T02:00:00.000Z",
+        "deadline_at": "2026-10-24T02:00:00.000Z",
+        "paused_at": "2026-10-24T02:00:00.000Z",
+        "extension_used_at": "2026-10-24T02:00:00.000Z",
+        "closed_at": "2026-10-24T02:00:00.000Z",
+        "correction_deadline_at": "2026-10-24T02:00:00.000Z"
+      },
+      "participants": [],
+      "seat_conflicts": []
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/configuration",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/open",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/pause",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/resume",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/advance",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/repeat",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/skip",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/add-one-minute",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/end",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/seats/reassign",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/speed-networking/teacher-a1",
+    "status": 200,
+    "schema": "TeacherA1StudentSnapshot",
+    "example": {
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "activity": {
+        "activity_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "interaction_model": "teacher_a1_v1",
+        "state": "draft",
+        "wave": "H1",
+        "wave_position": 1,
+        "layout": {
+          "blue": {
+            "rows": 1,
+            "columns": 1
+          },
+          "orange": {
+            "rows": 1,
+            "columns": 1
+          }
+        },
+        "eligible_participant_count": 1,
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "opened_at": "2026-10-24T02:00:00.000Z",
+        "deadline_at": "2026-10-24T02:00:00.000Z",
+        "paused_at": "2026-10-24T02:00:00.000Z",
+        "extension_used_at": "2026-10-24T02:00:00.000Z",
+        "closed_at": "2026-10-24T02:00:00.000Z",
+        "correction_deadline_at": "2026-10-24T02:00:00.000Z"
+      },
+      "participant": {
+        "rules_acknowledged_at": "2026-10-24T02:00:00.000Z",
+        "ready_at": "2026-10-24T02:00:00.000Z",
+        "seat": {
+          "seat_claim_id": "00000000-0000-4000-8000-000000000001",
+          "zone": "blue",
+          "row": 1,
+          "column": 1,
+          "claim_kind": "self",
+          "claimed_at": "2026-10-24T02:00:00.000Z"
+        },
+        "assignment": {
+          "mode": "directed",
+          "role": "anchor",
+          "direction": "east"
+        }
+      },
+      "encounters": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/acknowledgement",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/seat",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/encounter-sessions",
+    "status": 201,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/encounters",
+    "status": 201,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/encounters/{encounterRecordId}/correction",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/partner-suggestions",
+    "status": 200,
+    "schema": "TeacherA1PartnerSuggestionList",
+    "example": {
+      "suggestions": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/o1-partner",
+    "status": 200,
+    "schema": "TeacherA1O1PartnerResolution",
+    "example": {
+      "source": "student_choice",
+      "partner": {
+        "account_id": "00000000-0000-4000-8000-000000000001",
+        "authoritative_name": "visual-demo"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/focus-events",
+    "status": 201,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/teacher-a1/{activityId}/projection-sync",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/speed-networking/teacher-a1",
+    "status": 200,
+    "schema": "TeacherA1DisplaySnapshot",
+    "example": {
+      "state": "draft",
+      "wave": "H1",
+      "projection_version": 1,
+      "nodes": [],
+      "edges": [],
+      "aggregate": {
+        "participant_count": 1,
+        "edge_count": 1,
+        "component_count": 1,
+        "isolated_count": 1,
+        "largest_component_percentage": 1
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking/continuous",
+    "status": 201,
+    "schema": "ContinuousNetworkingActivity",
+    "example": {
+      "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking/continuous",
+    "status": 200,
+    "schema": "ContinuousNetworkingOperatorSnapshot",
+    "example": {
+      "activity": {
+        "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "started_at": "2026-10-24T02:00:00.000Z",
+        "paused_at": "2026-10-24T02:00:00.000Z",
+        "ended_at": "2026-10-24T02:00:00.000Z"
+      },
+      "aggregate": {
+        "participant_count": 1,
+        "encounter_count": 1,
+        "connection_count": 1
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/continuous/{activityId}/start",
+    "status": 200,
+    "schema": "ContinuousNetworkingActivity",
+    "example": {
+      "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/continuous/{activityId}/pause",
+    "status": 200,
+    "schema": "ContinuousNetworkingActivity",
+    "example": {
+      "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/continuous/{activityId}/resume",
+    "status": 200,
+    "schema": "ContinuousNetworkingActivity",
+    "example": {
+      "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/continuous/{activityId}/end",
+    "status": 200,
+    "schema": "ContinuousNetworkingActivity",
+    "example": {
+      "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/speed-networking/continuous",
+    "status": 200,
+    "schema": "ContinuousNetworkingStudentSnapshot",
+    "example": {
+      "activity": {
+        "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "started_at": "2026-10-24T02:00:00.000Z",
+        "paused_at": "2026-10-24T02:00:00.000Z",
+        "ended_at": "2026-10-24T02:00:00.000Z"
+      },
+      "participant": {
+        "node_id": "00000000-0000-4000-8000-000000000001",
+        "acknowledged_at": "2026-10-24T02:00:00.000Z"
+      },
+      "encounters": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/continuous/{activityId}/acknowledgement",
+    "status": 200,
+    "schema": "ContinuousNetworkingAcknowledgement",
+    "example": {
+      "continuous_networking_participant_id": "00000000-0000-4000-8000-000000000001",
+      "node_id": "00000000-0000-4000-8000-000000000001",
+      "continuous_networking_activity_id": "00000000-0000-4000-8000-000000000001",
+      "activity_version": 1,
+      "projection_version": 1,
+      "acknowledged_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/continuous/{activityId}/encounters",
+    "status": 201,
+    "schema": "ContinuousNetworkingEncounter",
+    "example": {
+      "continuous_networking_encounter_id": "00000000-0000-4000-8000-000000000001",
+      "client_encounter_reference": "00000000-0000-4000-8000-000000000001",
+      "partner_full_name": "visual-demo",
+      "home_place": "visual-demo",
+      "non_academic_interest": "visual-demo",
+      "learning_goal": "visual-demo",
+      "revision": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "state": "waiting",
+      "activity_version": 1,
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/student/speed-networking/continuous/{activityId}/encounters/{encounterId}",
+    "status": 200,
+    "schema": "ContinuousNetworkingEncounter",
+    "example": {
+      "continuous_networking_encounter_id": "00000000-0000-4000-8000-000000000001",
+      "client_encounter_reference": "00000000-0000-4000-8000-000000000001",
+      "partner_full_name": "visual-demo",
+      "home_place": "visual-demo",
+      "non_academic_interest": "visual-demo",
+      "learning_goal": "visual-demo",
+      "revision": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "state": "waiting",
+      "activity_version": 1,
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/speed-networking/continuous",
+    "status": 200,
+    "schema": "ContinuousNetworkingDisplaySnapshot",
+    "example": {
+      "state": "draft",
+      "activity_version": 1,
+      "projection_version": 1,
+      "nodes": [],
+      "edges": [],
+      "aggregate": {
+        "participant_count": 1,
+        "connection_count": 1
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/teacher-a1/{activityId}/retire",
+    "status": 200,
+    "schema": "TeacherA1Retirement",
+    "example": {
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "retired_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking/profile-graph",
+    "status": 201,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/speed-networking/profile-graph",
+    "status": 200,
+    "schema": "ProfileGraphOperatorSnapshot",
+    "example": {
+      "activity": {
+        "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "interaction_model": "profile_graph_v1",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "server_time": "2026-10-24T02:00:00.000Z",
+        "profile_closes_at": "2026-10-24T02:00:00.000Z",
+        "profile_remaining_ms": "visual-demo",
+        "profile_extended": false,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "started_at": "2026-10-24T02:00:00.000Z",
+        "paused_at": "2026-10-24T02:00:00.000Z",
+        "ended_at": "2026-10-24T02:00:00.000Z",
+        "round_number": 1,
+        "manual_start": false
+      },
+      "aggregate": {
+        "checked_in_count": 1,
+        "profile_count": 1,
+        "pending_invitation_count": 1,
+        "connection_count": 1
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/open-profile",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/add-one-minute",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/pause",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/resume",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/end",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/class-sessions/{classSessionId}/speed-networking/profile-graph",
+    "status": 200,
+    "schema": "ProfileGraphStudentSnapshot",
+    "example": {
+      "activity": {
+        "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+        "class_session_id": "00000000-0000-4000-8000-000000000001",
+        "course_id": "00000000-0000-4000-8000-000000000001",
+        "interaction_model": "profile_graph_v1",
+        "state": "draft",
+        "version": 1,
+        "projection_version": 1,
+        "server_time": "2026-10-24T02:00:00.000Z",
+        "profile_closes_at": "2026-10-24T02:00:00.000Z",
+        "profile_remaining_ms": "visual-demo",
+        "profile_extended": false,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "started_at": "2026-10-24T02:00:00.000Z",
+        "paused_at": "2026-10-24T02:00:00.000Z",
+        "ended_at": "2026-10-24T02:00:00.000Z",
+        "round_number": 1,
+        "manual_start": false
+      },
+      "profile": {
+        "profile_id": "00000000-0000-4000-8000-000000000001",
+        "node_id": "00000000-0000-4000-8000-000000000001",
+        "real_name": "visual-demo",
+        "gender": "not_disclosed",
+        "province": "guangdong",
+        "locality": "visual-demo",
+        "non_academic_interest": "visual-demo",
+        "learning_goal": "visual-demo",
+        "revision": 1,
+        "joined_at": "2026-10-24T02:00:00.000Z",
+        "updated_at": "2026-10-24T02:00:00.000Z",
+        "frozen_at": "2026-10-24T02:00:00.000Z"
+      },
+      "profiles": [],
+      "sent_poke_node_ids": [],
+      "received_pokes": [],
+      "outgoing_invitation": {
+        "invitation_id": "00000000-0000-4000-8000-000000000001",
+        "counterpart_node_id": "00000000-0000-4000-8000-000000000001",
+        "counterpart_name": "visual-demo",
+        "direction": "outgoing",
+        "attempt": 1,
+        "status": "pending",
+        "version": 1,
+        "created_at": "2026-10-24T02:00:00.000Z",
+        "decided_at": "2026-10-24T02:00:00.000Z",
+        "observation": {
+          "real_name": "visual-demo",
+          "province": "guangdong",
+          "gender": "not_disclosed",
+          "locality": "visual-demo",
+          "non_academic_interest": "visual-demo",
+          "learning_goal": "visual-demo"
+        }
+      },
+      "incoming_invitations": [],
+      "invitation_history": [],
+      "connections": [],
+      "aggregate": {
+        "profile_count": 1,
+        "connection_count": 1
+      }
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/student/speed-networking/profile-graph/{activityId}/profile",
+    "status": 200,
+    "schema": "ProfileGraphProfile",
+    "example": {
+      "profile_id": "00000000-0000-4000-8000-000000000001",
+      "node_id": "00000000-0000-4000-8000-000000000001",
+      "real_name": "visual-demo",
+      "gender": "not_disclosed",
+      "province": "guangdong",
+      "locality": "visual-demo",
+      "non_academic_interest": "visual-demo",
+      "learning_goal": "visual-demo",
+      "revision": 1,
+      "joined_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "frozen_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/profile-graph/{activityId}/pokes",
+    "status": 201,
+    "schema": "ProfileGraphPoke",
+    "example": {
+      "poke_id": "00000000-0000-4000-8000-000000000001",
+      "target_node_id": "00000000-0000-4000-8000-000000000001",
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/profile-graph/{activityId}/invitations",
+    "status": 201,
+    "schema": "ProfileGraphInvitation",
+    "example": {
+      "invitation_id": "00000000-0000-4000-8000-000000000001",
+      "counterpart_node_id": "00000000-0000-4000-8000-000000000001",
+      "counterpart_name": "visual-demo",
+      "direction": "outgoing",
+      "attempt": 1,
+      "status": "pending",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "decided_at": "2026-10-24T02:00:00.000Z",
+      "observation": {
+        "real_name": "visual-demo",
+        "province": "guangdong",
+        "gender": "not_disclosed",
+        "locality": "visual-demo",
+        "non_academic_interest": "visual-demo",
+        "learning_goal": "visual-demo"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/speed-networking/profile-graph/{activityId}/invitations/{invitationId}/decision",
+    "status": 200,
+    "schema": "ProfileGraphInvitation",
+    "example": {
+      "invitation_id": "00000000-0000-4000-8000-000000000001",
+      "counterpart_node_id": "00000000-0000-4000-8000-000000000001",
+      "counterpart_name": "visual-demo",
+      "direction": "outgoing",
+      "attempt": 1,
+      "status": "pending",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "decided_at": "2026-10-24T02:00:00.000Z",
+      "observation": {
+        "real_name": "visual-demo",
+        "province": "guangdong",
+        "gender": "not_disclosed",
+        "locality": "visual-demo",
+        "non_academic_interest": "visual-demo",
+        "learning_goal": "visual-demo"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/speed-networking/profile-graph",
+    "status": 200,
+    "schema": "ProfileGraphDisplaySnapshot",
+    "example": {
+      "state": "draft",
+      "activity_version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "nodes": [],
+      "edges": [],
+      "aggregate": {
+        "profile_count": 1,
+        "connection_count": 1
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/auth/method",
+    "status": 200,
+    "schema": "AuthenticationMethod",
+    "example": {
+      "method": "password"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/auth/password/csrf",
+    "status": 200,
+    "schema": "CsrfBootstrap",
+    "example": {
+      "csrf_token": "visual-demo",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/auth/password/session",
+    "status": 201,
+    "schema": "PasswordSessionResult",
+    "example": {
+      "password_change_required": true,
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/auth/password/change",
+    "status": 200,
+    "schema": "PasswordChangeStatus",
+    "example": {
+      "password_change_required": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/auth/password/change",
+    "status": 204,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/auth/password",
+    "status": 204,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/members",
+    "status": 200,
+    "schema": "ManagedMemberList",
+    "example": {
+      "members": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/members",
+    "status": 201,
+    "schema": "ManagedRosterMember",
+    "example": {
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "major": "visual-demo",
+      "project_group": "visual-demo",
+      "education_level": "visual-demo",
+      "version": 1,
+      "state": "active",
+      "activation_status": "not_activated",
+      "last_login_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/member-audit",
+    "status": 200,
+    "schema": "MemberAuditList",
+    "example": {
+      "entries": []
+    }
+  },
+  {
+    "method": "PATCH",
+    "path": "/v1/operator/courses/{courseId}/members/{rosterMemberId}",
+    "status": 200,
+    "schema": "ManagedRosterMember",
+    "example": {
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "major": "visual-demo",
+      "project_group": "visual-demo",
+      "education_level": "visual-demo",
+      "version": 1,
+      "state": "active",
+      "activation_status": "not_activated",
+      "last_login_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/members/{rosterMemberId}/state",
+    "status": 200,
+    "schema": "ManagedRosterMember",
+    "example": {
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "major": "visual-demo",
+      "project_group": "visual-demo",
+      "education_level": "visual-demo",
+      "version": 1,
+      "state": "active",
+      "activation_status": "not_activated",
+      "last_login_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/members/{rosterMemberId}/reset-password",
+    "status": 200,
+    "schema": "ManagedRosterMember",
+    "example": {
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "major": "visual-demo",
+      "project_group": "visual-demo",
+      "education_level": "visual-demo",
+      "version": 1,
+      "state": "active",
+      "activation_status": "not_activated",
+      "last_login_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/roster-reports",
+    "status": 200,
+    "schema": "RosterReportList",
+    "example": {
+      "reports": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/roster-reports/{reportId}/query",
+    "status": 200,
+    "schema": "RosterReportPage",
+    "example": {
+      "report_id": "00000000-0000-4000-8000-000000000001",
+      "frozen_at": "2026-10-24T02:00:00.000Z",
+      "columns": [],
+      "rows": [],
+      "total_rows": 1,
+      "offset": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/roster-reports/{reportId}/export-attempts",
+    "status": 200,
+    "schema": "RosterReportExportList",
+    "example": {
+      "attempts": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/roster-reports/{reportId}/export-attempts",
+    "status": 202,
+    "schema": "RosterReportExportAttempt",
+    "example": {
+      "export_attempt_id": "00000000-0000-4000-8000-000000000001",
+      "frozen_result_revision_id": "00000000-0000-4000-8000-000000000001",
+      "format": "csv",
+      "identity_presentation": "pseudonym",
+      "identity_access_audit_id": "00000000-0000-4000-8000-000000000001",
+      "status": "pending",
+      "failure_code": "visual-demo",
+      "export_artifact_id": "00000000-0000-4000-8000-000000000001",
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "report_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/members/export",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/project-groups/import",
+    "status": 200,
+    "schema": "ProjectGroupImportResult",
+    "example": {
+      "updated": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/teaching-groups",
+    "status": 200,
+    "schema": "TeachingGroupList",
+    "example": {
+      "teaching_groups": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/anonymous/scopes/{scopeId}",
+    "status": 200,
+    "schema": "AnonymousScope",
+    "example": {
+      "scope_id": "00000000-0000-4000-8000-000000000001",
+      "key_id": "00000000-0000-4000-8000-000000000001",
+      "capability_epoch": "00000000-0000-4000-8000-000000000001",
+      "configuration_digest": "visual-demo",
+      "public_key_pem": "visual-demo",
+      "purpose": "survey-response-v1",
+      "state": "ready",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "configuration": {
+        "title": "visual-demo",
+        "questions": []
+      },
+      "recovery_mode": "legacy"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/anonymous/scopes/{scopeId}/issued-replay",
+    "status": 200,
+    "schema": "AnonymousIssuedClaim",
+    "example": {
+      "status": "issued",
+      "blind_signature": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/anonymous/scopes/{scopeId}/answer/read",
+    "status": 200,
+    "schema": "AnonymousAnswerRead",
+    "example": {
+      "status": "ok",
+      "state": "ready",
+      "version": 1,
+      "answers": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/anonymous/scopes/{scopeId}/answer",
+    "status": 200,
+    "schema": "AnonymousContentReceipt",
+    "example": {
+      "status": "ok",
+      "version": 1,
+      "replayed": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/anonymous-scopes/{scopeId}/claims",
+    "status": 200,
+    "schema": "AnonymousIssuedClaim",
+    "example": {
+      "status": "issued",
+      "blind_signature": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/anonymous-scopes/{scopeId}/claims/resume",
+    "status": 200,
+    "schema": "AnonymousIssuedClaim",
+    "example": {
+      "status": "issued",
+      "blind_signature": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/anonymous-surveys/{scopeId}/exports/{format}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/close-check-in",
+    "status": 200,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/reopen-check-in",
+    "status": 200,
+    "schema": "ClassSessionView",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "state": "draft",
+      "late_entry_open": false,
+      "version": 1,
+      "projection_version": 1,
+      "synthetic": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "check_in_opened_at": "2026-10-24T02:00:00.000Z",
+      "activated_at": "2026-10-24T02:00:00.000Z",
+      "late_check_in_closes_at": "2026-10-24T02:00:00.000Z",
+      "completed_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/display/device-session",
+    "status": 200,
+    "schema": "DisplayDeviceSession",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "grant": "visual-demo",
+      "course_reference": "visual-demo",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/device-session",
+    "status": 200,
+    "schema": "DisplayDeviceSession",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "grant": "visual-demo",
+      "course_reference": "visual-demo",
+      "expires_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/display/device-session",
+    "status": 204,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/start-exchange",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/restart",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/survey-walls/{activityId}/control",
+    "status": 200,
+    "schema": "",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/survey-activities/{activityId}/teacher-control",
+    "status": 200,
+    "schema": "",
+    "example": {
+      "exit_pulse_instance_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "state": "lobby",
+      "participation_mode": "identified",
+      "result_visibility": "operator",
+      "review_decision": "keep_private",
+      "reviewed_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "opens_at": "2026-10-24T02:00:00.000Z",
+      "closes_at": "2026-10-24T02:00:00.000Z",
+      "version": 1,
+      "configuration_version": "visual-demo",
+      "result_version": 1,
+      "projection_version": 1,
+      "projection_status": "idle",
+      "survey": {}
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/speed-networking/profile-graph/{activityId}/teacher-control",
+    "status": 200,
+    "schema": "ProfileGraphActivity",
+    "example": {
+      "profile_graph_activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "interaction_model": "profile_graph_v1",
+      "state": "draft",
+      "version": 1,
+      "projection_version": 1,
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "profile_closes_at": "2026-10-24T02:00:00.000Z",
+      "profile_remaining_ms": "visual-demo",
+      "profile_extended": false,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "started_at": "2026-10-24T02:00:00.000Z",
+      "paused_at": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "round_number": 1,
+      "manual_start": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/surveys/archived",
+    "status": 200,
+    "schema": "SurveyDefinitionList",
+    "example": {
+      "surveys": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/surveys/{surveyDefinitionId}/archive",
+    "status": 200,
+    "schema": "SurveyDefinition",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "preset_kind": "learning_signal",
+      "default_participation_mode": "identified",
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "updated_at": "2026-10-24T02:00:00.000Z",
+      "questions": [],
+      "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/archived",
+    "status": 200,
+    "schema": "ClassSessionList",
+    "example": {
+      "class_sessions": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/archive",
+    "status": 200,
+    "schema": "LibraryArchiveClassSessionResult",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "archived_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/preparation",
+    "status": 200,
+    "schema": "ClassroomPreparation",
+    "example": {
+      "initialized": false,
+      "revision": 1,
+      "confirmed_revision": 1,
+      "confirmed_at": "2026-10-24T02:00:00.000Z",
+      "items": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/preparation",
+    "status": 200,
+    "schema": "PreparationChanged",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console/notes",
+    "status": 200,
+    "schema": "TeachingConsoleRevision",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/preparation/materialize",
+    "status": 200,
+    "schema": "PreparationMaterialized",
+    "example": {
+      "preparation_item_id": "00000000-0000-4000-8000-000000000001",
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "activity_kind": "exit_pulse"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console/resource-import",
+    "status": 201,
+    "schema": "TeachingConsoleResourceImported",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "slides": 1,
+      "assets": 1,
+      "source_files": 1,
+      "replaced_navigation_scripts": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console/decks/{deckId}/assets/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/teaching-console/decks/{deckId}/assets/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/teaching-console/media",
+    "status": 200,
+    "schema": "TeachingConsoleRevision",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/survey-drafts",
+    "status": 200,
+    "schema": "SurveyDraftList",
+    "example": {
+      "drafts": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/survey-drafts/{draftId}",
+    "status": 200,
+    "schema": "SurveyDraft",
+    "example": {
+      "draft_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1,
+      "content": {
+        "title": "visual-demo",
+        "teaching_group_id": "00000000-0000-4000-8000-000000000001",
+        "default_participation_mode": "identified",
+        "questions": []
+      },
+      "source_definition_id": "00000000-0000-4000-8000-000000000001",
+      "source_version": "visual-demo",
+      "state": "draft",
+      "updated_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/decks",
+    "status": 200,
+    "schema": "CourseDeckList",
+    "example": {
+      "decks": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/decks",
+    "status": 200,
+    "schema": "CourseDeckSummary",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "version_id": "00000000-0000-4000-8000-000000000001",
+      "archived": false,
+      "missing_summary_slides": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}",
+    "status": 200,
+    "schema": "CourseDeckDetail",
+    "example": {
+      "deck": {
+        "deck_id": "00000000-0000-4000-8000-000000000001",
+        "version_id": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "package": {
+          "version": 1,
+          "title": "visual-demo",
+          "slides": [],
+          "html": "visual-demo"
+        },
+        "pages": []
+      },
+      "notes": {},
+      "archived": false
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}",
+    "status": 200,
+    "schema": "CourseDeckDeleted",
+    "example": {
+      "deleted": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}/versions",
+    "status": 200,
+    "schema": "CourseDeckSummary",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "version_id": "00000000-0000-4000-8000-000000000001",
+      "archived": false,
+      "missing_summary_slides": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}/archive",
+    "status": 200,
+    "schema": "CourseDeckSummary",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "version_id": "00000000-0000-4000-8000-000000000001",
+      "archived": false,
+      "missing_summary_slides": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}/content",
+    "status": 200,
+    "schema": "CourseDeckSummary",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "version_id": "00000000-0000-4000-8000-000000000001",
+      "archived": false,
+      "missing_summary_slides": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/deck",
+    "status": 200,
+    "schema": "",
+    "example": {
+      "deck": {
+        "deck_id": "00000000-0000-4000-8000-000000000001",
+        "version_id": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "package": {
+          "version": 1,
+          "title": "visual-demo",
+          "slides": [],
+          "html": "visual-demo"
+        },
+        "pages": []
+      },
+      "notes": {},
+      "archived": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/deck",
+    "status": 200,
+    "schema": "ClassDeckBound",
+    "example": {
+      "version": 1,
+      "deck_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/learning",
+    "status": 200,
+    "schema": "StudentLearningSnapshot",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "state": "active",
+      "deck": {
+        "deck_id": "00000000-0000-4000-8000-000000000001",
+        "version_id": "00000000-0000-4000-8000-000000000001",
+        "revision": 1,
+        "package": {
+          "version": 1,
+          "title": "visual-demo",
+          "slides": [],
+          "html": "visual-demo"
+        },
+        "pages": []
+      },
+      "teacher_position": {
+        "slide_id": "visual-demo",
+        "step": 1
+      },
+      "learning": {
+        "bookmarked": false,
+        "revision": 1,
+        "slide_id": "visual-demo",
+        "saved_version_id": "00000000-0000-4000-8000-000000000001",
+        "updated": false
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/learning",
+    "status": 200,
+    "schema": "StudentLearningSaved",
+    "example": {
+      "revision": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/learning-history",
+    "status": 200,
+    "schema": "StudentLearningHistory",
+    "example": {
+      "classes": [],
+      "answers": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}/versions/{versionId}/assets/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/decks/{deckId}/versions/{versionId}/assets/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/discussion",
+    "status": 200,
+    "schema": "DiscussionSnapshot",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "projection_version": 1,
+      "state": "open",
+      "messages": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/discussion/messages",
+    "status": 200,
+    "schema": "DiscussionReceipt",
+    "example": {
+      "message_id": "00000000-0000-4000-8000-000000000001",
+      "deleted": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/discussion",
+    "status": 200,
+    "schema": "DiscussionSnapshot",
+    "example": {
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "projection_version": 1,
+      "state": "open",
+      "messages": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/discussion/messages",
+    "status": 200,
+    "schema": "DiscussionReceipt",
+    "example": {
+      "message_id": "00000000-0000-4000-8000-000000000001",
+      "deleted": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/discussion/switch",
+    "status": 200,
+    "schema": "DiscussionChanged",
+    "example": {
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "DELETE",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/discussion/messages/{messageId}",
+    "status": 200,
+    "schema": "DiscussionChanged",
+    "example": {
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/session/write-context",
+    "status": 200,
+    "schema": "SessionWriteContext",
+    "example": {
+      "session": {
+        "authenticated": true,
+        "account_id": "00000000-0000-4000-8000-000000000001",
+        "issued_at": "2026-10-24T02:00:00.000Z",
+        "expires_at": "2026-10-24T02:00:00.000Z"
+      },
+      "csrf_token": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/auth/password/change/write-context",
+    "status": 200,
+    "schema": "",
+    "example": {
+      "csrf_token": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes/preview",
+    "status": 200,
+    "schema": "QuizPreview",
+    "example": {
+      "definition": {
+        "format": "learning-check-markdown",
+        "formatVersion": 1,
+        "examId": "visual-demo",
+        "title": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "instructions": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "totalPoints": 1,
+        "questions": []
+      },
+      "digest": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes",
+    "status": 201,
+    "schema": "QuizCommandReceipt",
+    "example": {
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes",
+    "status": 200,
+    "schema": "QuizList",
+    "example": {
+      "quizzes": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}",
+    "status": 200,
+    "schema": "QuizTeacherSnapshot",
+    "example": {
+      "instance_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "title": {
+        "en": "visual-demo",
+        "zh-CN": "visual-demo"
+      },
+      "question_count": 1,
+      "total_points": 1,
+      "state": "ready",
+      "version": 1,
+      "opened_at": "2026-10-24T02:00:00.000Z",
+      "deadline": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "definition": {
+        "format": "learning-check-markdown",
+        "formatVersion": 1,
+        "examId": "visual-demo",
+        "title": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "instructions": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "totalPoints": 1,
+        "questions": []
+      },
+      "timing": {
+        "totalSeconds": 30,
+        "questionSeconds": {}
+      },
+      "attempts": [],
+      "display_revision": 1,
+      "focused_question_id": "visual-demo",
+      "non_participants": [],
+      "library_id": "00000000-0000-4000-8000-000000000001",
+      "library_revision": "visual-demo",
+      "timing_overrides": {},
+      "review_required": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/quizzes",
+    "status": 200,
+    "schema": "QuizList",
+    "example": {
+      "quizzes": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}",
+    "status": 200,
+    "schema": "QuizStudentSnapshot",
+    "example": {
+      "instance_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "title": {
+        "en": "visual-demo",
+        "zh-CN": "visual-demo"
+      },
+      "question_count": 1,
+      "total_points": 1,
+      "state": "ready",
+      "version": 1,
+      "opened_at": "2026-10-24T02:00:00.000Z",
+      "deadline": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "instructions": {
+        "en": "visual-demo",
+        "zh-CN": "visual-demo"
+      },
+      "attempt": {
+        "attempt_id": "00000000-0000-4000-8000-000000000001",
+        "state": "running",
+        "version": 1,
+        "editor_epoch": 1,
+        "can_edit": false,
+        "position": 1,
+        "locked_count": 1,
+        "submitted_at": "2026-10-24T02:00:00.000Z",
+        "submit_reason": "visual-demo",
+        "receipt": "00000000-0000-4000-8000-000000000001"
+      },
+      "current": {
+        "question_id": "visual-demo",
+        "type": "single_choice",
+        "max_points": 1,
+        "body": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "options": [],
+        "response_limits": {
+          "en": 1,
+          "zh-CN": 1
+        },
+        "max_selections": 1,
+        "position": 1,
+        "started_at": "visual-demo",
+        "deadline": "visual-demo",
+        "saved_answer": "visual-demo",
+        "saved_version": 1
+      },
+      "answers": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}/control",
+    "status": 200,
+    "schema": "QuizCommandReceipt",
+    "example": {
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}/grade",
+    "status": 200,
+    "schema": "QuizGradeReceipt",
+    "example": {
+      "grading_version": 1,
+      "score": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}/enter",
+    "status": 200,
+    "schema": "QuizCommandReceipt",
+    "example": {
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}/write",
+    "status": 200,
+    "schema": "QuizCommandReceipt",
+    "example": {
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/display/class-sessions/{classSessionId}/quizzes/{instanceId}",
+    "status": 200,
+    "schema": "QuizDisplaySnapshot",
+    "example": {
+      "instance_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "title": {
+        "en": "visual-demo",
+        "zh-CN": "visual-demo"
+      },
+      "question_count": 1,
+      "total_points": 1,
+      "state": "ready",
+      "version": 1,
+      "opened_at": "2026-10-24T02:00:00.000Z",
+      "deadline": "2026-10-24T02:00:00.000Z",
+      "ended_at": "2026-10-24T02:00:00.000Z",
+      "published_at": "2026-10-24T02:00:00.000Z",
+      "server_time": "2026-10-24T02:00:00.000Z",
+      "started_count": 1,
+      "submitted_count": 1,
+      "display_revision": 1,
+      "focused_question_id": "visual-demo",
+      "questions": [],
+      "results": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/profile",
+    "status": 200,
+    "schema": "StudentProfile",
+    "example": {
+      "display_name": "visual-demo",
+      "version": 1,
+      "login_id": "visual-demo",
+      "attendance": []
+    }
+  },
+  {
+    "method": "PUT",
+    "path": "/v1/student/profile/nickname",
+    "status": 200,
+    "schema": "StudentNickname",
+    "example": {
+      "display_name": "visual-demo",
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/cover",
+    "status": 200,
+    "schema": "StudentDeckCover",
+    "example": {
+      "deck": {
+        "deck_id": "00000000-0000-4000-8000-000000000001",
+        "version_id": "00000000-0000-4000-8000-000000000001",
+        "package": {
+          "version": 1,
+          "title": "visual-demo",
+          "slides": [],
+          "html": "visual-demo"
+        }
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/quiz-library",
+    "status": 200,
+    "schema": "QuizLibraryList",
+    "example": {
+      "quizzes": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/quiz-library",
+    "status": 201,
+    "schema": "QuizLibraryPublished",
+    "example": {
+      "library_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/quiz-library/preview",
+    "status": 200,
+    "schema": "QuizPreview",
+    "example": {
+      "definition": {
+        "format": "learning-check-markdown",
+        "formatVersion": 1,
+        "examId": "visual-demo",
+        "title": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "instructions": {
+          "en": "visual-demo",
+          "zh-CN": "visual-demo"
+        },
+        "totalPoints": 1,
+        "questions": []
+      },
+      "digest": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/quiz-library/{libraryId}/versions",
+    "status": 201,
+    "schema": "QuizLibraryPublished",
+    "example": {
+      "library_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes/from-library",
+    "status": 201,
+    "schema": "QuizCommandReceipt",
+    "example": {
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/quizzes/{instanceId}/timing",
+    "status": 200,
+    "schema": "QuizCommandReceipt",
+    "example": {
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/anonymous-scopes/{scopeId}/account-capability",
+    "status": 200,
+    "schema": "ManagedAnonymousCapability",
+    "example": {
+      "format": 1,
+      "scope_id": "00000000-0000-4000-8000-000000000001",
+      "key_id": "00000000-0000-4000-8000-000000000001",
+      "capability_epoch": "00000000-0000-4000-8000-000000000001",
+      "configuration_digest": "visual-demo",
+      "prepared_message": "visual-demo",
+      "signature": "visual-demo",
+      "managed": true,
+      "claim_started": true
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/deck-upload-receipts/{kind}/{key}",
+    "status": 200,
+    "schema": "CourseDeckUploadReceipt",
+    "example": {
+      "completed": false,
+      "deck_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/class-sessions/{classSessionId}/surveys",
+    "status": 200,
+    "schema": "StudentClassroomSurveys",
+    "example": {
+      "exit_pulses": [],
+      "live_polls": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/me",
+    "status": 200,
+    "schema": "LongTermNetworkingMe",
+    "example": {
+      "activity": {
+        "state": "closed",
+        "version": 1
+      },
+      "eligibility": {
+        "eligible": false,
+        "identityConflict": false,
+        "identity": {
+          "realName": "visual-demo",
+          "studentNumber": "visual-demo"
+        }
+      },
+      "profile": {
+        "accountId": "00000000-0000-4000-8000-000000000001",
+        "realName": "visual-demo",
+        "studentNumber": "visual-demo",
+        "interests": [],
+        "introduction": "visual-demo",
+        "version": 1,
+        "wechatVersion": 1,
+        "wechat": "visual-demo",
+        "participating": false
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/search",
+    "status": 200,
+    "schema": "LongTermNetworkingSearchPage",
+    "example": {
+      "items": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/profiles/{accountId}",
+    "status": 200,
+    "schema": "LongTermNetworkingProfileDetail",
+    "example": {
+      "accountId": "00000000-0000-4000-8000-000000000001",
+      "realName": "visual-demo",
+      "studentNumber": "visual-demo",
+      "interests": [],
+      "introduction": "visual-demo",
+      "cooldownUntil": "2026-10-24T02:00:00.000Z",
+      "pendingInvitationId": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/connections",
+    "status": 200,
+    "schema": "LongTermNetworkingConnectionPage",
+    "example": {
+      "items": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/invitations",
+    "status": 200,
+    "schema": "LongTermNetworkingInvitationPage",
+    "example": {
+      "items": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/notices",
+    "status": 200,
+    "schema": "LongTermNetworkingNoticePage",
+    "example": {
+      "items": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/long-term-networking/commands",
+    "status": 200,
+    "schema": "LongTermNetworkingReceipt",
+    "example": {
+      "op": "profile",
+      "id": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/after-class-discussion",
+    "status": 200,
+    "schema": "AfterClassDiscussionActivityReceipt",
+    "example": {
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions",
+    "status": 200,
+    "schema": "AfterClassDiscussionActivityPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/moderator/after-class-discussions",
+    "status": 200,
+    "schema": "AfterClassDiscussionAssignedActivityPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}",
+    "status": 200,
+    "schema": "AfterClassDiscussionSnapshot",
+    "example": {
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "open": false,
+      "version": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "capabilities": {
+        "can_post": false,
+        "can_moderate": false,
+        "can_view_identity": false,
+        "can_manage": false,
+        "can_accept_as_teacher": false,
+        "supports_material_references": false
+      },
+      "default_identity_mode": "real"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/questions",
+    "status": 200,
+    "schema": "AfterClassDiscussionContentPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/threads/{threadId}",
+    "status": 200,
+    "schema": "AfterClassDiscussionThreadContentPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/contents",
+    "status": 200,
+    "schema": "AfterClassDiscussionContentReceipt",
+    "example": {
+      "content_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/contents/{contentId}/edit",
+    "status": 200,
+    "schema": "AfterClassDiscussionContentReceipt",
+    "example": {
+      "content_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/contents/{contentId}/withdraw",
+    "status": 200,
+    "schema": "AfterClassDiscussionContentReceipt",
+    "example": {
+      "content_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/questions/{threadId}/accept",
+    "status": 200,
+    "schema": "AfterClassDiscussionContentReceipt",
+    "example": {
+      "content_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/state",
+    "status": 200,
+    "schema": "AfterClassDiscussionActivityReceipt",
+    "example": {
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/grants",
+    "status": 200,
+    "schema": "AfterClassDiscussionGrantPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/grants",
+    "status": 200,
+    "schema": "AfterClassDiscussionGrantReceipt",
+    "example": {
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "active": false,
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/moderation/contents",
+    "status": 200,
+    "schema": "AfterClassDiscussionModerationContentPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/moderation/contents/{contentId}",
+    "status": 200,
+    "schema": "AfterClassDiscussionContentReceipt",
+    "example": {
+      "content_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/moderation/contents/{contentId}/identity",
+    "status": 200,
+    "schema": "AfterClassDiscussionIdentity",
+    "example": {
+      "content_id": "00000000-0000-4000-8000-000000000001",
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "publication_identity": [],
+      "current_identity": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/moderation/contents/{contentId}/revisions",
+    "status": 200,
+    "schema": "AfterClassDiscussionRevisionPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/moderation/audit",
+    "status": 200,
+    "schema": "AfterClassDiscussionAuditPage",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/preparation-imports",
+    "status": 201,
+    "schema": "PreparationImportJob",
+    "example": {
+      "job_id": "00000000-0000-4000-8000-000000000001",
+      "state": "uploading",
+      "expired": false,
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "selection": {
+        "items": []
+      },
+      "items": [],
+      "protocol_version": 1,
+      "fingerprint_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/preparation-imports/{jobId}",
+    "status": 200,
+    "schema": "PreparationImportJob",
+    "example": {
+      "job_id": "00000000-0000-4000-8000-000000000001",
+      "state": "uploading",
+      "expired": false,
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "selection": {
+        "items": []
+      },
+      "items": [],
+      "protocol_version": 1,
+      "fingerprint_version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/preparation-imports/{jobId}/confirm",
+    "status": 200,
+    "schema": "PreparationImportJob",
+    "example": {
+      "job_id": "00000000-0000-4000-8000-000000000001",
+      "state": "uploading",
+      "expired": false,
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "selection": {
+        "items": []
+      },
+      "items": [],
+      "protocol_version": 1,
+      "fingerprint_version": 1
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/preparation-imports/{jobId}/retry",
+    "status": 200,
+    "schema": "PreparationImportJob",
+    "example": {
+      "job_id": "00000000-0000-4000-8000-000000000001",
+      "state": "uploading",
+      "expired": false,
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "selection": {
+        "items": []
+      },
+      "items": [],
+      "protocol_version": 1,
+      "fingerprint_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/preparation-imports/uploads/{uploadKey}/result",
+    "status": 200,
+    "schema": "PreparationImportJob",
+    "example": {
+      "job_id": "00000000-0000-4000-8000-000000000001",
+      "state": "uploading",
+      "expired": false,
+      "expires_at": "2026-10-24T02:00:00.000Z",
+      "selection": {
+        "items": []
+      },
+      "items": [],
+      "protocol_version": 1,
+      "fingerprint_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/recommendations",
+    "status": 200,
+    "schema": "NetworkingRecommendations",
+    "example": {
+      "batchId": "00000000-0000-4000-8000-000000000001",
+      "period": "2026-10-24T02:00:00.000Z",
+      "generatedAt": "2026-10-24T02:00:00.000Z",
+      "items": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/settings",
+    "status": 200,
+    "schema": "NetworkingSettings",
+    "example": {
+      "version": 1,
+      "preferences": [],
+      "showRelationships": false,
+      "allowRecommendation": false,
+      "selectedConnectionIds": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/graph",
+    "status": 200,
+    "schema": "NetworkingGraph",
+    "example": {
+      "self": {
+        "id": "00000000-0000-4000-8000-000000000001",
+        "name": "visual-demo",
+        "studentNumber": "visual-demo",
+        "identityStatus": "current"
+      },
+      "direct": [],
+      "secondDegree": [],
+      "nodes": [],
+      "edges": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/recommenders",
+    "status": 200,
+    "schema": "NetworkingRecommenders",
+    "example": {
+      "items": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/teacher/statistics",
+    "status": 200,
+    "schema": "NetworkingTeacherStatistics",
+    "example": {
+      "participants": 1,
+      "pendingInvitations": 1,
+      "cumulativePairs": 1,
+      "weeklyPairs": 1,
+      "weekStart": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/teacher/graph",
+    "status": 200,
+    "schema": "NetworkingTeacherGraph",
+    "example": {
+      "version": "visual-demo",
+      "nodes": [],
+      "edges": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/teacher/log",
+    "status": 200,
+    "schema": "NetworkingTeacherLog",
+    "example": {
+      "items": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/summary",
+    "status": 200,
+    "schema": "DiscussionUiSummary",
+    "example": {
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "course_name": "visual-demo",
+      "class_title": "visual-demo",
+      "week": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/moderator-candidates",
+    "status": 200,
+    "schema": "DiscussionModeratorCandidateList",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/grant-summaries",
+    "status": 200,
+    "schema": "DiscussionGrantSummaryList",
+    "example": {
+      "items": [],
+      "total": 1,
+      "next_cursor": "visual-demo"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/materials",
+    "status": 200,
+    "schema": "DiscussionMaterialList",
+    "example": {
+      "items": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/materials/candidates",
+    "status": 200,
+    "schema": "DiscussionMaterialList",
+    "example": {
+      "items": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/after-class-discussions/{activityId}/materials/publication",
+    "status": 200,
+    "schema": "DiscussionMaterialPublicationReceipt",
+    "example": {
+      "publication_id": "00000000-0000-4000-8000-000000000001",
+      "version": 1,
+      "public": false
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/materials/{publicationId}",
+    "status": 200,
+    "schema": "DiscussionMaterialRead",
+    "example": {
+      "publication_id": "00000000-0000-4000-8000-000000000001",
+      "material_kind": "deck",
+      "source_id": "00000000-0000-4000-8000-000000000001",
+      "source_version": "visual-demo",
+      "title": "visual-demo",
+      "public": false,
+      "version": 1,
+      "locators": [],
+      "activity_id": "00000000-0000-4000-8000-000000000001",
+      "class_session_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/after-class-discussions/{activityId}/materials/{publicationId}/assets/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/long-term-networking/blocked",
+    "status": 200,
+    "schema": "LongTermNetworkingBlockedPage",
+    "example": {
+      "items": [],
+      "nextAfter": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/history-classes",
+    "status": 200,
+    "schema": "HistoryClassList",
+    "example": {
+      "classes": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/history-classes",
+    "status": 200,
+    "schema": "HistoryMutationResult",
+    "example": {
+      "history_id": "00000000-0000-4000-8000-000000000001",
+      "revision": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/history-classes/{historyId}",
+    "status": 200,
+    "schema": "HistoryManagement",
+    "example": {
+      "history_id": "00000000-0000-4000-8000-000000000001",
+      "course_id": "00000000-0000-4000-8000-000000000001",
+      "source_class_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "published": false,
+      "archived": false,
+      "revision": 1,
+      "created_at": "2026-10-24T02:00:00.000Z",
+      "items": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/history-classes/{historyId}",
+    "status": 200,
+    "schema": "HistoryMutationResult",
+    "example": {
+      "history_id": "00000000-0000-4000-8000-000000000001",
+      "revision": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/history-classes/{historyId}/preview",
+    "status": 200,
+    "schema": "HistoryContent",
+    "example": {
+      "history_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "manual": false,
+      "published": false,
+      "archived": false,
+      "revision": 1,
+      "items": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/history-classes",
+    "status": 200,
+    "schema": "HistoryClassList",
+    "example": {
+      "classes": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/history-classes/{historyId}",
+    "status": 200,
+    "schema": "HistoryContent",
+    "example": {
+      "history_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "manual": false,
+      "published": false,
+      "archived": false,
+      "revision": 1,
+      "items": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/history-classes/{historyId}/assets/{versionId}/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/history-classes/{historyId}/assets/{versionId}/{assetId}",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/decks/{deckId}/restore",
+    "status": 200,
+    "schema": "CourseDeckSummary",
+    "example": {
+      "deck_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "version_id": "00000000-0000-4000-8000-000000000001",
+      "archived": false,
+      "missing_summary_slides": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/quiz-library/{libraryId}/lifecycle",
+    "status": 200,
+    "schema": "",
+    "example": {}
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/project-teams",
+    "status": 200,
+    "schema": "ProjectTeamsView",
+    "example": {
+      "self_roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "groups": [],
+      "invitations": [],
+      "candidates": [],
+      "notices": [],
+      "audit": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/courses/{courseId}/project-teams",
+    "status": 200,
+    "schema": "",
+    "example": {
+      "group_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/project-teams",
+    "status": 200,
+    "schema": "ProjectTeamsView",
+    "example": {
+      "self_roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "groups": [],
+      "invitations": [],
+      "candidates": [],
+      "notices": [],
+      "audit": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/project-teams",
+    "status": 200,
+    "schema": "",
+    "example": {
+      "group_id": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/auth/iaaa/start",
+    "status": 200,
+    "schema": "",
+    "example": null
+  },
+  {
+    "method": "GET",
+    "path": "/v1/student/courses/{courseId}/assistant-policy",
+    "status": 200,
+    "schema": "StudentAssistantPolicy",
+    "example": {
+      "contract_version": 1,
+      "status": "allowed",
+      "policy_version": 1,
+      "observed_at": "2026-10-24T02:00:00.000Z",
+      "projection_scope": {
+        "course_reference": "visual-demo",
+        "session_reference": null,
+        "projection": "assistant-policy.v1"
+      },
+      "projection_version": 1
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/assistant-policy",
+    "status": 200,
+    "schema": "OperatorAssistantPolicy",
+    "example": {
+      "contract_version": 1,
+      "status": "allowed",
+      "policy_version": 1,
+      "observed_at": "2026-10-24T02:00:00.000Z",
+      "projection_scope": {
+        "course_reference": "visual-demo",
+        "session_reference": null,
+        "projection": "assistant-policy.v1"
+      },
+      "projection_version": 1,
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "class_policy_version": 1,
+      "manual_paused": false,
+      "quiz_causes": [],
+      "can_manage": false,
+      "active": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/class-sessions/{classSessionId}/assistant-policy",
+    "status": 200,
+    "schema": "OperatorAssistantPolicy",
+    "example": {
+      "contract_version": 1,
+      "status": "allowed",
+      "policy_version": 1,
+      "observed_at": "2026-10-24T02:00:00.000Z",
+      "projection_scope": {
+        "course_reference": "visual-demo",
+        "session_reference": null,
+        "projection": "assistant-policy.v1"
+      },
+      "projection_version": 1,
+      "class_session_id": "00000000-0000-4000-8000-000000000001",
+      "class_policy_version": 1,
+      "manual_paused": false,
+      "quiz_causes": [],
+      "can_manage": false,
+      "active": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/page-helper/answer",
+    "status": 200,
+    "schema": "StudentPageHelperResponse",
+    "example": {
+      "requestId": "visual-demo",
+      "pageGeneration": "visual-demo",
+      "policyVersion": 1,
+      "answer": {
+        "grounded": "visual-demo",
+        "supplement": "visual-demo"
+      },
+      "source": {
+        "courseId": "00000000-0000-4000-8000-000000000001",
+        "classSessionId": "00000000-0000-4000-8000-000000000001",
+        "deckId": "00000000-0000-4000-8000-000000000001",
+        "versionId": "00000000-0000-4000-8000-000000000001",
+        "slideId": "visual-demo",
+        "language": "zh-CN",
+        "pageKey": "visual-demo",
+        "pageNumber": 1,
+        "title": "visual-demo",
+        "inputFingerprint": "visual-demo"
+      }
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/student/history-page-helper/answer",
+    "status": 200,
+    "schema": "HistoryPageHelperResponse",
+    "example": {
+      "requestId": "visual-demo",
+      "pageGeneration": "visual-demo",
+      "policyVersion": 1,
+      "answer": {
+        "grounded": "visual-demo",
+        "supplement": "visual-demo"
+      },
+      "source": {
+        "courseId": "00000000-0000-4000-8000-000000000001",
+        "deckId": "00000000-0000-4000-8000-000000000001",
+        "versionId": "00000000-0000-4000-8000-000000000001",
+        "slideId": "visual-demo",
+        "language": "zh-CN",
+        "pageKey": "visual-demo",
+        "pageNumber": 1,
+        "title": "visual-demo",
+        "inputFingerprint": "visual-demo",
+        "historyId": "00000000-0000-4000-8000-000000000001"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/student-directory/context",
+    "status": 200,
+    "schema": "StudentDirectoryContext",
+    "example": {
+      "can_manage_students": false,
+      "can_create_students": false,
+      "courses": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/student-directory/students",
+    "status": 200,
+    "schema": "StudentDirectoryList",
+    "example": {
+      "students": [],
+      "total": 1,
+      "unassigned": 1,
+      "next_cursor": "00000000-0000-4000-8000-000000000001"
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/student-directory/students",
+    "status": 201,
+    "schema": "StudentDirectoryStudent",
+    "example": {
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "source": "school_registration",
+      "identity_status": "ready",
+      "school_status": "unregistered",
+      "password_status": "unavailable",
+      "active_course_count": 1,
+      "courses": []
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/student-directory/students/{studentAccountId}",
+    "status": 200,
+    "schema": "StudentDirectoryStudent",
+    "example": {
+      "account_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "source": "school_registration",
+      "identity_status": "ready",
+      "school_status": "unregistered",
+      "password_status": "unavailable",
+      "active_course_count": 1,
+      "courses": []
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/student-enrollments",
+    "status": 201,
+    "schema": "ManagedRosterMember",
+    "example": {
+      "roster_member_id": "00000000-0000-4000-8000-000000000001",
+      "student_number": "visual-demo",
+      "real_name": "visual-demo",
+      "major": "visual-demo",
+      "project_group": "visual-demo",
+      "education_level": "visual-demo",
+      "version": 1,
+      "state": "active",
+      "activation_status": "not_activated",
+      "last_login_at": "2026-10-24T02:00:00.000Z"
+    }
+  },
+  {
+    "method": "GET",
+    "path": "/v1/operator/courses/{courseId}/exit-pulse-default",
+    "status": 200,
+    "schema": "ExitPulseDefault",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "available": false
+    }
+  },
+  {
+    "method": "POST",
+    "path": "/v1/operator/courses/{courseId}/exit-pulse-default",
+    "status": 200,
+    "schema": "ExitPulseDefault",
+    "example": {
+      "survey_definition_id": "00000000-0000-4000-8000-000000000001",
+      "title": "visual-demo",
+      "revision": 1,
+      "available": false
+    }
+  }
+]

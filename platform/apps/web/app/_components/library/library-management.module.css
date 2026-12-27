@@ -1,0 +1,11 @@
+.tabs {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+  margin-block: 1rem;
+}
+.tabs button[aria-pressed="true"] {
+  color: var(--color-primary, #1600b5);
+  border-color: currentColor;
+  background: var(--color-surface-subtle, #f0efff);
+}

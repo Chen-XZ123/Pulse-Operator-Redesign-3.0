@@ -1,0 +1,221 @@
+.panel {
+  min-width: 0;
+  color: #10133b;
+}
+.panel [hidden] {
+  display: none;
+}
+.tabs,
+.actions,
+.titleRow,
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.tabs {
+  border-bottom: 1px solid #e7e3de;
+  padding-bottom: 16px;
+  margin-bottom: 20px;
+}
+.tabs button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: 1px solid #959ac1;
+  border-radius: 8px;
+  background: white;
+  color: #10133b;
+  font: inherit;
+}
+.tabs button[aria-pressed="true"] {
+  color: #0d00b2;
+  border-color: #0d00b2;
+  background: #f1f0ff;
+  font-weight: 600;
+}
+.panel :is(button, summary, input, select):focus-visible {
+  outline: 3px solid #0d00b2;
+  outline-offset: 3px;
+}
+.titleRow {
+  justify-content: space-between;
+}
+.panel h3 {
+  font-size: 21px;
+  margin: 16px 0;
+}
+.panel h3:focus {
+  outline: none;
+}
+.hint {
+  color: #596b8c;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.toolbar {
+  align-items: end;
+  margin: 20px 0;
+}
+.panel label {
+  display: grid;
+  gap: 7px;
+  min-width: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+.panel input,
+.panel select {
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #959ac1;
+  border-radius: 8px;
+  background: #fff;
+  color: #10133b;
+  width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+}
+.panel fieldset {
+  min-width: 0;
+  margin: 0;
+  border: 1px solid #e7e3de;
+  border-radius: 10px;
+  padding: 18px;
+}
+.panel legend {
+  padding: 0 8px;
+  font-weight: 600;
+}
+.form,
+.fields {
+  display: grid;
+  gap: 18px;
+}
+.fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+}
+.form fieldset + fieldset,
+.coursePicker + fieldset,
+.form fieldset fieldset + fieldset {
+  margin-top: 16px;
+}
+.coursePicker {
+  border: 1px solid #959ac1;
+  border-radius: 8px;
+  padding: 0 12px;
+}
+.coursePicker summary {
+  min-height: 44px;
+  padding: 12px 0;
+  cursor: pointer;
+  box-sizing: border-box;
+}
+.panel .check {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: 12px;
+  padding: 6px 0;
+  line-height: 1.5;
+}
+.panel .check input {
+  width: 20px;
+  height: 20px;
+  min-height: 20px;
+  flex: 0 0 20px;
+}
+.tableRegion {
+  overflow-x: auto;
+  margin: 16px 0;
+}
+.tableRegion table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.tableRegion :is(th, td) {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e7e3de;
+  vertical-align: middle;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.tableRegion th {
+  background: #f5f6fb;
+}
+.tableRegion tbody th {
+  background: white;
+}
+.details {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 12px 20px;
+}
+.details dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.courseProfile,
+.pending {
+  border: 1px solid #959ac1;
+  padding: 16px;
+  border-radius: 10px;
+  margin: 16px 0;
+}
+.pending {
+  background: #fff8e8;
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+@media (max-width: 600px) {
+  .toolbar,
+  .toolbar label,
+  .toolbar button {
+    width: 100%;
+  }
+  .fields {
+    grid-template-columns: 1fr;
+  }
+  .panel fieldset {
+    padding: 14px;
+  }
+  .tableRegion {
+    overflow: visible;
+  }
+  .tableRegion :is(table, tbody, tr, th, td) {
+    display: block;
+    width: auto;
+  }
+  .tableRegion thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  .tableRegion tr {
+    border: 1px solid #e7e3de;
+    border-radius: 10px;
+    margin: 14px 0;
+    padding: 10px;
+  }
+  .tableRegion :is(th, td) {
+    border: 0;
+    padding: 7px;
+  }
+  .tableRegion [data-label]::before {
+    content: attr(data-label);
+    display: block;
+    color: #596b8c;
+    font-size: 12px;
+    font-weight: 400;
+  }
+}

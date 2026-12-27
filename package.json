@@ -1,0 +1,39 @@
+{
+  "name": "gbu-pulse-visual",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test tests/*.test.mjs",
+    "test:browser": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.8",
+    "react-dom": "19.2.8",
+    "@xyflow/react": "12.11.6",
+    "d3-force": "3.0.0",
+    "fflate": "0.8.3",
+    "qrcode": "1.5.4",
+    "openapi-fetch": "0.17.0",
+    "pdfjs-dist": "6.4.299"
+  },
+  "devDependencies": {
+    "vite": "8.0.0",
+    "typescript": "5.9.2",
+    "@types/node": "22.17.2",
+    "@types/react": "19.2.18",
+    "@types/react-dom": "19.2.4",
+    "@types/d3-force": "3.0.10",
+    "@types/qrcode": "1.5.6",
+    "@playwright/test": "1.62.1",
+    "@axe-core/playwright": "4.13.0"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "packageManager": "pnpm@10.27.0"
+}

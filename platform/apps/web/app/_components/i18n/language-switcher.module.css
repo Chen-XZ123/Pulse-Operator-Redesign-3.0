@@ -1,0 +1,16 @@
+.switcher {
+  display: inline-grid;
+  gap: 0.25rem;
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.switcher select {
+  width: auto;
+  min-width: 9rem;
+  min-height: 2.75rem;
+  color: var(--text-primary);
+  background: var(--surface-default);
+}

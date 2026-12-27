@@ -1,0 +1,422 @@
+.reader,
+.history {
+  min-width: 0;
+  width: 100%;
+  display: grid;
+  gap: 12px;
+}
+.reader[hidden],
+.history[hidden] {
+  display: none;
+}
+.reader {
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--surface-default);
+  padding: 16px;
+}
+.readerHeader,
+.toolbar {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.readerHeader {
+  justify-content: space-between;
+}
+.readerHeader h2 {
+  font-size: clamp(1.1rem, 2.4vw, 1.5rem);
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.readerHeader p {
+  margin: 4px 0 0;
+  color: var(--text-secondary);
+}
+.stageWrap {
+  position: relative;
+  min-width: 0;
+}
+.stage {
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  min-width: 0;
+  overflow: hidden;
+  background: #f3f4f9;
+}
+.stage > div {
+  width: 100%;
+  height: 100%;
+}
+.stage iframe {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+}
+.summaryOverlay {
+  position: relative;
+  width: 100%;
+  max-height: min(32dvh, 20rem);
+  padding: 12px 16px;
+  margin-top: 8px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  background: var(--surface-default);
+  border: 1px solid var(--border-default);
+  border-radius: 8px;
+}
+.headerActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.summaryOverlay h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+.summaryOverlay p {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.pageSelect {
+  white-space: nowrap;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.pageSelect select,
+.search,
+.courseSelect {
+  font: inherit;
+  min-height: 44px;
+  min-width: 0;
+  padding: 8px;
+  color: var(--text-primary);
+  border: 1px solid var(--border-default);
+  background: var(--surface-default);
+  border-radius: 8px;
+}
+.updateNotice {
+  margin: 0;
+  padding: 12px;
+  background: var(--surface-brand-subtle);
+  border-radius: 8px;
+}
+.focused {
+  position: fixed;
+  inset: env(safe-area-inset-top) env(safe-area-inset-right)
+    env(safe-area-inset-bottom) env(safe-area-inset-left);
+  z-index: 40;
+  width: auto;
+  max-height: 100dvh;
+  overflow: auto;
+  border-radius: 0;
+  padding: 12px;
+  align-content: start;
+}
+.focused .stageWrap {
+  width: min(100%, calc((100dvh - 13rem) * 16 / 9));
+  margin-inline: auto;
+}
+.historyList {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.historyCard {
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  padding: 16px;
+  background: var(--surface-default);
+  overflow-wrap: anywhere;
+}
+.historyCard h3 {
+  margin-top: 0;
+}
+.historyCard summary {
+  min-height: 44px;
+  cursor: pointer;
+}
+.historyCard dd {
+  margin: 8px 0 16px;
+  white-space: pre-wrap;
+}
+.historyCard dt {
+  font-weight: 600;
+}
+.search {
+  width: 100%;
+}
+@media (max-width: 40rem) {
+  .reader {
+    padding: 10px;
+  }
+  .toolbar > button {
+    flex: 1 1 auto;
+  }
+  .readerHeader {
+    align-items: start;
+  }
+  .readerHeader > div {
+    flex: 1 1 12rem;
+  }
+  .focused .stageWrap {
+    width: 100%;
+  }
+}
+.slideStage {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+.slideStage iframe {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 100%;
+}
+.slideStatus {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-content: center;
+  padding: 12px;
+  overflow: auto;
+}
+
+/* A side drawer overlays the stage; opening it never resizes the slide. */
+@media (orientation: landscape) and (max-width: 64rem) and (max-height: 34rem) {
+  .summaryOverlay {
+    position: absolute;
+    inset: 0 auto 0 0;
+    z-index: 2;
+    width: min(260px, 38vw);
+    max-height: 100%;
+    margin: 0;
+    box-shadow: 8px 0 28px #15193a26;
+  }
+  .focused {
+    padding: 6px;
+    gap: 6px;
+    grid-template-columns: minmax(0, 1fr) 124px;
+    grid-template-rows: auto minmax(0, 1fr);
+    overflow: hidden;
+  }
+  .focused .readerHeader {
+    grid-column: 2;
+    grid-row: 1;
+    display: block;
+    min-width: 0;
+  }
+  .focused .readerHeader > div:first-child,
+  .focused .headerActions > button:first-child,
+  .focused > small {
+    display: none;
+  }
+  .focused .headerActions {
+    display: grid;
+    gap: 4px;
+  }
+  .focused .stageWrap {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: min(100%, calc((100dvh - 12px) * 16 / 9));
+    align-self: center;
+    justify-self: center;
+  }
+  .focused > .toolbar {
+    grid-column: 2;
+    grid-row: 2;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-auto-rows: 38px;
+    align-content: start;
+    gap: 4px;
+    overflow: auto;
+    min-height: 0;
+  }
+  .focused > .toolbar > *,
+  .focused .headerActions > * {
+    width: 100%;
+  }
+  .focused .pageSelect {
+    display: block;
+    white-space: normal;
+  }
+  .focused .pageSelect > span {
+    display: none;
+  }
+  .focused .pageSelect select {
+    width: 100%;
+  }
+}
+.pageSelect select {
+  max-width: min(25rem, 60vw);
+}
+
+.historyRow {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 16px;
+}
+.historyRow h3,
+.historyRow p {
+  margin: 0;
+}
+.classNumber {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+.updateLabel {
+  font-size: 0.85rem;
+  color: #5338af;
+}
+@media (max-width: 40rem) {
+  .historyRow {
+    grid-template-columns: 36px minmax(0, 1fr);
+    gap: 8px;
+    padding: 12px;
+  }
+  .historyRow > .toolbar {
+    grid-column: 2;
+  }
+}
+
+.focusDialog {
+  position: fixed;
+  inset: 0;
+  width: 100vw;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--surface-default);
+  color: var(--text-primary);
+}
+.focusDialog::backdrop {
+  background: #15193a80;
+}
+
+.shortLabel {
+  display: none;
+}
+@media (max-width: 40rem) {
+  .reader > .toolbar {
+    flex-wrap: nowrap;
+    gap: 4px;
+    overflow-x: auto;
+  }
+  .reader > .toolbar > button {
+    flex: 0 0 auto;
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+  .reader > .toolbar .pageSelect > span {
+    display: none;
+  }
+  .reader > .toolbar .pageSelect select {
+    width: 85px;
+    padding-inline: 4px;
+    font-size: 12px;
+  }
+  .reader > .toolbar .fullLabel {
+    display: none;
+  }
+  .reader > .toolbar .shortLabel {
+    display: inline;
+  }
+}
+@media (orientation: landscape) and (max-width: 64rem) and (max-height: 34rem) {
+  .focused > .toolbar > * {
+    grid-column: 1 / -1;
+    min-width: 0;
+  }
+  .focused > .toolbar > button:first-child {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .focused > .toolbar > button:nth-of-type(2) {
+    grid-column: 2;
+    grid-row: 1;
+  }
+  .focused > .toolbar .fullLabel {
+    display: none;
+  }
+  .focused > .toolbar .shortLabel {
+    display: inline;
+  }
+  .focused > .toolbar button,
+  .focused .headerActions button {
+    min-height: 40px;
+    height: 40px;
+    padding: 4px;
+    font-size: 12px;
+  }
+  .focused .pageSelect select {
+    min-height: 40px;
+    height: 40px;
+    padding: 4px;
+    font-size: 12px;
+  }
+  .focused .headerActions [role="status"] {
+    position: fixed;
+    left: 12px;
+    right: 142px;
+    bottom: 12px;
+    z-index: 3;
+    padding: 8px;
+    background: #eeecff;
+    color: #221580;
+    border-radius: 8px;
+    font-size: 12px;
+  }
+}
+
+@media (orientation: landscape) and (max-width: 64rem) and (max-height: 34rem) {
+  .focused > .toolbar button,
+  .focused .pageSelect select {
+    min-height: 38px;
+    height: 38px;
+  }
+}
+
+.languageControl {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+.languageControl select {
+  min-height: 44px;
+  max-width: 8rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--color-border, #999);
+  border-radius: 0.5rem;
+  background: white;
+  color: inherit;
+}
+
+@media (orientation: landscape) and (max-width: 64rem) and (max-height: 34rem) {
+  .focused .languageControl {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+    font-size: 12px;
+  }
+  .focused .languageControl select {
+    width: 100%;
+    max-width: 100%;
+    min-height: 38px;
+  }
+}
